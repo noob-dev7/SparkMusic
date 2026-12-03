@@ -9,7 +9,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ymusic-io/YMusicV4/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ymusic-io/YMusicV4"></a>
   <a href="LICENSE"><img alt="License: GPL-3.0" src="https://img.shields.io/badge/license-GPL--3.0-2c7a2c"></a>
   <img alt="Platforms: Android, Android TV, macOS, Windows, Linux, iOS" src="https://img.shields.io/badge/platforms-Android%20%C2%B7%20TV%20%C2%B7%20macOS%20%C2%B7%20Windows%20%C2%B7%20Linux%20%C2%B7%20iOS-6a3fb5">
   <img alt="Built with Kotlin Multiplatform" src="https://img.shields.io/badge/built%20with-Kotlin%20Multiplatform-b35900">
@@ -17,25 +16,24 @@
 </p>
 
 <p align="center">
-  <b><a href="https://github.com/ymusic-io/YMusicV4/releases/latest">Download</a></b> ·
-  <b><a href="https://ymusic.io">Website</a></b> ·
-  <b><a href="CHANGELOG.md">Changelog</a></b> ·
-  <b><a href="https://github.com/ymusic-io/YMusicV4/issues">Report a bug</a></b>
+  <b><a href="https://t.me/pearlspark">Telegram channel</a></b> ·
+  <b><a href="TERMS.md">Terms</a></b> ·
+  <b><a href="CHANGELOG.md">Changelog</a></b>
 </p>
 
 > [!CAUTION]
-> **Only install YMusic from [ymusic.io](https://ymusic.io) or [GitHub Releases](https://github.com/ymusic-io/YMusicV4/releases).** Anyone can build a modified copy, and a fake app can steal your Google account when you sign in.
+> Install Spark Music only from a source you trust. A modified copy could steal your Google account when you sign in.
 >
 > The authors are not responsible for any misuse of the application.
 
 ## Features
 
 Just another YouTube client, try it out yourself.
-Missing something? [Open a new issue](https://github.com/ymusic-io/YMusicV4/issues/new).
+Missing something? Message [t.me/pearlspark](https://t.me/pearlspark).
 
 ## Download
 
-Get the latest version from the **[Releases page](https://github.com/ymusic-io/YMusicV4/releases/latest)**.
+APKs are shared on the **[Telegram channel](https://t.me/pearlspark)**.
 
 | Platform                                  | Requires | File |
 |-------------------------------------------|---|---|
@@ -121,7 +119,7 @@ The iOS app builds from `iosApp/iosApp.xcodeproj` in Xcode; its Kotlin framework
 
 ## License
 
-YMusic is open source under the [GNU General Public License v3.0](LICENSE), except the
+Spark Music is open source under the [GNU General Public License v3.0](LICENSE), except the
 foundation libraries below, which are Apache-2.0 so any project can reuse them:
 
 | Directory | License |
