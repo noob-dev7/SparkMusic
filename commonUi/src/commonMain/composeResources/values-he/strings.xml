@@ -267,7 +267,7 @@
     <string name="settings_show_fps_hint">הצגת מספר התמונות לשנייה מעל הסרטון במסך המתנגן כעת. המדידה נעצרת בהשהיה או כשיוצאים מהמסך.</string>
     <string name="settings_licenses">רישיונות קוד פתוח</string>
     <string name="settings_terms">תנאים ופרטיות</string>
-    <string name="settings_licenses_intro">YMusic היא תוכנת קוד פתוח ברישיון GNU GPL v3.0. היא כוללת את הרכיבים הבאים:</string>
+    <string name="settings_licenses_intro">Spark Music היא תוכנת קוד פתוח ברישיון GNU GPL v3.0. היא כוללת את הרכיבים הבאים:</string>
 
     <!-- Feedback -->
     <string name="feedback_intro">ספרו לנו מה השתבש או מה הייתם רוצים לראות, ב־GitHub או באימייל. צרפו את המידע האנונימי שלכם שלמטה כדי שנוכל למצוא את היומנים שלכם ולהשיב.</string>
@@ -283,10 +283,10 @@
     <string name="feedback_github_hint">ציבורי. הכי מתאים לבאגים ולרעיונות — אחרים יכולים לעקוב ולהוסיף.</string>
     <string name="feedback_email_title">שליחת אימייל אל %1$s</string>
     <string name="feedback_email_hint">פרטי. הכי מתאים לשאלות על החשבון או לשאלות אישיות.</string>
-    <string name="feedback_email_subject">משוב על YMusic</string>
+    <string name="feedback_email_subject">משוב על Spark Music</string>
     <string name="feedback_prefilled_note">שתי האפשרויות נפתחות עם המידע כבר ממולא. אם הוא חסר, הדביקו אותו — בלעדיו לא נוכל לעזור.</string>
     <string name="feedback_reports_off_title">הדוחות האנונימיים כבויים</string>
-    <string name="feedback_reports_off_message">כדי לבדוק את הבעיה אנחנו צריכים את היומנים של האפליקציה. הקישו על המשך ו-YMusic יפעיל מחדש את הדוחות האנונימיים וישלח את היומנים.</string>
+    <string name="feedback_reports_off_message">כדי לבדוק את הבעיה אנחנו צריכים את היומנים של האפליקציה. הקישו על המשך ו-Spark Music יפעיל מחדש את הדוחות האנונימיים וישלח את היומנים.</string>
     <string name="feedback_reports_off_note">לא נשלחים שם, אימייל או חשבון. אפשר לכבות שוב את הדוחות בהגדרות.</string>
     <string name="feedback_continue">המשך</string>
     <string name="feedback_sentry_link">או דרך Sentry</string>
@@ -344,7 +344,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">כניסה עם YouTube</string>
-    <string name="signin_preface_subtitle">וקבל את כל התכונות של YouTube בתוך YMusic</string>
+    <string name="signin_preface_subtitle">וקבל את כל התכונות של YouTube בתוך Spark Music</string>
     <string name="signin_enables">הכניסה מאפשרת:</string>
     <string name="signin_feature_home">פיד בית מותאם אישית של YouTube</string>
     <string name="signin_feature_subscriptions">פיד ההרשמות</string>
@@ -357,8 +357,8 @@
     <string name="signin_screen_title">כניסה</string>
     <string name="signin_loading">טוען את מסך הכניסה…</string>
     <string name="signin_unavailable">הכניסה עדיין לא זמינה במכשיר הזה</string>
-    <string name="signin_qr_title">סרוק עם אפליקציית YMusic</string>
-    <string name="signin_qr_hint">בטלפון, פתח את YMusic ← הגדרות ← קישור מכשירים ← פתח מצלמה, ואז סרוק את הקוד הזה.</string>
+    <string name="signin_qr_title">סרוק עם אפליקציית Spark Music</string>
+    <string name="signin_qr_hint">בטלפון, פתח את Spark Music ← הגדרות ← קישור מכשירים ← פתח מצלמה, ואז סרוק את הקוד הזה.</string>
     <string name="signin_qr_waiting">ממתין לטלפון…</string>
     <string name="signin_qr_sas_hint">הטלפון שלך יציג את אותו הקוד. שלח רק אם הם תואמים.</string>
     <string name="signin_or_paste">או הדבק קובצי Cookie מדפדפן</string>
@@ -384,11 +384,11 @@
     <string name="signin_paste_no_cookie_title">בבקשה הזו אין קובצי Cookie</string>
     <string name="signin_paste_no_cookie_body">העתק כ-cURL מבקשה אחרת, רצוי Fetch/XHR, לדוגמה:\nwww.youtube.com/generate_204\nwww.youtube.com/getDatasyncIdsEndpoint</string>
     <string name="signin_paste_no_cookie_ok">הבנתי</string>
-    <string name="cd_device_link_qr">קוד QR לסריקה עם אפליקציית YMusic</string>
+    <string name="cd_device_link_qr">קוד QR לסריקה עם אפליקציית Spark Music</string>
     <string name="settings_link_devices">קישור מכשירים</string>
     <string name="settings_link_devices_hint">היכנס במחשב על ידי סריקת קוד ה-QR שלו</string>
     <string name="device_link_title">קישור מכשירים</string>
-    <string name="device_link_intro">סרוק את קוד ה-QR שמוצג ב-YMusic במחשב שלך. הטלפון הזה חייב להיות מחובר לחשבון.</string>
+    <string name="device_link_intro">סרוק את קוד ה-QR שמוצג ב-Spark Music במחשב שלך. הטלפון הזה חייב להיות מחובר לחשבון.</string>
     <string name="device_link_open_camera">פתח מצלמה</string>
     <string name="device_link_scan_hint">כוון את המצלמה אל קוד ה-QR של המחשב</string>
     <string name="device_link_sas_hint">הקוד הזה חייב להתאים למחשב. אם לא, הקש על ביטול.</string>
@@ -558,8 +558,8 @@
     <string name="folder_picker_use_folder">שימוש בתיקייה הזו</string>
     <string name="folder_picker_empty">אין כאן תיקיות</string>
     <string name="folder_picker_storage_denied">כדי לבחור תיקייה, יש לאפשר בהגדרות גישה לקובצי המוזיקה.</string>
-    <string name="folder_picker_companion_message">אין במכשיר הזה בורר תיקיות. כדי לבחור תיקיות, יש להוריד ולהתקין מהקישור הזה את YMusic Files, אפליקציית עזר קטנה ל-YMusic, ולנסות שוב.</string>
-    <string name="folder_picker_companion_update">צריך לעדכן את YMusic Files כדי שיעבוד עם הגרסה הזו של YMusic. יש להוריד ולהתקין את הגרסה העדכנית מהקישור הזה ולנסות שוב.</string>
+    <string name="folder_picker_companion_message">אין במכשיר הזה בורר תיקיות. כדי לבחור תיקיות, יש להוריד ולהתקין מהקישור הזה את Spark Music Files, אפליקציית עזר קטנה ל-Spark Music, ולנסות שוב.</string>
+    <string name="folder_picker_companion_update">צריך לעדכן את Spark Music Files כדי שיעבוד עם הגרסה הזו של Spark Music. יש להוריד ולהתקין את הגרסה העדכנית מהקישור הזה ולנסות שוב.</string>
     <string name="folder_picker_companion_open">פתיחת הקישור</string>
     <string name="folder_picker_missing">אין במכשיר הזה בורר תיקיות, ולכן אי אפשר לבחור תיקייה.</string>
     <string name="error_supervised_account">חשבון Google זה נמצא בפיקוח, ולכן לא ניתן להשתמש כאן ב-YouTube. צא מהחשבון או עבור לחשבון אחר.</string>
@@ -608,7 +608,7 @@
     <string name="video_details_delete_message">למחוק לצמיתות את התגובה שלך ואת כל התשובות לה?</string>
     <string name="video_details_deleted">התגובה נמחקה</string>
     <string name="cookie_protect_title">להגן על הכניסה באמצעות סיסמה?</string>
-    <string name="cookie_protect_body">הכניסה שלך שמורה במחשב הזה, ואפליקציות אחרות שאתה מפעיל יכולות לקרוא אותה. הגדר סיסמה כדי לנעול אותה; YMusic יבקש אותה בכל הפעלה.</string>
+    <string name="cookie_protect_body">הכניסה שלך שמורה במחשב הזה, ואפליקציות אחרות שאתה מפעיל יכולות לקרוא אותה. הגדר סיסמה כדי לנעול אותה; Spark Music יבקש אותה בכל הפעלה.</string>
     <string name="cookie_password">סיסמה</string>
     <string name="cookie_protect_confirm">אימות סיסמה</string>
     <string name="cookie_protect_mismatch">הסיסמאות אינן תואמות.</string>
@@ -624,7 +624,7 @@
     <string name="cookie_unlock_sign_out">יציאה מהחשבון</string>
     <string name="cookie_unlock_sign_out_hint">הסרת הכניסה השמורה הזו.</string>
     <string name="cookie_unlock_sign_out_title">לצאת מהחשבון?</string>
-    <string name="cookie_unlock_sign_out_body">הפעולה תסיר את הכניסה השמורה מהמחשב הזה. כדי להיכנס שוב, סרוק את קוד ה-QR באפליקציית YMusic.</string>
+    <string name="cookie_unlock_sign_out_body">הפעולה תסיר את הכניסה השמורה מהמחשב הזה. כדי להיכנס שוב, סרוק את קוד ה-QR באפליקציית Spark Music.</string>
     <string name="menu_details_comments">פרטים ותגובות</string>
     <string name="menu_search_lyrics">חיפוש מילות השיר</string>
     <string name="menu_speed_pitch">מהירות וגובה צליל</string>
@@ -636,7 +636,7 @@
     <string name="cd_move_to_top">העברה לראש</string>
     <string name="dialog_undo">ביטול</string>
     <string name="dialog_save">שמירה</string>
-    <string name="upgraded_message">YMusic עודכן לגרסה %1$s</string>
+    <string name="upgraded_message">Spark Music עודכן לגרסה %1$s</string>
     <string name="upgraded_view_changelog">הצגת רשימת השינויים</string>
     <string name="menu_go_to_artist">עבור לאומן</string>
     <string name="menu_go_to_album">עבור לאלבום</string>
@@ -675,9 +675,9 @@
     <string name="download_kbps">%1$d kbps</string>
 
     <!-- Windows refused a native library (desktop) -->
-    <string name="native_blocked">Windows חסמה חלק מ-YMusic.</string>
+    <string name="native_blocked">Windows חסמה חלק מ-Spark Music.</string>
     <string name="media_engine_unavailable">לא ניתן להשמיע כאן מוזיקה וסרטונים, אבל עדיין אפשר לעיין ולחפש.</string>
-    <string name="native_blocked_help">במחשב של העבודה או בית הספר, בקש ממנהל המערכת לאפשר את YMusic. במחשב שלך, בדוק את Smart App Control באבטחת Windows.</string>
+    <string name="native_blocked_help">במחשב של העבודה או בית הספר, בקש ממנהל המערכת לאפשר את Spark Music. במחשב שלך, בדוק את Smart App Control באבטחת Windows.</string>
     <!-- A feed reloading in place (desktop) -->
     <string name="a11y_refreshing">מרענן</string>
     <string name="a11y_loading">בטעינה</string>
@@ -709,5 +709,5 @@
     </plurals>
     <string name="downloads_cancel_selected_message">מה שהורד עד עכשיו יימחק.</string>
     <string name="downloads_cancel_selected_keep">להשאיר</string>
-    <string name="data_dir_unusable">YMusic לא יכולה לפתוח את תיקיית הנתונים שלה, %1$s. ודא שזו תיקייה שאפשר לכתוב בה, ואז פתח שוב את YMusic. (%2$s)</string>
+    <string name="data_dir_unusable">Spark Music לא יכולה לפתוח את תיקיית הנתונים שלה, %1$s. ודא שזו תיקייה שאפשר לכתוב בה, ואז פתח שוב את Spark Music. (%2$s)</string>
 </resources>

@@ -267,7 +267,7 @@
     <string name="settings_show_fps_hint">Приказује број слика у секунди преко видеа у „Сада се пушта“. Мерење стаје при паузи или када напустите тај екран.</string>
     <string name="settings_licenses">Лиценце отвореног кода</string>
     <string name="settings_terms">Услови и приватност</string>
-    <string name="settings_licenses_intro">YMusic је отвореног кода под лиценцом GNU GPL v3.0. Обухвата следеће компоненте:</string>
+    <string name="settings_licenses_intro">Spark Music је отвореног кода под лиценцом GNU GPL v3.0. Обухвата следеће компоненте:</string>
 
     <!-- Feedback -->
     <string name="feedback_intro">Реците нам шта је пошло наопако или шта бисте волели да видите, на GitHub-у или имејлом. Приложите своје анонимне податке испод да бисмо пронашли ваше логове и одговорили.</string>
@@ -283,10 +283,10 @@
     <string name="feedback_github_hint">Јавно. Најбоље за грешке и идеје — други могу да прате и допуњују.</string>
     <string name="feedback_email_title">Пошаљи имејл на %1$s</string>
     <string name="feedback_email_hint">Приватно. Најбоље за питања о налогу или лична питања.</string>
-    <string name="feedback_email_subject">Повратне информације за YMusic</string>
+    <string name="feedback_email_subject">Повратне информације за Spark Music</string>
     <string name="feedback_prefilled_note">Обе опције се отварају са већ попуњеним подацима. Ако недостају, налепите их — без њих не можемо да помогнемо.</string>
     <string name="feedback_reports_off_title">Анонимни извештаји су искључени</string>
-    <string name="feedback_reports_off_message">Да бисмо истражили проблем, потребни су нам логови ове апликације. Додирните Настави и YMusic ће поново укључити анонимне извештаје и послати логове.</string>
+    <string name="feedback_reports_off_message">Да бисмо истражили проблем, потребни су нам логови ове апликације. Додирните Настави и Spark Music ће поново укључити анонимне извештаје и послати логове.</string>
     <string name="feedback_reports_off_note">Не шаље се име, имејл ни налог. Извештаје можете поново да искључите у Подешавањима.</string>
     <string name="feedback_continue">Настави</string>
     <string name="feedback_sentry_link">или преко Sentry-ја</string>
@@ -344,7 +344,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Пријавите се преко YouTube-а</string>
-    <string name="signin_preface_subtitle">и добијте све YouTube функције у YMusic-у</string>
+    <string name="signin_preface_subtitle">и добијте све YouTube функције у Spark Music-у</string>
     <string name="signin_enables">Пријављивање омогућава:</string>
     <string name="signin_feature_home">Персонализовани YouTube почетни фид</string>
     <string name="signin_feature_subscriptions">Фид праћених канала</string>
@@ -357,8 +357,8 @@
     <string name="signin_screen_title">Пријављивање</string>
     <string name="signin_loading">Учитавање пријављивања…</string>
     <string name="signin_unavailable">Пријављивање још није доступно на овом уређају</string>
-    <string name="signin_qr_title">Скенирајте апликацијом YMusic</string>
-    <string name="signin_qr_hint">На телефону отворите YMusic → Подешавања → Повежи уређаје → Отвори камеру, па скенирајте овај кôд.</string>
+    <string name="signin_qr_title">Скенирајте апликацијом Spark Music</string>
+    <string name="signin_qr_hint">На телефону отворите Spark Music → Подешавања → Повежи уређаје → Отвори камеру, па скенирајте овај кôд.</string>
     <string name="signin_qr_waiting">Чека се телефон…</string>
     <string name="signin_qr_sas_hint">Телефон ће приказати исти кôд. Пошаљите само ако се подударају.</string>
     <string name="signin_or_paste">Или налепите колачиће из прегледача</string>
@@ -384,11 +384,11 @@
     <string name="signin_paste_no_cookie_title">Тај захтев нема колачиће</string>
     <string name="signin_paste_no_cookie_body">Копирајте као cURL из другог захтева, пожељно Fetch/XHR, на пример:\nwww.youtube.com/generate_204\nwww.youtube.com/getDatasyncIdsEndpoint</string>
     <string name="signin_paste_no_cookie_ok">Важи</string>
-    <string name="cd_device_link_qr">QR кôд за скенирање апликацијом YMusic</string>
+    <string name="cd_device_link_qr">QR кôд за скенирање апликацијом Spark Music</string>
     <string name="settings_link_devices">Повежи уређаје</string>
     <string name="settings_link_devices_hint">Пријавите се на рачунару скенирањем његовог QR кôда</string>
     <string name="device_link_title">Повежи уређаје</string>
-    <string name="device_link_intro">Скенирајте QR кôд приказан у YMusic-у на рачунару. Овај телефон већ мора бити пријављен.</string>
+    <string name="device_link_intro">Скенирајте QR кôд приказан у Spark Music-у на рачунару. Овај телефон већ мора бити пријављен.</string>
     <string name="device_link_open_camera">Отвори камеру</string>
     <string name="device_link_scan_hint">Усмерите камеру ка QR кôду на рачунару</string>
     <string name="device_link_sas_hint">Овај кôд мора да се подудара са рачунаром. Ако се не подудара, додирните Откажи.</string>
@@ -558,8 +558,8 @@
     <string name="folder_picker_use_folder">Користи ову фасциклу</string>
     <string name="folder_picker_empty">Овде нема фасцикли</string>
     <string name="folder_picker_storage_denied">Да бисте изабрали фасциклу, дозволите у подешавањима приступ музичким фајловима.</string>
-    <string name="folder_picker_companion_message">Овај уређај нема алатку за избор фасцикли. Да бисте бирали фасцикле, преузмите и инсталирајте са овог линка YMusic Files, малу помоћну апликацију за YMusic, па покушајте поново.</string>
-    <string name="folder_picker_companion_update">YMusic Files треба ажурирати да би радио са овом верзијом YMusic-а. Преузмите и инсталирајте најновију верзију са овог линка, па покушајте поново.</string>
+    <string name="folder_picker_companion_message">Овај уређај нема алатку за избор фасцикли. Да бисте бирали фасцикле, преузмите и инсталирајте са овог линка Spark Music Files, малу помоћну апликацију за Spark Music, па покушајте поново.</string>
+    <string name="folder_picker_companion_update">Spark Music Files треба ажурирати да би радио са овом верзијом Spark Music-а. Преузмите и инсталирајте најновију верзију са овог линка, па покушајте поново.</string>
     <string name="folder_picker_companion_open">Отвори линк</string>
     <string name="folder_picker_missing">Овај уређај нема алатку за избор фолдера, па фолдер не може да се изабере.</string>
     <string name="error_supervised_account">Овај Google налог је под надзором, па се YouTube овде не може користити. Одјавите се или пређите на други налог.</string>
@@ -608,7 +608,7 @@
     <string name="video_details_delete_message">Трајно избрисати ваш коментар и све одговоре на њега?</string>
     <string name="video_details_deleted">Коментар је избрисан</string>
     <string name="cookie_protect_title">Заштитити пријаву лозинком?</string>
-    <string name="cookie_protect_body">Ваша пријава је сачувана на овом рачунару, где могу да је прочитају друге апликације које покрећете. Подесите лозинку да бисте је закључали; YMusic ће је тражити при сваком покретању.</string>
+    <string name="cookie_protect_body">Ваша пријава је сачувана на овом рачунару, где могу да је прочитају друге апликације које покрећете. Подесите лозинку да бисте је закључали; Spark Music ће је тражити при сваком покретању.</string>
     <string name="cookie_password">Лозинка</string>
     <string name="cookie_protect_confirm">Потврдите лозинку</string>
     <string name="cookie_protect_mismatch">Лозинке се не подударају.</string>
@@ -624,7 +624,7 @@
     <string name="cookie_unlock_sign_out">Одјави се</string>
     <string name="cookie_unlock_sign_out_hint">Уклања ову сачувану пријаву.</string>
     <string name="cookie_unlock_sign_out_title">Одјавити се?</string>
-    <string name="cookie_unlock_sign_out_body">Ово уклања сачувану пријаву са овог рачунара. Да бисте се поново пријавили, скенирајте QR кôд апликацијом YMusic.</string>
+    <string name="cookie_unlock_sign_out_body">Ово уклања сачувану пријаву са овог рачунара. Да бисте се поново пријавили, скенирајте QR кôд апликацијом Spark Music.</string>
     <string name="menu_details_comments">Детаљи и коментари</string>
     <string name="menu_search_lyrics">Претражи текст песме</string>
     <string name="menu_speed_pitch">Брзина и висина тона</string>
@@ -636,7 +636,7 @@
     <string name="cd_move_to_top">Премести на врх</string>
     <string name="dialog_undo">Опозови</string>
     <string name="dialog_save">Сачувај</string>
-    <string name="upgraded_message">YMusic је ажуриран на %1$s</string>
+    <string name="upgraded_message">Spark Music је ажуриран на %1$s</string>
     <string name="upgraded_view_changelog">Погледај измене</string>
     <string name="menu_go_to_artist">Иди на извођача</string>
     <string name="menu_go_to_album">Иди на албум</string>
@@ -675,9 +675,9 @@
     <string name="download_kbps">%1$d kbps</string>
 
     <!-- Windows refused a native library (desktop) -->
-    <string name="native_blocked">Windows је блокирао део апликације YMusic.</string>
+    <string name="native_blocked">Windows је блокирао део апликације Spark Music.</string>
     <string name="media_engine_unavailable">Музика и видео снимци се овде не могу пуштати, али и даље можете да прегледате и претражујете.</string>
-    <string name="native_blocked_help">На пословном или школском рачунару замолите администратора да дозволи YMusic. На свом рачунару проверите Smart App Control у оквиру Windows Security.</string>
+    <string name="native_blocked_help">На пословном или школском рачунару замолите администратора да дозволи Spark Music. На свом рачунару проверите Smart App Control у оквиру Windows Security.</string>
     <!-- A feed reloading in place (desktop) -->
     <string name="a11y_refreshing">Освежавање</string>
     <string name="a11y_loading">Учитавање</string>
@@ -709,5 +709,5 @@
     </plurals>
     <string name="downloads_cancel_selected_message">Досад преузети садржај биће избрисан.</string>
     <string name="downloads_cancel_selected_keep">Задржи</string>
-    <string name="data_dir_unusable">YMusic не може да отвори своју фасциклу са подацима, %1$s. Проверите да ли је то фасцикла у коју можете да уписујете, па поново отворите YMusic. (%2$s)</string>
+    <string name="data_dir_unusable">Spark Music не може да отвори своју фасциклу са подацима, %1$s. Проверите да ли је то фасцикла у коју можете да уписујете, па поново отворите Spark Music. (%2$s)</string>
 </resources>

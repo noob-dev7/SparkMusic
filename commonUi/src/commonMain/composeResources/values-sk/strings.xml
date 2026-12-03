@@ -272,7 +272,7 @@
     <string name="settings_show_fps_hint">Zobrazí počet snímok za sekundu cez video v Práve hrá. Meranie sa zastaví pri pozastavení alebo opustení obrazovky.</string>
     <string name="settings_licenses">Licencie open source</string>
     <string name="settings_terms">Podmienky a súkromie</string>
-    <string name="settings_licenses_intro">YMusic je open source pod licenciou GNU GPL v3.0. Obsahuje tieto komponenty:</string>
+    <string name="settings_licenses_intro">Spark Music je open source pod licenciou GNU GPL v3.0. Obsahuje tieto komponenty:</string>
 
     <!-- Feedback -->
     <string name="feedback_intro">Napíšte nám, čo sa pokazilo alebo čo by ste radi videli, na GitHube alebo e-mailom. Priložte svoje anonymné údaje nižšie, aby sme našli vaše logy a mohli odpovedať.</string>
@@ -288,10 +288,10 @@
     <string name="feedback_github_hint">Verejné. Najlepšie pre chyby a nápady — ostatní ich môžu sledovať a dopĺňať.</string>
     <string name="feedback_email_title">Napísať na %1$s</string>
     <string name="feedback_email_hint">Súkromné. Najlepšie pre otázky k účtu alebo osobné otázky.</string>
-    <string name="feedback_email_subject">Spätná väzba k YMusic</string>
+    <string name="feedback_email_subject">Spätná väzba k Spark Music</string>
     <string name="feedback_prefilled_note">Obe možnosti sa otvoria s už vyplnenými údajmi. Ak chýbajú, vložte ich — bez nich nemôžeme pomôcť.</string>
     <string name="feedback_reports_off_title">Anonymné hlásenia sú vypnuté</string>
-    <string name="feedback_reports_off_message">Na preskúmanie vášho problému potrebujeme logy tejto aplikácie. Klepnite na Pokračovať a YMusic anonymné hlásenia znova zapne a odošle logy.</string>
+    <string name="feedback_reports_off_message">Na preskúmanie vášho problému potrebujeme logy tejto aplikácie. Klepnite na Pokračovať a Spark Music anonymné hlásenia znova zapne a odošle logy.</string>
     <string name="feedback_reports_off_note">Neodosiela sa žiadne meno, e‑mail ani účet. Hlásenia môžete znova vypnúť v Nastaveniach.</string>
     <string name="feedback_continue">Pokračovať</string>
     <string name="feedback_sentry_link">alebo cez Sentry</string>
@@ -349,7 +349,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Prihlásiť sa cez YouTube</string>
-    <string name="signin_preface_subtitle">a získať všetky funkcie YouTube v YMusic</string>
+    <string name="signin_preface_subtitle">a získať všetky funkcie YouTube v Spark Music</string>
     <string name="signin_enables">Prihlásenie vám umožní:</string>
     <string name="signin_feature_home">Prispôsobený domovský feed YouTube</string>
     <string name="signin_feature_subscriptions">Feed odberov</string>
@@ -362,8 +362,8 @@
     <string name="signin_screen_title">Prihlásenie</string>
     <string name="signin_loading">Načítava sa prihlásenie…</string>
     <string name="signin_unavailable">Prihlásenie zatiaľ na tomto zariadení nie je dostupné</string>
-    <string name="signin_qr_title">Naskenujte aplikáciou YMusic</string>
-    <string name="signin_qr_hint">V telefóne otvorte YMusic → Nastavenia → Prepojiť zariadenia → Otvoriť fotoaparát a naskenujte tento kód.</string>
+    <string name="signin_qr_title">Naskenujte aplikáciou Spark Music</string>
+    <string name="signin_qr_hint">V telefóne otvorte Spark Music → Nastavenia → Prepojiť zariadenia → Otvoriť fotoaparát a naskenujte tento kód.</string>
     <string name="signin_qr_waiting">Čaká sa na telefón…</string>
     <string name="signin_qr_sas_hint">Telefón zobrazí rovnaký kód. Odošlite, len ak sa zhodujú.</string>
     <string name="signin_or_paste">Alebo vložte cookies z prehliadača</string>
@@ -389,11 +389,11 @@
     <string name="signin_paste_no_cookie_title">Táto požiadavka nemá žiadne cookies</string>
     <string name="signin_paste_no_cookie_body">Skopírujte ako cURL inú požiadavku, najlepšie Fetch/XHR, napríklad:\nwww.youtube.com/generate_204\nwww.youtube.com/getDatasyncIdsEndpoint</string>
     <string name="signin_paste_no_cookie_ok">Rozumiem</string>
-    <string name="cd_device_link_qr">QR kód na naskenovanie aplikáciou YMusic</string>
+    <string name="cd_device_link_qr">QR kód na naskenovanie aplikáciou Spark Music</string>
     <string name="settings_link_devices">Prepojiť zariadenia</string>
     <string name="settings_link_devices_hint">Prihláste sa na počítači naskenovaním jeho QR kódu</string>
     <string name="device_link_title">Prepojiť zariadenia</string>
-    <string name="device_link_intro">Naskenujte QR kód zobrazený v YMusic na počítači. Tento telefón už musí byť prihlásený.</string>
+    <string name="device_link_intro">Naskenujte QR kód zobrazený v Spark Music na počítači. Tento telefón už musí byť prihlásený.</string>
     <string name="device_link_open_camera">Otvoriť fotoaparát</string>
     <string name="device_link_scan_hint">Namierte fotoaparát na QR kód počítača</string>
     <string name="device_link_sas_hint">Tento kód sa musí zhodovať s počítačom. Ak nie, ťuknite na Zrušiť.</string>
@@ -567,8 +567,8 @@
     <string name="folder_picker_use_folder">Použiť tento priečinok</string>
     <string name="folder_picker_empty">Žiadne priečinky</string>
     <string name="folder_picker_storage_denied">Ak chcete vybrať priečinok, povoľte v nastaveniach prístup k hudobným súborom.</string>
-    <string name="folder_picker_companion_message">Toto zariadenie nemá výber priečinkov. Ak chcete vyberať priečinky, stiahnite si z tohto odkazu a nainštalujte YMusic Files, malého pomocníka pre YMusic, a skúste to znova.</string>
-    <string name="folder_picker_companion_update">YMusic Files je potrebné aktualizovať, aby fungoval s touto verziou YMusic. Stiahnite si a nainštalujte najnovšiu verziu z tohto odkazu a skúste to znova.</string>
+    <string name="folder_picker_companion_message">Toto zariadenie nemá výber priečinkov. Ak chcete vyberať priečinky, stiahnite si z tohto odkazu a nainštalujte Spark Music Files, malého pomocníka pre Spark Music, a skúste to znova.</string>
+    <string name="folder_picker_companion_update">Spark Music Files je potrebné aktualizovať, aby fungoval s touto verziou Spark Music. Stiahnite si a nainštalujte najnovšiu verziu z tohto odkazu a skúste to znova.</string>
     <string name="folder_picker_companion_open">Otvoriť odkaz</string>
     <string name="folder_picker_missing">Toto zariadenie nemá výber priečinkov, takže priečinok nie je možné vybrať.</string>
     <string name="error_supervised_account">Tento účet Google je pod dohľadom, takže tu nie je možné používať YouTube. Odhláste sa alebo prepnite na iný účet.</string>
@@ -617,7 +617,7 @@
     <string name="video_details_delete_message">Natrvalo odstrániť váš komentár a všetky odpovede naň?</string>
     <string name="video_details_deleted">Komentár odstránený</string>
     <string name="cookie_protect_title">Chrániť prihlásenie heslom?</string>
-    <string name="cookie_protect_body">Vaše prihlásenie je uložené v tomto počítači, kde ho môžu čítať aj iné aplikácie, ktoré spúšťate. Nastavte heslo, ktoré ho uzamkne; YMusic si ho vypýta pri každom spustení.</string>
+    <string name="cookie_protect_body">Vaše prihlásenie je uložené v tomto počítači, kde ho môžu čítať aj iné aplikácie, ktoré spúšťate. Nastavte heslo, ktoré ho uzamkne; Spark Music si ho vypýta pri každom spustení.</string>
     <string name="cookie_password">Heslo</string>
     <string name="cookie_protect_confirm">Potvrdenie hesla</string>
     <string name="cookie_protect_mismatch">Heslá sa nezhodujú.</string>
@@ -633,7 +633,7 @@
     <string name="cookie_unlock_sign_out">Odhlásiť sa</string>
     <string name="cookie_unlock_sign_out_hint">Odstráni toto uložené prihlásenie.</string>
     <string name="cookie_unlock_sign_out_title">Odhlásiť sa?</string>
-    <string name="cookie_unlock_sign_out_body">Týmto odstránite uložené prihlásenie z tohto počítača. Ak sa chcete znova prihlásiť, naskenujte QR kód aplikáciou YMusic.</string>
+    <string name="cookie_unlock_sign_out_body">Týmto odstránite uložené prihlásenie z tohto počítača. Ak sa chcete znova prihlásiť, naskenujte QR kód aplikáciou Spark Music.</string>
     <string name="menu_details_comments">Podrobnosti a komentáre</string>
     <string name="menu_search_lyrics">Vyhľadať text piesne</string>
     <string name="menu_speed_pitch">Rýchlosť a výška tónu</string>
@@ -645,7 +645,7 @@
     <string name="cd_move_to_top">Presunúť nahor</string>
     <string name="dialog_undo">Späť</string>
     <string name="dialog_save">Uložiť</string>
-    <string name="upgraded_message">YMusic bol aktualizovaný na %1$s</string>
+    <string name="upgraded_message">Spark Music bol aktualizovaný na %1$s</string>
     <string name="upgraded_view_changelog">Zobraziť zoznam zmien</string>
     <string name="menu_go_to_artist">Prejsť na interpreta</string>
     <string name="menu_go_to_album">Prejsť na album</string>
@@ -684,9 +684,9 @@
     <string name="download_kbps">%1$d kbps</string>
 
     <!-- Windows refused a native library (desktop) -->
-    <string name="native_blocked">Systém Windows zablokoval časť aplikácie YMusic.</string>
+    <string name="native_blocked">Systém Windows zablokoval časť aplikácie Spark Music.</string>
     <string name="media_engine_unavailable">Hudbu a videá tu nemožno prehrávať, ale stále môžete prehliadať a vyhľadávať.</string>
-    <string name="native_blocked_help">Na pracovnom alebo školskom počítači požiadajte správcu, aby povolil YMusic. Na vlastnom počítači skontrolujte Smart App Control v Zabezpečení Windows.</string>
+    <string name="native_blocked_help">Na pracovnom alebo školskom počítači požiadajte správcu, aby povolil Spark Music. Na vlastnom počítači skontrolujte Smart App Control v Zabezpečení Windows.</string>
     <!-- A feed reloading in place (desktop) -->
     <string name="a11y_refreshing">Obnovuje sa</string>
     <string name="a11y_loading">Načítava sa</string>
@@ -722,5 +722,5 @@
     </plurals>
     <string name="downloads_cancel_selected_message">Doteraz stiahnuté dáta sa odstránia.</string>
     <string name="downloads_cancel_selected_keep">Ponechať</string>
-    <string name="data_dir_unusable">YMusic nemôže otvoriť svoj priečinok s údajmi, %1$s. Uistite sa, že je to priečinok, do ktorého môžete zapisovať, a potom YMusic otvorte znova. (%2$s)</string>
+    <string name="data_dir_unusable">Spark Music nemôže otvoriť svoj priečinok s údajmi, %1$s. Uistite sa, že je to priečinok, do ktorého môžete zapisovať, a potom Spark Music otvorte znova. (%2$s)</string>
 </resources>

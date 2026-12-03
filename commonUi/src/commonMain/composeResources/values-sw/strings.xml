@@ -262,7 +262,7 @@
     <string name="settings_show_fps_hint">Onyesha fremu kwa sekunde juu ya video ya Inayocheza Sasa. Upimaji hukoma unaposimamisha au ukiondoka kwenye skrini hiyo.</string>
     <string name="settings_licenses">Leseni za programu huria</string>
     <string name="settings_terms">Masharti na faragha</string>
-    <string name="settings_licenses_intro">YMusic ni programu huria chini ya GNU GPL v3.0. Inajumuisha vipengele hivi:</string>
+    <string name="settings_licenses_intro">Spark Music ni programu huria chini ya GNU GPL v3.0. Inajumuisha vipengele hivi:</string>
 
     <!-- Feedback -->
     <string name="feedback_intro">Tuambie kilichoharibika au unachotaka kuona, kwenye GitHub au kwa barua pepe. Jumuisha maelezo yako yasiyo na jina hapa chini ili tupate kumbukumbu zako na tukujibu.</string>
@@ -278,10 +278,10 @@
     <string name="feedback_github_hint">Hadharani. Bora kwa hitilafu na mawazo — wengine wanaweza kufuatilia na kuongeza.</string>
     <string name="feedback_email_title">Tuma barua pepe kwa %1$s</string>
     <string name="feedback_email_hint">Faragha. Bora kwa maswali ya akaunti au ya binafsi.</string>
-    <string name="feedback_email_subject">Maoni kuhusu YMusic</string>
+    <string name="feedback_email_subject">Maoni kuhusu Spark Music</string>
     <string name="feedback_prefilled_note">Zote mbili hufunguka maelezo yakiwa tayari yamejazwa. Yakikosekana, yabandike — bila hayo hatuwezi kusaidia.</string>
     <string name="feedback_reports_off_title">Ripoti zisizojulikana zimezimwa</string>
-    <string name="feedback_reports_off_message">Ili kuchunguza tatizo lako tunahitaji kumbukumbu za programu hii. Gusa Endelea na YMusic itawasha tena ripoti zisizojulikana na kutuma kumbukumbu.</string>
+    <string name="feedback_reports_off_message">Ili kuchunguza tatizo lako tunahitaji kumbukumbu za programu hii. Gusa Endelea na Spark Music itawasha tena ripoti zisizojulikana na kutuma kumbukumbu.</string>
     <string name="feedback_reports_off_note">Hakuna jina, barua pepe wala akaunti inayotumwa. Unaweza kuzima ripoti tena kwenye Mipangilio.</string>
     <string name="feedback_continue">Endelea</string>
     <string name="feedback_sentry_link">au kupitia Sentry</string>
@@ -339,7 +339,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Ingia ukitumia YouTube</string>
-    <string name="signin_preface_subtitle">na upate vipengele vyote vya YouTube ndani ya YMusic</string>
+    <string name="signin_preface_subtitle">na upate vipengele vyote vya YouTube ndani ya Spark Music</string>
     <string name="signin_enables">Kuingia katika akaunti huwezesha:</string>
     <string name="signin_feature_home">Mipasho ya mwanzo ya YouTube iliyowekwa mapendeleo yako</string>
     <string name="signin_feature_subscriptions">Mipasho ya usajili</string>
@@ -352,8 +352,8 @@
     <string name="signin_screen_title">Ingia</string>
     <string name="signin_loading">Inapakia ukurasa wa kuingia…</string>
     <string name="signin_unavailable">Kuingia katika akaunti bado hakupatikani kwenye kifaa hiki</string>
-    <string name="signin_qr_title">Changanua ukitumia programu ya YMusic</string>
-    <string name="signin_qr_hint">Kwenye simu yako, fungua YMusic → Mipangilio → Unganisha vifaa → Fungua kamera, kisha changanua msimbo huu.</string>
+    <string name="signin_qr_title">Changanua ukitumia programu ya Spark Music</string>
+    <string name="signin_qr_hint">Kwenye simu yako, fungua Spark Music → Mipangilio → Unganisha vifaa → Fungua kamera, kisha changanua msimbo huu.</string>
     <string name="signin_qr_waiting">Inasubiri simu…</string>
     <string name="signin_qr_sas_hint">Simu yako itaonyesha msimbo huu huu. Tuma tu ikiwa inalingana.</string>
     <string name="signin_or_paste">Au bandika vidakuzi kutoka kwenye kivinjari</string>
@@ -379,11 +379,11 @@
     <string name="signin_paste_no_cookie_title">Ombi hilo halina vidakuzi</string>
     <string name="signin_paste_no_cookie_body">Tumia Copy as cURL kwenye ombi lingine, ikiwezekana Fetch/XHR, kwa mfano:\nwww.youtube.com/generate_204\nwww.youtube.com/getDatasyncIdsEndpoint</string>
     <string name="signin_paste_no_cookie_ok">Nimeelewa</string>
-    <string name="cd_device_link_qr">Msimbo wa QR wa kuchanganua ukitumia programu ya YMusic</string>
+    <string name="cd_device_link_qr">Msimbo wa QR wa kuchanganua ukitumia programu ya Spark Music</string>
     <string name="settings_link_devices">Unganisha vifaa</string>
     <string name="settings_link_devices_hint">Ingia kwenye kompyuta kwa kuchanganua msimbo wake wa QR</string>
     <string name="device_link_title">Unganisha vifaa</string>
-    <string name="device_link_intro">Changanua msimbo wa QR unaoonyeshwa na YMusic kwenye kompyuta yako. Simu hii lazima iwe tayari imeingia katika akaunti.</string>
+    <string name="device_link_intro">Changanua msimbo wa QR unaoonyeshwa na Spark Music kwenye kompyuta yako. Simu hii lazima iwe tayari imeingia katika akaunti.</string>
     <string name="device_link_open_camera">Fungua kamera</string>
     <string name="device_link_scan_hint">Elekeza kamera kwenye msimbo wa QR wa kompyuta</string>
     <string name="device_link_sas_hint">Msimbo huu lazima ulingane na wa kompyuta. Usipolingana, gusa Ghairi.</string>
@@ -549,8 +549,8 @@
     <string name="folder_picker_use_folder">Tumia folda hii</string>
     <string name="folder_picker_empty">Hakuna folda hapa</string>
     <string name="folder_picker_storage_denied">Ruhusu ufikiaji wa faili zako za muziki katika mipangilio ili kuchagua folda.</string>
-    <string name="folder_picker_companion_message">Kifaa hiki hakina kichaguzi cha folda. Ili kuchagua folda, pakua na usakinishe YMusic Files, programu ndogo saidizi ya YMusic, kutoka kiungo hiki, kisha ujaribu tena.</string>
-    <string name="folder_picker_companion_update">YMusic Files inahitaji kusasishwa ili ifanye kazi na toleo hili la YMusic. Pakua na usakinishe toleo jipya zaidi kutoka kiungo hiki, kisha ujaribu tena.</string>
+    <string name="folder_picker_companion_message">Kifaa hiki hakina kichaguzi cha folda. Ili kuchagua folda, pakua na usakinishe Spark Music Files, programu ndogo saidizi ya Spark Music, kutoka kiungo hiki, kisha ujaribu tena.</string>
+    <string name="folder_picker_companion_update">Spark Music Files inahitaji kusasishwa ili ifanye kazi na toleo hili la Spark Music. Pakua na usakinishe toleo jipya zaidi kutoka kiungo hiki, kisha ujaribu tena.</string>
     <string name="folder_picker_companion_open">Fungua kiungo</string>
     <string name="folder_picker_missing">Kifaa hiki hakina kichagua folda, kwa hivyo folda haiwezi kuchaguliwa.</string>
     <string name="error_supervised_account">Akaunti hii ya Google inasimamiwa, kwa hiyo YouTube haiwezi kutumika hapa. Toka au badilisha utumie akaunti nyingine.</string>
@@ -599,7 +599,7 @@
     <string name="video_details_delete_message">Ungependa kufuta kabisa maoni yako na majibu yake yote?</string>
     <string name="video_details_deleted">Maoni yamefutwa</string>
     <string name="cookie_protect_title">Ungependa kulinda maelezo yako ya kuingia kwa nenosiri?</string>
-    <string name="cookie_protect_body">Maelezo yako ya kuingia yamehifadhiwa kwenye kompyuta hii, ambapo programu nyingine unazotumia zinaweza kuyasoma. Weka nenosiri ili kuyafunga; YMusic italiuliza kila inapoanza.</string>
+    <string name="cookie_protect_body">Maelezo yako ya kuingia yamehifadhiwa kwenye kompyuta hii, ambapo programu nyingine unazotumia zinaweza kuyasoma. Weka nenosiri ili kuyafunga; Spark Music italiuliza kila inapoanza.</string>
     <string name="cookie_password">Nenosiri</string>
     <string name="cookie_protect_confirm">Thibitisha nenosiri</string>
     <string name="cookie_protect_mismatch">Manenosiri hayalingani.</string>
@@ -615,7 +615,7 @@
     <string name="cookie_unlock_sign_out">Ondoka</string>
     <string name="cookie_unlock_sign_out_hint">Huondoa maelezo haya ya kuingia yaliyohifadhiwa.</string>
     <string name="cookie_unlock_sign_out_title">Ungependa kuondoka?</string>
-    <string name="cookie_unlock_sign_out_body">Hii huondoa maelezo ya kuingia yaliyohifadhiwa kwenye kompyuta hii. Ili uingie tena, changanua msimbo wa QR ukitumia programu ya YMusic.</string>
+    <string name="cookie_unlock_sign_out_body">Hii huondoa maelezo ya kuingia yaliyohifadhiwa kwenye kompyuta hii. Ili uingie tena, changanua msimbo wa QR ukitumia programu ya Spark Music.</string>
     <string name="menu_details_comments">Maelezo na maoni</string>
     <string name="menu_search_lyrics">Tafuta maneno ya wimbo</string>
     <string name="menu_speed_pitch">Kasi na kiimbo</string>
@@ -627,7 +627,7 @@
     <string name="cd_move_to_top">Hamisha juu</string>
     <string name="dialog_undo">Tendua</string>
     <string name="dialog_save">Hifadhi</string>
-    <string name="upgraded_message">YMusic imesasishwa hadi %1$s</string>
+    <string name="upgraded_message">Spark Music imesasishwa hadi %1$s</string>
     <string name="upgraded_view_changelog">Angalia mabadiliko</string>
     <string name="menu_go_to_artist">Nenda kwa msanii</string>
     <string name="menu_go_to_album">Nenda kwa albamu</string>
@@ -666,9 +666,9 @@
     <string name="download_kbps">%1$d kbps</string>
 
     <!-- Windows refused a native library (desktop) -->
-    <string name="native_blocked">Windows imezuia sehemu ya YMusic.</string>
+    <string name="native_blocked">Windows imezuia sehemu ya Spark Music.</string>
     <string name="media_engine_unavailable">Muziki na video haviwezi kuchezwa hapa, lakini bado unaweza kuvinjari na kutafuta.</string>
-    <string name="native_blocked_help">Kwenye kompyuta ya kazini au shuleni, muombe msimamizi wako aruhusu YMusic. Kwenye kompyuta yako, angalia Smart App Control katika Windows Security.</string>
+    <string name="native_blocked_help">Kwenye kompyuta ya kazini au shuleni, muombe msimamizi wako aruhusu Spark Music. Kwenye kompyuta yako, angalia Smart App Control katika Windows Security.</string>
     <!-- A feed reloading in place (desktop) -->
     <string name="a11y_refreshing">Inaonyesha upya</string>
     <string name="a11y_loading">Inapakia</string>
@@ -696,5 +696,5 @@
     </plurals>
     <string name="downloads_cancel_selected_message">Kilichopakuliwa hadi sasa kitafutwa.</string>
     <string name="downloads_cancel_selected_keep">Usighairi</string>
-    <string name="data_dir_unusable">YMusic haiwezi kufungua folda yake ya data, %1$s. Hakikisha ni folda unayoweza kuandika ndani yake, kisha ufungue YMusic tena. (%2$s)</string>
+    <string name="data_dir_unusable">Spark Music haiwezi kufungua folda yake ya data, %1$s. Hakikisha ni folda unayoweza kuandika ndani yake, kisha ufungue Spark Music tena. (%2$s)</string>
 </resources>

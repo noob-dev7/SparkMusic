@@ -262,7 +262,7 @@
     <string name="settings_show_fps_hint">Másodpercenkénti képkockaszám megjelenítése a Most szól videón. A mérés leáll szüneteltetéskor vagy a képernyő elhagyásakor.</string>
     <string name="settings_licenses">Nyílt forráskódú licencek</string>
     <string name="settings_terms">Feltételek és adatvédelem</string>
-    <string name="settings_licenses_intro">A YMusic nyílt forráskódú, GNU GPL v3.0 licenc alatt. A következő összetevőket tartalmazza:</string>
+    <string name="settings_licenses_intro">A Spark Music nyílt forráskódú, GNU GPL v3.0 licenc alatt. A következő összetevőket tartalmazza:</string>
 
     <!-- Feedback -->
     <string name="feedback_intro">Írd meg, mi romlott el, vagy mit szeretnél látni, GitHubon vagy e-mailben. Csatold az alábbi anonim adataidat, hogy megtaláljuk a naplóidat és válaszolhassunk.</string>
@@ -278,10 +278,10 @@
     <string name="feedback_github_hint">Nyilvános. Hibákhoz és ötletekhez a legjobb — mások is követhetik és kiegészíthetik.</string>
     <string name="feedback_email_title">E-mail küldése ide: %1$s</string>
     <string name="feedback_email_hint">Privát. Fiókkal kapcsolatos vagy személyes kérdésekhez a legjobb.</string>
-    <string name="feedback_email_subject">YMusic visszajelzés</string>
+    <string name="feedback_email_subject">Spark Music visszajelzés</string>
     <string name="feedback_prefilled_note">Mindkettő a már kitöltött adatokkal nyílik meg. Ha hiányoznak, illeszd be őket — nélkülük nem tudunk segíteni.</string>
     <string name="feedback_reports_off_title">A névtelen jelentések ki vannak kapcsolva</string>
-    <string name="feedback_reports_off_message">A probléma kivizsgálásához szükségünk van az alkalmazás naplóira. Koppints a Folytatás gombra, és a YMusic újra bekapcsolja a névtelen jelentéseket, majd elküldi a naplókat.</string>
+    <string name="feedback_reports_off_message">A probléma kivizsgálásához szükségünk van az alkalmazás naplóira. Koppints a Folytatás gombra, és a Spark Music újra bekapcsolja a névtelen jelentéseket, majd elküldi a naplókat.</string>
     <string name="feedback_reports_off_note">Nem küldünk nevet, e-mailt vagy fiókot. A jelentéseket a Beállításokban újra kikapcsolhatod.</string>
     <string name="feedback_continue">Folytatás</string>
     <string name="feedback_sentry_link">vagy Sentryn keresztül</string>
@@ -339,7 +339,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Bejelentkezés YouTube-bal</string>
-    <string name="signin_preface_subtitle">és érd el az összes YouTube-funkciót a YMusicban</string>
+    <string name="signin_preface_subtitle">és érd el az összes YouTube-funkciót a Spark Musicban</string>
     <string name="signin_enables">A bejelentkezéssel elérhető:</string>
     <string name="signin_feature_home">Személyre szabott YouTube-kezdőlap</string>
     <string name="signin_feature_subscriptions">Feliratkozások hírfolyama</string>
@@ -352,8 +352,8 @@
     <string name="signin_screen_title">Bejelentkezés</string>
     <string name="signin_loading">Bejelentkezés betöltése…</string>
     <string name="signin_unavailable">A bejelentkezés még nem érhető el ezen az eszközön</string>
-    <string name="signin_qr_title">Olvasd be a YMusic alkalmazással</string>
-    <string name="signin_qr_hint">A telefonodon nyisd meg: YMusic → Beállítások → Eszközök összekapcsolása → Kamera megnyitása, majd olvasd be ezt a kódot.</string>
+    <string name="signin_qr_title">Olvasd be a Spark Music alkalmazással</string>
+    <string name="signin_qr_hint">A telefonodon nyisd meg: Spark Music → Beállítások → Eszközök összekapcsolása → Kamera megnyitása, majd olvasd be ezt a kódot.</string>
     <string name="signin_qr_waiting">Várakozás a telefonra…</string>
     <string name="signin_qr_sas_hint">A telefonod ugyanezt a kódot fogja mutatni. Csak akkor küldd el, ha egyeznek.</string>
     <string name="signin_or_paste">Vagy illessz be sütiket egy böngészőből</string>
@@ -379,11 +379,11 @@
     <string name="signin_paste_no_cookie_title">Ebben a kérésben nincsenek sütik</string>
     <string name="signin_paste_no_cookie_body">Másolj cURL-ként egy másik kérést, lehetőleg Fetch/XHR típusút, például:\nwww.youtube.com/generate_204\nwww.youtube.com/getDatasyncIdsEndpoint</string>
     <string name="signin_paste_no_cookie_ok">Értem</string>
-    <string name="cd_device_link_qr">QR-kód a YMusic alkalmazással való beolvasáshoz</string>
+    <string name="cd_device_link_qr">QR-kód a Spark Music alkalmazással való beolvasáshoz</string>
     <string name="settings_link_devices">Eszközök összekapcsolása</string>
     <string name="settings_link_devices_hint">Jelentkezz be egy számítógépen a QR-kódja beolvasásával</string>
     <string name="device_link_title">Eszközök összekapcsolása</string>
-    <string name="device_link_intro">Olvasd be a számítógépen a YMusicban megjelenő QR-kódot. Ennek a telefonnak már bejelentkezve kell lennie.</string>
+    <string name="device_link_intro">Olvasd be a számítógépen a Spark Musicban megjelenő QR-kódot. Ennek a telefonnak már bejelentkezve kell lennie.</string>
     <string name="device_link_open_camera">Kamera megnyitása</string>
     <string name="device_link_scan_hint">Irányítsd a kamerát a számítógép QR-kódjára</string>
     <string name="device_link_sas_hint">Ennek a kódnak egyeznie kell a számítógépen lévővel. Ha nem egyezik, koppints a Mégse gombra.</string>
@@ -549,8 +549,8 @@
     <string name="folder_picker_use_folder">Ennek a mappának a használata</string>
     <string name="folder_picker_empty">Itt nincsenek mappák</string>
     <string name="folder_picker_storage_denied">Mappa kiválasztásához engedélyezd a zenefájlokhoz való hozzáférést a beállításokban.</string>
-    <string name="folder_picker_companion_message">Ezen az eszközön nincs mappaválasztó. Mappák kiválasztásához töltsd le és telepítsd erről a linkről a YMusic Files-t, a YMusic kis segédalkalmazását, majd próbáld újra.</string>
-    <string name="folder_picker_companion_update">A YMusic Files frissítésre szorul, hogy működjön a YMusic ezen verziójával. Töltsd le és telepítsd a legújabb verziót erről a linkről, majd próbáld újra.</string>
+    <string name="folder_picker_companion_message">Ezen az eszközön nincs mappaválasztó. Mappák kiválasztásához töltsd le és telepítsd erről a linkről a Spark Music Files-t, a Spark Music kis segédalkalmazását, majd próbáld újra.</string>
+    <string name="folder_picker_companion_update">A Spark Music Files frissítésre szorul, hogy működjön a Spark Music ezen verziójával. Töltsd le és telepítsd a legújabb verziót erről a linkről, majd próbáld újra.</string>
     <string name="folder_picker_companion_open">Link megnyitása</string>
     <string name="folder_picker_missing">Ezen az eszközön nincs mappaválasztó, ezért nem lehet mappát választani.</string>
     <string name="error_supervised_account">Ez a Google-fiók felügyelt, ezért a YouTube itt nem használható. Jelentkezz ki, vagy válts másik fiókra.</string>
@@ -599,7 +599,7 @@
     <string name="video_details_delete_message">Véglegesen törlöd a hozzászólásodat és az összes rá érkezett választ?</string>
     <string name="video_details_deleted">Hozzászólás törölve</string>
     <string name="cookie_protect_title">Jelszóval véded a bejelentkezésed?</string>
-    <string name="cookie_protect_body">A bejelentkezésed ezen a számítógépen van mentve, ahol az általad futtatott más alkalmazások is olvashatják. Állíts be jelszót a zárolásához; a YMusic minden indításkor kérni fogja.</string>
+    <string name="cookie_protect_body">A bejelentkezésed ezen a számítógépen van mentve, ahol az általad futtatott más alkalmazások is olvashatják. Állíts be jelszót a zárolásához; a Spark Music minden indításkor kérni fogja.</string>
     <string name="cookie_password">Jelszó</string>
     <string name="cookie_protect_confirm">Jelszó megerősítése</string>
     <string name="cookie_protect_mismatch">A jelszavak nem egyeznek.</string>
@@ -615,7 +615,7 @@
     <string name="cookie_unlock_sign_out">Kijelentkezés</string>
     <string name="cookie_unlock_sign_out_hint">Törli ezt a mentett bejelentkezést.</string>
     <string name="cookie_unlock_sign_out_title">Kijelentkezel?</string>
-    <string name="cookie_unlock_sign_out_body">Ezzel törlöd a mentett bejelentkezést erről a számítógépről. Az újbóli bejelentkezéshez olvasd be a QR-kódot a YMusic alkalmazással.</string>
+    <string name="cookie_unlock_sign_out_body">Ezzel törlöd a mentett bejelentkezést erről a számítógépről. Az újbóli bejelentkezéshez olvasd be a QR-kódot a Spark Music alkalmazással.</string>
     <string name="menu_details_comments">Részletek és hozzászólások</string>
     <string name="menu_search_lyrics">Dalszöveg keresése</string>
     <string name="menu_speed_pitch">Sebesség és hangmagasság</string>
@@ -627,7 +627,7 @@
     <string name="cd_move_to_top">Áthelyezés a tetejére</string>
     <string name="dialog_undo">Visszavonás</string>
     <string name="dialog_save">Mentés</string>
-    <string name="upgraded_message">A YMusic frissült erre: %1$s</string>
+    <string name="upgraded_message">A Spark Music frissült erre: %1$s</string>
     <string name="upgraded_view_changelog">Változások megtekintése</string>
     <string name="menu_go_to_artist">Ugrás az előadóhoz</string>
     <string name="menu_go_to_album">Ugrás az albumhoz</string>
@@ -666,9 +666,9 @@
     <string name="download_kbps">%1$d kbps</string>
 
     <!-- Windows refused a native library (desktop) -->
-    <string name="native_blocked">A Windows letiltotta a YMusic egy részét.</string>
+    <string name="native_blocked">A Windows letiltotta a Spark Music egy részét.</string>
     <string name="media_engine_unavailable">A zene és a videók itt nem játszhatók le, de továbbra is böngészhetsz és kereshetsz.</string>
-    <string name="native_blocked_help">Munkahelyi vagy iskolai gépen kérd meg a rendszergazdát, hogy engedélyezze a YMusicot. A saját gépeden ellenőrizd a Smart App Control beállítást a Windows biztonságban.</string>
+    <string name="native_blocked_help">Munkahelyi vagy iskolai gépen kérd meg a rendszergazdát, hogy engedélyezze a Spark Musicot. A saját gépeden ellenőrizd a Smart App Control beállítást a Windows biztonságban.</string>
     <!-- A feed reloading in place (desktop) -->
     <string name="a11y_refreshing">Frissítés</string>
     <string name="a11y_loading">Betöltés</string>
@@ -696,5 +696,5 @@
     </plurals>
     <string name="downloads_cancel_selected_message">Az eddig letöltött rész törlődik.</string>
     <string name="downloads_cancel_selected_keep">Megtartás</string>
-    <string name="data_dir_unusable">A YMusic nem tudja megnyitni az adatmappáját (%1$s). Győződj meg róla, hogy olyan mappa, amelybe írhatsz, majd nyisd meg újra a YMusicot. (%2$s)</string>
+    <string name="data_dir_unusable">A Spark Music nem tudja megnyitni az adatmappáját (%1$s). Győződj meg róla, hogy olyan mappa, amelybe írhatsz, majd nyisd meg újra a Spark Musicot. (%2$s)</string>
 </resources>

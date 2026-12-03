@@ -187,7 +187,7 @@ internal fun DrawerLinks(onCheckUpdate: (() -> Unit)?, updateWaiting: Boolean, w
                 }
             }
         }
-        HeaderLink("pearlspark") { uriHandler.openUri("https://t.me/pearlspark") }
+        HeaderLink("Spark Music") { uriHandler.openUri("https://t.me/pearlspark") }
     }
 }
 

@@ -15,7 +15,7 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "PearlSpark"
+rootProject.name = "SparkMusic"
 
 include(":commonUi")
 include(":image-loader")

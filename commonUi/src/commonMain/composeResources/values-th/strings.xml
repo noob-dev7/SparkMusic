@@ -257,7 +257,7 @@
     <string name="settings_show_fps_hint">แสดงจำนวนภาพต่อวินาทีซ้อนบนวิดีโอที่กำลังเล่น การวัดจะหยุดเมื่อหยุดชั่วคราวหรือออกจากหน้าจอนั้น</string>
     <string name="settings_licenses">ใบอนุญาตโอเพนซอร์ส</string>
     <string name="settings_terms">ข้อกำหนดและความเป็นส่วนตัว</string>
-    <string name="settings_licenses_intro">YMusic เป็นโอเพนซอร์สภายใต้ GNU GPL v3.0 และมีส่วนประกอบต่อไปนี้:</string>
+    <string name="settings_licenses_intro">Spark Music เป็นโอเพนซอร์สภายใต้ GNU GPL v3.0 และมีส่วนประกอบต่อไปนี้:</string>
 
     <!-- Feedback -->
     <string name="feedback_intro">บอกเราว่าเกิดปัญหาอะไรหรืออยากเห็นอะไร ผ่าน GitHub หรืออีเมล แนบข้อมูลนิรนามด้านล่างเพื่อให้เราหาบันทึกของคุณและตอบกลับได้</string>
@@ -273,10 +273,10 @@
     <string name="feedback_github_hint">สาธารณะ เหมาะสำหรับบั๊กและไอเดีย — คนอื่นติดตามและเพิ่มเติมได้</string>
     <string name="feedback_email_title">ส่งอีเมลถึง %1$s</string>
     <string name="feedback_email_hint">ส่วนตัว เหมาะสำหรับคำถามเกี่ยวกับบัญชีหรือเรื่องส่วนตัว</string>
-    <string name="feedback_email_subject">ความคิดเห็นเกี่ยวกับ YMusic</string>
+    <string name="feedback_email_subject">ความคิดเห็นเกี่ยวกับ Spark Music</string>
     <string name="feedback_prefilled_note">ทั้งสองแบบจะเปิดพร้อมข้อมูลที่กรอกไว้แล้ว หากไม่มี ให้วางข้อมูลลงไป — หากไม่มีข้อมูลนี้เราช่วยไม่ได้</string>
     <string name="feedback_reports_off_title">รายงานแบบไม่ระบุตัวตนปิดอยู่</string>
-    <string name="feedback_reports_off_message">เพื่อตรวจสอบปัญหาของคุณ เราต้องใช้บันทึกของแอปนี้ แตะดำเนินการต่อ แล้ว YMusic จะเปิดรายงานแบบไม่ระบุตัวตนอีกครั้งและส่งบันทึก</string>
+    <string name="feedback_reports_off_message">เพื่อตรวจสอบปัญหาของคุณ เราต้องใช้บันทึกของแอปนี้ แตะดำเนินการต่อ แล้ว Spark Music จะเปิดรายงานแบบไม่ระบุตัวตนอีกครั้งและส่งบันทึก</string>
     <string name="feedback_reports_off_note">ไม่มีการส่งชื่อ อีเมล หรือบัญชี คุณปิดรายงานอีกครั้งได้ในการตั้งค่า</string>
     <string name="feedback_continue">ดำเนินการต่อ</string>
     <string name="feedback_sentry_link">หรือผ่าน Sentry</string>
@@ -334,7 +334,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">ลงชื่อเข้าใช้ด้วย YouTube</string>
-    <string name="signin_preface_subtitle">และใช้ฟีเจอร์ทั้งหมดของ YouTube ใน YMusic</string>
+    <string name="signin_preface_subtitle">และใช้ฟีเจอร์ทั้งหมดของ YouTube ใน Spark Music</string>
     <string name="signin_enables">การลงชื่อเข้าใช้จะเปิดใช้:</string>
     <string name="signin_feature_home">ฟีดหน้าแรก YouTube ที่ปรับให้เหมาะกับคุณ</string>
     <string name="signin_feature_subscriptions">ฟีดช่องที่ติดตาม</string>
@@ -347,8 +347,8 @@
     <string name="signin_screen_title">ลงชื่อเข้าใช้</string>
     <string name="signin_loading">กำลังโหลดการลงชื่อเข้าใช้…</string>
     <string name="signin_unavailable">ยังลงชื่อเข้าใช้บนอุปกรณ์นี้ไม่ได้</string>
-    <string name="signin_qr_title">สแกนด้วยแอป YMusic</string>
-    <string name="signin_qr_hint">บนโทรศัพท์ ให้เปิด YMusic → การตั้งค่า → ลิงก์อุปกรณ์ → เปิดกล้อง แล้วสแกนโค้ดนี้</string>
+    <string name="signin_qr_title">สแกนด้วยแอป Spark Music</string>
+    <string name="signin_qr_hint">บนโทรศัพท์ ให้เปิด Spark Music → การตั้งค่า → ลิงก์อุปกรณ์ → เปิดกล้อง แล้วสแกนโค้ดนี้</string>
     <string name="signin_qr_waiting">กำลังรอโทรศัพท์…</string>
     <string name="signin_qr_sas_hint">โทรศัพท์ของคุณจะแสดงโค้ดเดียวกันนี้ ส่งเฉพาะเมื่อโค้ดตรงกัน</string>
     <string name="signin_or_paste">หรือวางคุกกี้จากเบราว์เซอร์</string>
@@ -374,11 +374,11 @@
     <string name="signin_paste_no_cookie_title">คำขอนั้นไม่มีคุกกี้</string>
     <string name="signin_paste_no_cookie_body">ใช้ Copy as cURL จากคำขออื่น โดยควรเป็น Fetch/XHR เช่น:\nwww.youtube.com/generate_204\nwww.youtube.com/getDatasyncIdsEndpoint</string>
     <string name="signin_paste_no_cookie_ok">เข้าใจแล้ว</string>
-    <string name="cd_device_link_qr">คิวอาร์โค้ดสำหรับสแกนด้วยแอป YMusic</string>
+    <string name="cd_device_link_qr">คิวอาร์โค้ดสำหรับสแกนด้วยแอป Spark Music</string>
     <string name="settings_link_devices">ลิงก์อุปกรณ์</string>
     <string name="settings_link_devices_hint">ลงชื่อเข้าใช้บนคอมพิวเตอร์ด้วยการสแกนคิวอาร์โค้ด</string>
     <string name="device_link_title">ลิงก์อุปกรณ์</string>
-    <string name="device_link_intro">สแกนคิวอาร์โค้ดที่แสดงใน YMusic บนคอมพิวเตอร์ของคุณ โทรศัพท์เครื่องนี้ต้องลงชื่อเข้าใช้อยู่แล้ว</string>
+    <string name="device_link_intro">สแกนคิวอาร์โค้ดที่แสดงใน Spark Music บนคอมพิวเตอร์ของคุณ โทรศัพท์เครื่องนี้ต้องลงชื่อเข้าใช้อยู่แล้ว</string>
     <string name="device_link_open_camera">เปิดกล้อง</string>
     <string name="device_link_scan_hint">หันกล้องไปที่คิวอาร์โค้ดบนคอมพิวเตอร์</string>
     <string name="device_link_sas_hint">โค้ดนี้ต้องตรงกับบนคอมพิวเตอร์ หากไม่ตรง ให้แตะยกเลิก</string>
@@ -540,8 +540,8 @@
     <string name="folder_picker_use_folder">ใช้โฟลเดอร์นี้</string>
     <string name="folder_picker_empty">ไม่มีโฟลเดอร์ที่นี่</string>
     <string name="folder_picker_storage_denied">อนุญาตให้เข้าถึงไฟล์เพลงของคุณในการตั้งค่าเพื่อเลือกโฟลเดอร์</string>
-    <string name="folder_picker_companion_message">อุปกรณ์นี้ไม่มีตัวเลือกโฟลเดอร์ หากต้องการเลือกโฟลเดอร์ ให้ดาวน์โหลดและติดตั้ง YMusic Files ซึ่งเป็นแอปผู้ช่วยขนาดเล็กสำหรับ YMusic จากลิงก์นี้ แล้วลองอีกครั้ง</string>
-    <string name="folder_picker_companion_update">ต้องอัปเดต YMusic Files เพื่อให้ใช้งานกับ YMusic เวอร์ชันนี้ได้ ดาวน์โหลดและติดตั้งเวอร์ชันล่าสุดจากลิงก์นี้ แล้วลองอีกครั้ง</string>
+    <string name="folder_picker_companion_message">อุปกรณ์นี้ไม่มีตัวเลือกโฟลเดอร์ หากต้องการเลือกโฟลเดอร์ ให้ดาวน์โหลดและติดตั้ง Spark Music Files ซึ่งเป็นแอปผู้ช่วยขนาดเล็กสำหรับ Spark Music จากลิงก์นี้ แล้วลองอีกครั้ง</string>
+    <string name="folder_picker_companion_update">ต้องอัปเดต Spark Music Files เพื่อให้ใช้งานกับ Spark Music เวอร์ชันนี้ได้ ดาวน์โหลดและติดตั้งเวอร์ชันล่าสุดจากลิงก์นี้ แล้วลองอีกครั้ง</string>
     <string name="folder_picker_companion_open">เปิดลิงก์</string>
     <string name="folder_picker_missing">อุปกรณ์นี้ไม่มีตัวเลือกโฟลเดอร์ จึงเลือกโฟลเดอร์ไม่ได้</string>
     <string name="error_supervised_account">บัญชี Google นี้อยู่ภายใต้การดูแล จึงใช้ YouTube ที่นี่ไม่ได้ ออกจากระบบหรือเปลี่ยนไปใช้บัญชีอื่น</string>
@@ -590,7 +590,7 @@
     <string name="video_details_delete_message">ลบความคิดเห็นของคุณและการตอบกลับทั้งหมดอย่างถาวรไหม</string>
     <string name="video_details_deleted">ลบความคิดเห็นแล้ว</string>
     <string name="cookie_protect_title">ป้องกันข้อมูลลงชื่อเข้าใช้ด้วยรหัสผ่านไหม</string>
-    <string name="cookie_protect_body">ข้อมูลลงชื่อเข้าใช้ของคุณบันทึกไว้ในคอมพิวเตอร์เครื่องนี้ ซึ่งแอปอื่นที่คุณเรียกใช้สามารถอ่านได้ ตั้งรหัสผ่านเพื่อล็อกไว้ แล้ว YMusic จะขอรหัสผ่านทุกครั้งที่เริ่มทำงาน</string>
+    <string name="cookie_protect_body">ข้อมูลลงชื่อเข้าใช้ของคุณบันทึกไว้ในคอมพิวเตอร์เครื่องนี้ ซึ่งแอปอื่นที่คุณเรียกใช้สามารถอ่านได้ ตั้งรหัสผ่านเพื่อล็อกไว้ แล้ว Spark Music จะขอรหัสผ่านทุกครั้งที่เริ่มทำงาน</string>
     <string name="cookie_password">รหัสผ่าน</string>
     <string name="cookie_protect_confirm">ยืนยันรหัสผ่าน</string>
     <string name="cookie_protect_mismatch">รหัสผ่านไม่ตรงกัน</string>
@@ -606,7 +606,7 @@
     <string name="cookie_unlock_sign_out">ออกจากระบบ</string>
     <string name="cookie_unlock_sign_out_hint">ลบข้อมูลลงชื่อเข้าใช้ที่บันทึกไว้นี้</string>
     <string name="cookie_unlock_sign_out_title">ออกจากระบบไหม</string>
-    <string name="cookie_unlock_sign_out_body">การดำเนินการนี้จะลบข้อมูลลงชื่อเข้าใช้ที่บันทึกไว้ออกจากคอมพิวเตอร์เครื่องนี้ หากต้องการลงชื่อเข้าใช้อีกครั้ง ให้สแกนคิวอาร์โค้ดด้วยแอป YMusic</string>
+    <string name="cookie_unlock_sign_out_body">การดำเนินการนี้จะลบข้อมูลลงชื่อเข้าใช้ที่บันทึกไว้ออกจากคอมพิวเตอร์เครื่องนี้ หากต้องการลงชื่อเข้าใช้อีกครั้ง ให้สแกนคิวอาร์โค้ดด้วยแอป Spark Music</string>
     <string name="menu_details_comments">รายละเอียดและความคิดเห็น</string>
     <string name="menu_search_lyrics">ค้นหาเนื้อเพลง</string>
     <string name="menu_speed_pitch">ความเร็วและระดับเสียง</string>
@@ -618,7 +618,7 @@
     <string name="cd_move_to_top">ย้ายไปบนสุด</string>
     <string name="dialog_undo">เลิกทำ</string>
     <string name="dialog_save">บันทึก</string>
-    <string name="upgraded_message">อัปเดต YMusic เป็น %1$s แล้ว</string>
+    <string name="upgraded_message">อัปเดต Spark Music เป็น %1$s แล้ว</string>
     <string name="upgraded_view_changelog">ดูบันทึกการเปลี่ยนแปลง</string>
     <string name="menu_go_to_artist">ไปที่ศิลปิน</string>
     <string name="menu_go_to_album">ไปที่อัลบั้ม</string>
@@ -657,9 +657,9 @@
     <string name="download_kbps">%1$d kbps</string>
 
     <!-- Windows refused a native library (desktop) -->
-    <string name="native_blocked">Windows บล็อกบางส่วนของ YMusic</string>
+    <string name="native_blocked">Windows บล็อกบางส่วนของ Spark Music</string>
     <string name="media_engine_unavailable">ไม่สามารถเล่นเพลงและวิดีโอที่นี่ได้ แต่คุณยังเรียกดูและค้นหาได้</string>
-    <string name="native_blocked_help">หากเป็นพีซีของที่ทำงานหรือโรงเรียน โปรดขอให้ผู้ดูแลระบบอนุญาต YMusic หากเป็นพีซีส่วนตัว โปรดตรวจสอบ Smart App Control ในความปลอดภัยของ Windows</string>
+    <string name="native_blocked_help">หากเป็นพีซีของที่ทำงานหรือโรงเรียน โปรดขอให้ผู้ดูแลระบบอนุญาต Spark Music หากเป็นพีซีส่วนตัว โปรดตรวจสอบ Smart App Control ในความปลอดภัยของ Windows</string>
     <!-- A feed reloading in place (desktop) -->
     <string name="a11y_refreshing">กำลังรีเฟรช</string>
     <string name="a11y_loading">กำลังโหลด</string>
@@ -683,5 +683,5 @@
     </plurals>
     <string name="downloads_cancel_selected_message">ส่วนที่ดาวน์โหลดไปแล้วจะถูกลบ</string>
     <string name="downloads_cancel_selected_keep">เก็บไว้</string>
-    <string name="data_dir_unusable">YMusic เปิดโฟลเดอร์ข้อมูลของแอป %1$s ไม่ได้ ตรวจสอบว่าเป็นโฟลเดอร์ที่คุณเขียนได้ แล้วเปิด YMusic อีกครั้ง (%2$s)</string>
+    <string name="data_dir_unusable">Spark Music เปิดโฟลเดอร์ข้อมูลของแอป %1$s ไม่ได้ ตรวจสอบว่าเป็นโฟลเดอร์ที่คุณเขียนได้ แล้วเปิด Spark Music อีกครั้ง (%2$s)</string>
 </resources>

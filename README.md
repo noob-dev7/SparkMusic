@@ -2,7 +2,7 @@
   <img src="desktopApp/ymusic.png" alt="YMusic logo" width="112" height="112">
 </p>
 
-<h1 align="center">Pearl Spark</h1>
+<h1 align="center">Spark Music</h1>
 
 <p align="center">
   Music and videos from YouTube, plus your own library. One open-source app for Android, desktop and iOS.

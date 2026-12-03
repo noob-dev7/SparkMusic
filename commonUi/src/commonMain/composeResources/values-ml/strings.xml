@@ -262,7 +262,7 @@
     <string name="settings_show_fps_hint">Now Playing വീഡിയോയുടെ മുകളിൽ ഓരോ സെക്കൻഡിലെയും ഫ്രെയിമുകൾ കാണിക്കുക. താൽക്കാലികമായി നിർത്തുമ്പോഴോ ആ സ്ക്രീനിൽ നിന്ന് പുറത്തുപോകുമ്പോഴോ അളക്കൽ നിർത്തും.</string>
     <string name="settings_licenses">ഓപ്പൺ സോഴ്‌സ് ലൈസൻസുകൾ</string>
     <string name="settings_terms">നിബന്ധനകളും സ്വകാര്യതയും</string>
-    <string name="settings_licenses_intro">YMusic GNU GPL v3.0 പ്രകാരം ഓപ്പൺ സോഴ്‌സ് ആണ്. ഇതിൽ ഈ ഘടകങ്ങൾ ഉൾപ്പെടുന്നു:</string>
+    <string name="settings_licenses_intro">Spark Music GNU GPL v3.0 പ്രകാരം ഓപ്പൺ സോഴ്‌സ് ആണ്. ഇതിൽ ഈ ഘടകങ്ങൾ ഉൾപ്പെടുന്നു:</string>
 
     <!-- Feedback -->
     <string name="feedback_intro">എന്താണ് തകരാറിലായതെന്നോ നിങ്ങൾ എന്താണ് കാണാൻ ആഗ്രഹിക്കുന്നതെന്നോ GitHub-ലോ ഇമെയിലിലോ ഞങ്ങളെ അറിയിക്കൂ. നിങ്ങളുടെ ലോഗുകൾ കണ്ടെത്തി മറുപടി നൽകാൻ താഴെയുള്ള അജ്ഞാത വിവരങ്ങൾ ഉൾപ്പെടുത്തുക.</string>
@@ -278,10 +278,10 @@
     <string name="feedback_github_hint">പൊതുവായത്. ബഗുകൾക്കും ആശയങ്ങൾക്കും മികച്ചത് — മറ്റുള്ളവർക്ക് പിന്തുടരാനും ചേർക്കാനും കഴിയും.</string>
     <string name="feedback_email_title">%1$s-ലേക്ക് ഇമെയിൽ അയയ്ക്കുക</string>
     <string name="feedback_email_hint">സ്വകാര്യം. അക്കൗണ്ട് അല്ലെങ്കിൽ വ്യക്തിപരമായ ചോദ്യങ്ങൾക്ക് മികച്ചത്.</string>
-    <string name="feedback_email_subject">YMusic ഫീഡ്‌ബാക്ക്</string>
+    <string name="feedback_email_subject">Spark Music ഫീഡ്‌ബാക്ക്</string>
     <string name="feedback_prefilled_note">രണ്ടും വിവരങ്ങൾ മുൻകൂട്ടി പൂരിപ്പിച്ചാണ് തുറക്കുന്നത്. ഇല്ലെങ്കിൽ, അത് ഒട്ടിക്കുക — അതില്ലാതെ ഞങ്ങൾക്ക് സഹായിക്കാനാവില്ല.</string>
     <string name="feedback_reports_off_title">അജ്ഞാത റിപ്പോർട്ടുകൾ ഓഫാണ്</string>
-    <string name="feedback_reports_off_message">നിങ്ങളുടെ പ്രശ്നം പരിശോധിക്കാൻ ഈ ആപ്പിന്റെ ലോഗുകൾ ആവശ്യമാണ്. തുടരുക ടാപ്പ് ചെയ്യുക, YMusic അജ്ഞാത റിപ്പോർട്ടുകൾ വീണ്ടും ഓണാക്കി ലോഗുകൾ അയയ്ക്കും.</string>
+    <string name="feedback_reports_off_message">നിങ്ങളുടെ പ്രശ്നം പരിശോധിക്കാൻ ഈ ആപ്പിന്റെ ലോഗുകൾ ആവശ്യമാണ്. തുടരുക ടാപ്പ് ചെയ്യുക, Spark Music അജ്ഞാത റിപ്പോർട്ടുകൾ വീണ്ടും ഓണാക്കി ലോഗുകൾ അയയ്ക്കും.</string>
     <string name="feedback_reports_off_note">പേരോ ഇമെയിലോ അക്കൗണ്ടോ അയയ്ക്കില്ല. ക്രമീകരണങ്ങളിൽ റിപ്പോർട്ടുകൾ വീണ്ടും ഓഫാക്കാം.</string>
     <string name="feedback_continue">തുടരുക</string>
     <string name="feedback_sentry_link">അല്ലെങ്കിൽ Sentry വഴി</string>
@@ -339,7 +339,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">YouTube ഉപയോഗിച്ച് സൈൻ ഇൻ ചെയ്യുക</string>
-    <string name="signin_preface_subtitle">YMusic-നുള്ളിൽ തന്നെ YouTube-ന്റെ എല്ലാ ഫീച്ചറുകളും നേടുക</string>
+    <string name="signin_preface_subtitle">Spark Music-നുള്ളിൽ തന്നെ YouTube-ന്റെ എല്ലാ ഫീച്ചറുകളും നേടുക</string>
     <string name="signin_enables">സൈൻ ഇൻ ചെയ്താൽ ലഭിക്കുന്നത്:</string>
     <string name="signin_feature_home">വ്യക്തിഗതമാക്കിയ YouTube ഹോം ഫീഡ്</string>
     <string name="signin_feature_subscriptions">സബ്‌സ്‌ക്രിപ്ഷൻ ഫീഡ്</string>
@@ -352,8 +352,8 @@
     <string name="signin_screen_title">സൈൻ ഇൻ</string>
     <string name="signin_loading">സൈൻ ഇൻ ലോഡ് ചെയ്യുന്നു…</string>
     <string name="signin_unavailable">ഈ ഉപകരണത്തിൽ സൈൻ ഇൻ ഇതുവരെ ലഭ്യമല്ല</string>
-    <string name="signin_qr_title">YMusic ആപ്പ് ഉപയോഗിച്ച് സ്കാൻ ചെയ്യുക</string>
-    <string name="signin_qr_hint">നിങ്ങളുടെ ഫോണിൽ YMusic തുറക്കുക → ക്രമീകരണങ്ങൾ → ഉപകരണങ്ങൾ ലിങ്ക് ചെയ്യുക → ക്യാമറ തുറക്കുക, തുടർന്ന് ഈ കോഡ് സ്കാൻ ചെയ്യുക.</string>
+    <string name="signin_qr_title">Spark Music ആപ്പ് ഉപയോഗിച്ച് സ്കാൻ ചെയ്യുക</string>
+    <string name="signin_qr_hint">നിങ്ങളുടെ ഫോണിൽ Spark Music തുറക്കുക → ക്രമീകരണങ്ങൾ → ഉപകരണങ്ങൾ ലിങ്ക് ചെയ്യുക → ക്യാമറ തുറക്കുക, തുടർന്ന് ഈ കോഡ് സ്കാൻ ചെയ്യുക.</string>
     <string name="signin_qr_waiting">ഫോണിനായി കാത്തിരിക്കുന്നു…</string>
     <string name="signin_qr_sas_hint">നിങ്ങളുടെ ഫോണിൽ ഇതേ കോഡ് കാണിക്കും. പൊരുത്തപ്പെട്ടാൽ മാത്രം അയയ്ക്കുക.</string>
     <string name="signin_or_paste">അല്ലെങ്കിൽ ബ്രൗസറിൽ നിന്ന് കുക്കികൾ ഒട്ടിക്കുക</string>
@@ -379,11 +379,11 @@
     <string name="signin_paste_no_cookie_title">ആ അഭ്യർത്ഥനയിൽ കുക്കികളില്ല</string>
     <string name="signin_paste_no_cookie_body">മറ്റൊരു അഭ്യർത്ഥനയിൽ നിന്ന് Copy as cURL ചെയ്യുക, Fetch/XHR ആണ് നല്ലത്, ഉദാഹരണത്തിന്:\nwww.youtube.com/generate_204\nwww.youtube.com/getDatasyncIdsEndpoint</string>
     <string name="signin_paste_no_cookie_ok">മനസ്സിലായി</string>
-    <string name="cd_device_link_qr">YMusic ആപ്പ് ഉപയോഗിച്ച് സ്കാൻ ചെയ്യാനുള്ള QR കോഡ്</string>
+    <string name="cd_device_link_qr">Spark Music ആപ്പ് ഉപയോഗിച്ച് സ്കാൻ ചെയ്യാനുള്ള QR കോഡ്</string>
     <string name="settings_link_devices">ഉപകരണങ്ങൾ ലിങ്ക് ചെയ്യുക</string>
     <string name="settings_link_devices_hint">കമ്പ്യൂട്ടറിന്റെ QR കോഡ് സ്കാൻ ചെയ്ത് അതിൽ സൈൻ ഇൻ ചെയ്യുക</string>
     <string name="device_link_title">ഉപകരണങ്ങൾ ലിങ്ക് ചെയ്യുക</string>
-    <string name="device_link_intro">നിങ്ങളുടെ കമ്പ്യൂട്ടറിലെ YMusic-ൽ കാണിക്കുന്ന QR കോഡ് സ്കാൻ ചെയ്യുക. ഈ ഫോണിൽ ഇതിനകം സൈൻ ഇൻ ചെയ്തിരിക്കണം.</string>
+    <string name="device_link_intro">നിങ്ങളുടെ കമ്പ്യൂട്ടറിലെ Spark Music-ൽ കാണിക്കുന്ന QR കോഡ് സ്കാൻ ചെയ്യുക. ഈ ഫോണിൽ ഇതിനകം സൈൻ ഇൻ ചെയ്തിരിക്കണം.</string>
     <string name="device_link_open_camera">ക്യാമറ തുറക്കുക</string>
     <string name="device_link_scan_hint">ക്യാമറ കമ്പ്യൂട്ടറിന്റെ QR കോഡിന് നേരെ പിടിക്കുക</string>
     <string name="device_link_sas_hint">ഈ കോഡ് കമ്പ്യൂട്ടറിലേതുമായി പൊരുത്തപ്പെടണം. ഇല്ലെങ്കിൽ, റദ്ദാക്കുക ടാപ്പ് ചെയ്യുക.</string>
@@ -549,8 +549,8 @@
     <string name="folder_picker_use_folder">ഈ ഫോൾഡർ ഉപയോഗിക്കുക</string>
     <string name="folder_picker_empty">ഇവിടെ ഫോൾഡറുകളൊന്നുമില്ല</string>
     <string name="folder_picker_storage_denied">ഫോൾഡർ തിരഞ്ഞെടുക്കാൻ ക്രമീകരണത്തിൽ നിങ്ങളുടെ സംഗീത ഫയലുകളിലേക്കുള്ള ആക്‌സസ് അനുവദിക്കുക.</string>
-    <string name="folder_picker_companion_message">ഈ ഉപകരണത്തിൽ ഫോൾഡർ പിക്കർ ഇല്ല. ഫോൾഡറുകൾ തിരഞ്ഞെടുക്കാൻ ഈ ലിങ്കിൽ നിന്ന് YMusic-നുള്ള ചെറിയ സഹായ ആപ്പായ YMusic Files ഡൗൺലോഡ് ചെയ്‌ത് ഇൻസ്‌റ്റാൾ ചെയ്‌ത ശേഷം വീണ്ടും ശ്രമിക്കുക.</string>
-    <string name="folder_picker_companion_update">YMusic-ന്റെ ഈ പതിപ്പിനൊപ്പം പ്രവർത്തിക്കാൻ YMusic Files അപ്‌ഡേറ്റ് ചെയ്യണം. ഈ ലിങ്കിൽ നിന്ന് ഏറ്റവും പുതിയ പതിപ്പ് ഡൗൺലോഡ് ചെയ്‌ത് ഇൻസ്‌റ്റാൾ ചെയ്‌ത ശേഷം വീണ്ടും ശ്രമിക്കുക.</string>
+    <string name="folder_picker_companion_message">ഈ ഉപകരണത്തിൽ ഫോൾഡർ പിക്കർ ഇല്ല. ഫോൾഡറുകൾ തിരഞ്ഞെടുക്കാൻ ഈ ലിങ്കിൽ നിന്ന് Spark Music-നുള്ള ചെറിയ സഹായ ആപ്പായ Spark Music Files ഡൗൺലോഡ് ചെയ്‌ത് ഇൻസ്‌റ്റാൾ ചെയ്‌ത ശേഷം വീണ്ടും ശ്രമിക്കുക.</string>
+    <string name="folder_picker_companion_update">Spark Music-ന്റെ ഈ പതിപ്പിനൊപ്പം പ്രവർത്തിക്കാൻ Spark Music Files അപ്‌ഡേറ്റ് ചെയ്യണം. ഈ ലിങ്കിൽ നിന്ന് ഏറ്റവും പുതിയ പതിപ്പ് ഡൗൺലോഡ് ചെയ്‌ത് ഇൻസ്‌റ്റാൾ ചെയ്‌ത ശേഷം വീണ്ടും ശ്രമിക്കുക.</string>
     <string name="folder_picker_companion_open">ലിങ്ക് തുറക്കുക</string>
     <string name="folder_picker_missing">ഈ ഉപകരണത്തിൽ ഫോൾഡർ പിക്കർ ഇല്ല, അതിനാൽ ഫോൾഡർ തിരഞ്ഞെടുക്കാനാകില്ല.</string>
     <string name="error_supervised_account">ഈ Google അക്കൗണ്ട് മേൽനോട്ടത്തിലാണ്, അതിനാൽ ഇവിടെ YouTube ഉപയോഗിക്കാനാകില്ല. സൈൻ ഔട്ട് ചെയ്യുക അല്ലെങ്കിൽ മറ്റൊരു അക്കൗണ്ടിലേക്ക് മാറുക.</string>
@@ -599,7 +599,7 @@
     <string name="video_details_delete_message">നിങ്ങളുടെ കമന്റും അതിന്റെ എല്ലാ മറുപടികളും ശാശ്വതമായി ഇല്ലാതാക്കണോ?</string>
     <string name="video_details_deleted">കമന്റ് ഇല്ലാതാക്കി</string>
     <string name="cookie_protect_title">നിങ്ങളുടെ സൈൻ ഇൻ പാസ്‌വേഡ് ഉപയോഗിച്ച് പരിരക്ഷിക്കണോ?</string>
-    <string name="cookie_protect_body">നിങ്ങളുടെ സൈൻ ഇൻ ഈ കമ്പ്യൂട്ടറിൽ സേവ് ചെയ്തിരിക്കുന്നു, നിങ്ങൾ പ്രവർത്തിപ്പിക്കുന്ന മറ്റ് ആപ്പുകൾക്ക് അത് വായിക്കാനാകും. അത് ലോക്ക് ചെയ്യാൻ ഒരു പാസ്‌വേഡ് സജ്ജമാക്കുക; ഓരോ തവണ തുടങ്ങുമ്പോഴും YMusic അത് ചോദിക്കും.</string>
+    <string name="cookie_protect_body">നിങ്ങളുടെ സൈൻ ഇൻ ഈ കമ്പ്യൂട്ടറിൽ സേവ് ചെയ്തിരിക്കുന്നു, നിങ്ങൾ പ്രവർത്തിപ്പിക്കുന്ന മറ്റ് ആപ്പുകൾക്ക് അത് വായിക്കാനാകും. അത് ലോക്ക് ചെയ്യാൻ ഒരു പാസ്‌വേഡ് സജ്ജമാക്കുക; ഓരോ തവണ തുടങ്ങുമ്പോഴും Spark Music അത് ചോദിക്കും.</string>
     <string name="cookie_password">പാസ്‌വേഡ്</string>
     <string name="cookie_protect_confirm">പാസ്‌വേഡ് സ്ഥിരീകരിക്കുക</string>
     <string name="cookie_protect_mismatch">പാസ്‌വേഡുകൾ പൊരുത്തപ്പെടുന്നില്ല.</string>
@@ -615,7 +615,7 @@
     <string name="cookie_unlock_sign_out">സൈൻ ഔട്ട്</string>
     <string name="cookie_unlock_sign_out_hint">സേവ് ചെയ്ത ഈ സൈൻ ഇൻ നീക്കം ചെയ്യുന്നു.</string>
     <string name="cookie_unlock_sign_out_title">സൈൻ ഔട്ട് ചെയ്യണോ?</string>
-    <string name="cookie_unlock_sign_out_body">ഇത് ഈ കമ്പ്യൂട്ടറിൽ നിന്ന് സേവ് ചെയ്ത സൈൻ ഇൻ നീക്കം ചെയ്യും. വീണ്ടും സൈൻ ഇൻ ചെയ്യാൻ, YMusic ആപ്പ് ഉപയോഗിച്ച് QR കോഡ് സ്കാൻ ചെയ്യുക.</string>
+    <string name="cookie_unlock_sign_out_body">ഇത് ഈ കമ്പ്യൂട്ടറിൽ നിന്ന് സേവ് ചെയ്ത സൈൻ ഇൻ നീക്കം ചെയ്യും. വീണ്ടും സൈൻ ഇൻ ചെയ്യാൻ, Spark Music ആപ്പ് ഉപയോഗിച്ച് QR കോഡ് സ്കാൻ ചെയ്യുക.</string>
     <string name="menu_details_comments">വിശദാംശങ്ങളും കമന്റുകളും</string>
     <string name="menu_search_lyrics">വരികൾ തിരയുക</string>
     <string name="menu_speed_pitch">വേഗതയും പിച്ചും</string>
@@ -627,7 +627,7 @@
     <string name="cd_move_to_top">മുകളിലേക്ക് നീക്കുക</string>
     <string name="dialog_undo">പഴയപടിയാക്കുക</string>
     <string name="dialog_save">സംരക്ഷിക്കുക</string>
-    <string name="upgraded_message">YMusic %1$s-ലേക്ക് അപ്‌ഡേറ്റ് ചെയ്‌തു</string>
+    <string name="upgraded_message">Spark Music %1$s-ലേക്ക് അപ്‌ഡേറ്റ് ചെയ്‌തു</string>
     <string name="upgraded_view_changelog">മാറ്റങ്ങൾ കാണുക</string>
     <string name="menu_go_to_artist">ആർട്ടിസ്റ്റിലേക്ക് പോകുക</string>
     <string name="menu_go_to_album">ആൽബത്തിലേക്ക് പോകുക</string>
@@ -666,9 +666,9 @@
     <string name="download_kbps">%1$d kbps</string>
 
     <!-- Windows refused a native library (desktop) -->
-    <string name="native_blocked">Windows YMusic-ന്റെ ഒരു ഭാഗം തടഞ്ഞു.</string>
+    <string name="native_blocked">Windows Spark Music-ന്റെ ഒരു ഭാഗം തടഞ്ഞു.</string>
     <string name="media_engine_unavailable">ഇവിടെ സംഗീതവും വീഡിയോകളും പ്ലേ ചെയ്യാൻ കഴിയില്ല, എന്നാൽ നിങ്ങൾക്ക് ബ്രൗസ് ചെയ്യാനും തിരയാനും ഇപ്പോഴും കഴിയും.</string>
-    <string name="native_blocked_help">ജോലിസ്ഥലത്തെയോ സ്കൂളിലെയോ PC-യിൽ, YMusic അനുവദിക്കാൻ നിങ്ങളുടെ അഡ്മിനിസ്ട്രേറ്ററോട് ആവശ്യപ്പെടുക. നിങ്ങളുടെ സ്വന്തം PC-യിൽ, Windows Security-യിൽ Smart App Control പരിശോധിക്കുക.</string>
+    <string name="native_blocked_help">ജോലിസ്ഥലത്തെയോ സ്കൂളിലെയോ PC-യിൽ, Spark Music അനുവദിക്കാൻ നിങ്ങളുടെ അഡ്മിനിസ്ട്രേറ്ററോട് ആവശ്യപ്പെടുക. നിങ്ങളുടെ സ്വന്തം PC-യിൽ, Windows Security-യിൽ Smart App Control പരിശോധിക്കുക.</string>
     <!-- A feed reloading in place (desktop) -->
     <string name="a11y_refreshing">റിഫ്രഷ് ചെയ്യുന്നു</string>
     <string name="a11y_loading">ലോഡ് ചെയ്യുന്നു</string>
@@ -696,5 +696,5 @@
     </plurals>
     <string name="downloads_cancel_selected_message">ഇതുവരെ ഡൗൺലോഡ് ചെയ്തത് ഇല്ലാതാക്കും.</string>
     <string name="downloads_cancel_selected_keep">നിലനിർത്തുക</string>
-    <string name="data_dir_unusable">YMusic-ന് അതിന്റെ ഡാറ്റ ഫോൾഡർ, %1$s, തുറക്കാൻ കഴിയുന്നില്ല. നിങ്ങൾക്ക് എഴുതാൻ കഴിയുന്ന ഒരു ഫോൾഡറാണെന്ന് ഉറപ്പാക്കുക, തുടർന്ന് YMusic വീണ്ടും തുറക്കുക. (%2$s)</string>
+    <string name="data_dir_unusable">Spark Music-ന് അതിന്റെ ഡാറ്റ ഫോൾഡർ, %1$s, തുറക്കാൻ കഴിയുന്നില്ല. നിങ്ങൾക്ക് എഴുതാൻ കഴിയുന്ന ഒരു ഫോൾഡറാണെന്ന് ഉറപ്പാക്കുക, തുടർന്ന് Spark Music വീണ്ടും തുറക്കുക. (%2$s)</string>
 </resources>

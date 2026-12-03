@@ -257,7 +257,7 @@
     <string name="settings_show_fps_hint">在“正在播放”的视频上叠加显示每秒帧数。暂停或离开该页面时停止统计。</string>
     <string name="settings_licenses">开源许可</string>
     <string name="settings_terms">条款与隐私</string>
-    <string name="settings_licenses_intro">YMusic 基于 GNU GPL v3.0 开源，包含以下组件：</string>
+    <string name="settings_licenses_intro">Spark Music 基于 GNU GPL v3.0 开源，包含以下组件：</string>
 
     <!-- Feedback -->
     <string name="feedback_intro">通过 GitHub 或邮件告诉我们哪里出了问题，或你希望看到什么。请附上下方的匿名信息，方便我们找到你的日志并回复。</string>
@@ -273,10 +273,10 @@
     <string name="feedback_github_hint">公开。最适合反馈 Bug 和想法 — 其他人可以关注并补充。</string>
     <string name="feedback_email_title">发送邮件至 %1$s</string>
     <string name="feedback_email_hint">私密。最适合账号或个人问题。</string>
-    <string name="feedback_email_subject">YMusic 反馈</string>
+    <string name="feedback_email_subject">Spark Music 反馈</string>
     <string name="feedback_prefilled_note">两种方式打开时都会预先填好信息。如果缺失，请粘贴 — 没有这些信息我们无法提供帮助。</string>
     <string name="feedback_reports_off_title">匿名报告已关闭</string>
-    <string name="feedback_reports_off_message">为了排查你的问题，我们需要本应用的日志。点按“继续”，YMusic 会重新开启匿名报告并发送日志。</string>
+    <string name="feedback_reports_off_message">为了排查你的问题，我们需要本应用的日志。点按“继续”，Spark Music 会重新开启匿名报告并发送日志。</string>
     <string name="feedback_reports_off_note">不会发送姓名、邮箱或账号。你可以随时在设置中再次关闭报告。</string>
     <string name="feedback_continue">继续</string>
     <string name="feedback_sentry_link">或通过 Sentry 发送</string>
@@ -334,7 +334,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">使用 YouTube 登录</string>
-    <string name="signin_preface_subtitle">在 YMusic 中使用 YouTube 的全部功能</string>
+    <string name="signin_preface_subtitle">在 Spark Music 中使用 YouTube 的全部功能</string>
     <string name="signin_enables">登录后可以：</string>
     <string name="signin_feature_home">个性化 YouTube 首页推荐</string>
     <string name="signin_feature_subscriptions">订阅内容</string>
@@ -347,8 +347,8 @@
     <string name="signin_screen_title">登录</string>
     <string name="signin_loading">正在加载登录页…</string>
     <string name="signin_unavailable">此设备暂不支持登录</string>
-    <string name="signin_qr_title">使用 YMusic 应用扫描</string>
-    <string name="signin_qr_hint">在手机上打开 YMusic → 设置 → 关联设备 → 打开相机，然后扫描此二维码。</string>
+    <string name="signin_qr_title">使用 Spark Music 应用扫描</string>
+    <string name="signin_qr_hint">在手机上打开 Spark Music → 设置 → 关联设备 → 打开相机，然后扫描此二维码。</string>
     <string name="signin_qr_waiting">正在等待手机…</string>
     <string name="signin_qr_sas_hint">你的手机会显示相同的代码。仅在两者一致时发送。</string>
     <string name="signin_or_paste">或从浏览器粘贴 Cookie</string>
@@ -374,11 +374,11 @@
     <string name="signin_paste_no_cookie_title">该请求不含 Cookie</string>
     <string name="signin_paste_no_cookie_body">请从其他请求（最好是 Fetch/XHR）中 Copy as cURL，例如：\nwww.youtube.com/generate_204\nwww.youtube.com/getDatasyncIdsEndpoint</string>
     <string name="signin_paste_no_cookie_ok">知道了</string>
-    <string name="cd_device_link_qr">用 YMusic 应用扫描的二维码</string>
+    <string name="cd_device_link_qr">用 Spark Music 应用扫描的二维码</string>
     <string name="settings_link_devices">关联设备</string>
     <string name="settings_link_devices_hint">扫描电脑上的二维码，在电脑上登录</string>
     <string name="device_link_title">关联设备</string>
-    <string name="device_link_intro">扫描电脑上 YMusic 显示的二维码。此手机必须已登录。</string>
+    <string name="device_link_intro">扫描电脑上 Spark Music 显示的二维码。此手机必须已登录。</string>
     <string name="device_link_open_camera">打开相机</string>
     <string name="device_link_scan_hint">将相机对准电脑上的二维码</string>
     <string name="device_link_sas_hint">此代码必须与电脑上的一致。如果不一致，请点按“取消”。</string>
@@ -540,8 +540,8 @@
     <string name="folder_picker_use_folder">使用此文件夹</string>
     <string name="folder_picker_empty">此处没有文件夹</string>
     <string name="folder_picker_storage_denied">请在设置中允许访问您的音乐文件，以便选择文件夹。</string>
-    <string name="folder_picker_companion_message">此设备没有文件夹选择器。如需选择文件夹，请通过此链接下载并安装 YMusic 的小型辅助应用 YMusic Files，然后重试。</string>
-    <string name="folder_picker_companion_update">YMusic Files 需要更新才能与此版本的 YMusic 配合使用。请通过此链接下载并安装最新版本，然后重试。</string>
+    <string name="folder_picker_companion_message">此设备没有文件夹选择器。如需选择文件夹，请通过此链接下载并安装 Spark Music 的小型辅助应用 Spark Music Files，然后重试。</string>
+    <string name="folder_picker_companion_update">Spark Music Files 需要更新才能与此版本的 Spark Music 配合使用。请通过此链接下载并安装最新版本，然后重试。</string>
     <string name="folder_picker_companion_open">打开链接</string>
     <string name="folder_picker_missing">此设备没有文件夹选择器，无法选择文件夹。</string>
     <string name="error_supervised_account">此 Google 帐号受监管，因此无法在此使用 YouTube。请退出登录或切换到其他帐号。</string>
@@ -590,7 +590,7 @@
     <string name="video_details_delete_message">要永久删除你的评论及其所有回复吗？</string>
     <string name="video_details_deleted">评论已删除</string>
     <string name="cookie_protect_title">要用密码保护你的登录信息吗？</string>
-    <string name="cookie_protect_body">你的登录信息保存在这台电脑上，你运行的其他应用可以读取它。设置密码将其锁定后，YMusic 每次启动时都会要求输入密码。</string>
+    <string name="cookie_protect_body">你的登录信息保存在这台电脑上，你运行的其他应用可以读取它。设置密码将其锁定后，Spark Music 每次启动时都会要求输入密码。</string>
     <string name="cookie_password">密码</string>
     <string name="cookie_protect_confirm">确认密码</string>
     <string name="cookie_protect_mismatch">两次输入的密码不一致。</string>
@@ -606,7 +606,7 @@
     <string name="cookie_unlock_sign_out">退出登录</string>
     <string name="cookie_unlock_sign_out_hint">移除这份已保存的登录信息。</string>
     <string name="cookie_unlock_sign_out_title">要退出登录吗？</string>
-    <string name="cookie_unlock_sign_out_body">这会从这台电脑上移除已保存的登录信息。如需重新登录，请使用 YMusic 应用扫描二维码。</string>
+    <string name="cookie_unlock_sign_out_body">这会从这台电脑上移除已保存的登录信息。如需重新登录，请使用 Spark Music 应用扫描二维码。</string>
     <string name="menu_details_comments">详情和评论</string>
     <string name="menu_search_lyrics">搜索歌词</string>
     <string name="menu_speed_pitch">速度和音调</string>
@@ -618,7 +618,7 @@
     <string name="cd_move_to_top">移至顶部</string>
     <string name="dialog_undo">撤销</string>
     <string name="dialog_save">保存</string>
-    <string name="upgraded_message">YMusic 已更新至 %1$s</string>
+    <string name="upgraded_message">Spark Music 已更新至 %1$s</string>
     <string name="upgraded_view_changelog">查看更新日志</string>
     <string name="menu_go_to_artist">前往歌手</string>
     <string name="menu_go_to_album">前往专辑</string>
@@ -657,9 +657,9 @@
     <string name="download_kbps">%1$d kbps</string>
 
     <!-- Windows refused a native library (desktop) -->
-    <string name="native_blocked">Windows 阻止了 YMusic 的部分组件。</string>
+    <string name="native_blocked">Windows 阻止了 Spark Music 的部分组件。</string>
     <string name="media_engine_unavailable">此处无法播放音乐和视频，但你仍可以浏览和搜索。</string>
-    <string name="native_blocked_help">如果是工作或学校的电脑，请让管理员允许 YMusic。如果是自己的电脑，请在 Windows 安全中心查看智能应用控制。</string>
+    <string name="native_blocked_help">如果是工作或学校的电脑，请让管理员允许 Spark Music。如果是自己的电脑，请在 Windows 安全中心查看智能应用控制。</string>
     <!-- A feed reloading in place (desktop) -->
     <string name="a11y_refreshing">正在刷新</string>
     <string name="a11y_loading">正在加载</string>
@@ -683,5 +683,5 @@
     </plurals>
     <string name="downloads_cancel_selected_message">已下载的部分将被删除。</string>
     <string name="downloads_cancel_selected_keep">保留</string>
-    <string name="data_dir_unusable">YMusic 无法打开其数据文件夹 %1$s。请确认这是你可以写入的文件夹，然后重新打开 YMusic。(%2$s)</string>
+    <string name="data_dir_unusable">Spark Music 无法打开其数据文件夹 %1$s。请确认这是你可以写入的文件夹，然后重新打开 Spark Music。(%2$s)</string>
 </resources>

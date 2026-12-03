@@ -262,7 +262,7 @@
     <string name="settings_show_fps_hint">Şimdi Çalıyor videosunun üzerinde saniyedeki kare sayısını gösterir. Duraklatıldığında veya ekrandan çıktığınızda ölçüm durur.</string>
     <string name="settings_licenses">Açık kaynak lisansları</string>
     <string name="settings_terms">Koşullar ve gizlilik</string>
-    <string name="settings_licenses_intro">YMusic, GNU GPL v3.0 kapsamında açık kaynaklıdır. Şu bileşenleri içerir:</string>
+    <string name="settings_licenses_intro">Spark Music, GNU GPL v3.0 kapsamında açık kaynaklıdır. Şu bileşenleri içerir:</string>
 
     <!-- Feedback -->
     <string name="feedback_intro">Neyin ters gittiğini ya da ne görmek istediğini GitHub’da veya e-postayla bize anlat. Günlüklerini bulup yanıt verebilmemiz için aşağıdaki anonim bilgilerini ekle.</string>
@@ -278,10 +278,10 @@
     <string name="feedback_github_hint">Herkese açık. Hatalar ve fikirler için en iyisi — başkaları takip edip ekleme yapabilir.</string>
     <string name="feedback_email_title">%1$s adresine e-posta gönder</string>
     <string name="feedback_email_hint">Gizli. Hesap veya kişisel sorular için en iyisi.</string>
-    <string name="feedback_email_subject">YMusic geri bildirimi</string>
+    <string name="feedback_email_subject">Spark Music geri bildirimi</string>
     <string name="feedback_prefilled_note">İkisi de bilgiler önceden doldurulmuş olarak açılır. Eksikse yapıştır — onsuz yardımcı olamayız.</string>
     <string name="feedback_reports_off_title">Anonim raporlar kapalı</string>
-    <string name="feedback_reports_off_message">Sorununu incelemek için bu uygulamanın günlüklerine ihtiyacımız var. Devam’a dokun; YMusic anonim raporları yeniden açıp günlükleri gönderir.</string>
+    <string name="feedback_reports_off_message">Sorununu incelemek için bu uygulamanın günlüklerine ihtiyacımız var. Devam’a dokun; Spark Music anonim raporları yeniden açıp günlükleri gönderir.</string>
     <string name="feedback_reports_off_note">Ad, e-posta veya hesap gönderilmez. Raporları Ayarlar’dan yeniden kapatabilirsin.</string>
     <string name="feedback_continue">Devam</string>
     <string name="feedback_sentry_link">veya Sentry ile</string>
@@ -339,7 +339,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">YouTube ile giriş yap</string>
-    <string name="signin_preface_subtitle">ve YMusic içinde tüm YouTube özelliklerini kullanın</string>
+    <string name="signin_preface_subtitle">ve Spark Music içinde tüm YouTube özelliklerini kullanın</string>
     <string name="signin_enables">Giriş yaparak şunları kullanabilirsiniz:</string>
     <string name="signin_feature_home">Kişiselleştirilmiş YouTube ana sayfa akışı</string>
     <string name="signin_feature_subscriptions">Abonelikler akışı</string>
@@ -352,8 +352,8 @@
     <string name="signin_screen_title">Giriş yap</string>
     <string name="signin_loading">Giriş yükleniyor…</string>
     <string name="signin_unavailable">Bu cihazda giriş henüz kullanılamıyor</string>
-    <string name="signin_qr_title">YMusic uygulamasıyla tarayın</string>
-    <string name="signin_qr_hint">Telefonunuzda YMusic → Ayarlar → Cihazları bağla → Kamerayı aç'ı açın, ardından bu kodu tarayın.</string>
+    <string name="signin_qr_title">Spark Music uygulamasıyla tarayın</string>
+    <string name="signin_qr_hint">Telefonunuzda Spark Music → Ayarlar → Cihazları bağla → Kamerayı aç'ı açın, ardından bu kodu tarayın.</string>
     <string name="signin_qr_waiting">Telefon bekleniyor…</string>
     <string name="signin_qr_sas_hint">Telefonunuz da aynı kodu gösterecek. Yalnızca eşleşiyorlarsa gönderin.</string>
     <string name="signin_or_paste">Veya bir tarayıcıdan çerezleri yapıştırın</string>
@@ -379,11 +379,11 @@
     <string name="signin_paste_no_cookie_title">Bu istekte çerez yok</string>
     <string name="signin_paste_no_cookie_body">Başka bir istekten, tercihen Fetch/XHR, Copy as cURL ile kopyalayın, örneğin:\nwww.youtube.com/generate_204\nwww.youtube.com/getDatasyncIdsEndpoint</string>
     <string name="signin_paste_no_cookie_ok">Anladım</string>
-    <string name="cd_device_link_qr">YMusic uygulamasıyla taranacak QR kodu</string>
+    <string name="cd_device_link_qr">Spark Music uygulamasıyla taranacak QR kodu</string>
     <string name="settings_link_devices">Cihazları bağla</string>
     <string name="settings_link_devices_hint">Bir bilgisayardaki QR kodunu tarayarak orada giriş yapın</string>
     <string name="device_link_title">Cihazları bağla</string>
-    <string name="device_link_intro">Bilgisayarınızdaki YMusic'te gösterilen QR kodunu tarayın. Bu telefonda zaten giriş yapılmış olmalıdır.</string>
+    <string name="device_link_intro">Bilgisayarınızdaki Spark Music'te gösterilen QR kodunu tarayın. Bu telefonda zaten giriş yapılmış olmalıdır.</string>
     <string name="device_link_open_camera">Kamerayı aç</string>
     <string name="device_link_scan_hint">Kamerayı bilgisayarın QR koduna doğrultun</string>
     <string name="device_link_sas_hint">Bu kod bilgisayardakiyle eşleşmelidir. Eşleşmiyorsa İptal'e dokunun.</string>
@@ -549,8 +549,8 @@
     <string name="folder_picker_use_folder">Bu klasörü kullan</string>
     <string name="folder_picker_empty">Burada klasör yok</string>
     <string name="folder_picker_storage_denied">Klasör seçmek için ayarlardan müzik dosyalarınıza erişime izin verin.</string>
-    <string name="folder_picker_companion_message">Bu cihazda klasör seçici yok. Klasör seçmek için YMusic'in küçük yardımcı uygulaması YMusic Files'ı bu bağlantıdan indirip yükleyin, ardından tekrar deneyin.</string>
-    <string name="folder_picker_companion_update">YMusic Files'ın YMusic'in bu sürümüyle çalışması için güncellenmesi gerekiyor. En son sürümü bu bağlantıdan indirip yükleyin, ardından tekrar deneyin.</string>
+    <string name="folder_picker_companion_message">Bu cihazda klasör seçici yok. Klasör seçmek için Spark Music'in küçük yardımcı uygulaması Spark Music Files'ı bu bağlantıdan indirip yükleyin, ardından tekrar deneyin.</string>
+    <string name="folder_picker_companion_update">Spark Music Files'ın Spark Music'in bu sürümüyle çalışması için güncellenmesi gerekiyor. En son sürümü bu bağlantıdan indirip yükleyin, ardından tekrar deneyin.</string>
     <string name="folder_picker_companion_open">Bağlantıyı aç</string>
     <string name="folder_picker_missing">Bu cihazda klasör seçici yok, bu nedenle klasör seçilemiyor.</string>
     <string name="error_supervised_account">Bu Google hesabı denetimli olduğu için YouTube burada kullanılamaz. Oturumu kapatın veya başka bir hesaba geçin.</string>
@@ -599,7 +599,7 @@
     <string name="video_details_delete_message">Yorumunuz ve tüm yanıtları kalıcı olarak silinsin mi?</string>
     <string name="video_details_deleted">Yorum silindi</string>
     <string name="cookie_protect_title">Girişiniz şifreyle korunsun mu?</string>
-    <string name="cookie_protect_body">Girişiniz bu bilgisayarda kayıtlıdır ve çalıştırdığınız diğer uygulamalar onu okuyabilir. Kilitlemek için bir şifre belirleyin; YMusic her açılışta bu şifreyi sorar.</string>
+    <string name="cookie_protect_body">Girişiniz bu bilgisayarda kayıtlıdır ve çalıştırdığınız diğer uygulamalar onu okuyabilir. Kilitlemek için bir şifre belirleyin; Spark Music her açılışta bu şifreyi sorar.</string>
     <string name="cookie_password">Şifre</string>
     <string name="cookie_protect_confirm">Şifreyi onaylayın</string>
     <string name="cookie_protect_mismatch">Şifreler eşleşmiyor.</string>
@@ -615,7 +615,7 @@
     <string name="cookie_unlock_sign_out">Çıkış yap</string>
     <string name="cookie_unlock_sign_out_hint">Bu kayıtlı girişi kaldırır.</string>
     <string name="cookie_unlock_sign_out_title">Çıkış yapılsın mı?</string>
-    <string name="cookie_unlock_sign_out_body">Bu işlem kayıtlı girişi bu bilgisayardan kaldırır. Tekrar giriş yapmak için QR kodunu YMusic uygulamasıyla tarayın.</string>
+    <string name="cookie_unlock_sign_out_body">Bu işlem kayıtlı girişi bu bilgisayardan kaldırır. Tekrar giriş yapmak için QR kodunu Spark Music uygulamasıyla tarayın.</string>
     <string name="menu_details_comments">Ayrıntılar ve yorumlar</string>
     <string name="menu_search_lyrics">Şarkı sözlerini ara</string>
     <string name="menu_speed_pitch">Hız ve perde</string>
@@ -627,7 +627,7 @@
     <string name="cd_move_to_top">En üste taşı</string>
     <string name="dialog_undo">Geri al</string>
     <string name="dialog_save">Kaydet</string>
-    <string name="upgraded_message">YMusic %1$s sürümüne güncellendi</string>
+    <string name="upgraded_message">Spark Music %1$s sürümüne güncellendi</string>
     <string name="upgraded_view_changelog">Değişiklikleri gör</string>
     <string name="menu_go_to_artist">Sanatçıya git</string>
     <string name="menu_go_to_album">Albüme git</string>
@@ -666,9 +666,9 @@
     <string name="download_kbps">%1$d kbps</string>
 
     <!-- Windows refused a native library (desktop) -->
-    <string name="native_blocked">Windows, YMusic'in bir bölümünü engelledi.</string>
+    <string name="native_blocked">Windows, Spark Music'in bir bölümünü engelledi.</string>
     <string name="media_engine_unavailable">Müzik ve videolar burada oynatılamıyor ancak göz atmaya ve aramaya devam edebilirsiniz.</string>
-    <string name="native_blocked_help">İş veya okul bilgisayarında yöneticinizden YMusic'e izin vermesini isteyin. Kendi bilgisayarınızda Windows Güvenliği'ndeki Akıllı Uygulama Denetimi'ni kontrol edin.</string>
+    <string name="native_blocked_help">İş veya okul bilgisayarında yöneticinizden Spark Music'e izin vermesini isteyin. Kendi bilgisayarınızda Windows Güvenliği'ndeki Akıllı Uygulama Denetimi'ni kontrol edin.</string>
     <!-- A feed reloading in place (desktop) -->
     <string name="a11y_refreshing">Yenileniyor</string>
     <string name="a11y_loading">Yükleniyor</string>
@@ -696,5 +696,5 @@
     </plurals>
     <string name="downloads_cancel_selected_message">Şimdiye kadar indirilenler silinecek.</string>
     <string name="downloads_cancel_selected_keep">Koru</string>
-    <string name="data_dir_unusable">YMusic veri klasörünü (%1$s) açamıyor. Bunun yazabildiğiniz bir klasör olduğundan emin olun, ardından YMusic'i yeniden açın. (%2$s)</string>
+    <string name="data_dir_unusable">Spark Music veri klasörünü (%1$s) açamıyor. Bunun yazabildiğiniz bir klasör olduğundan emin olun, ardından Spark Music'i yeniden açın. (%2$s)</string>
 </resources>

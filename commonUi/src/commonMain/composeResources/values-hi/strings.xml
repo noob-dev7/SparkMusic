@@ -262,7 +262,7 @@
     <string name="settings_show_fps_hint">अभी चल रहे वीडियो पर प्रति सेकंड फ़्रेम दिखाएं। रोकने या स्क्रीन छोड़ने पर मापना बंद हो जाता है।</string>
     <string name="settings_licenses">ओपन सोर्स लाइसेंस</string>
     <string name="settings_terms">शर्तें और गोपनीयता</string>
-    <string name="settings_licenses_intro">YMusic, GNU GPL v3.0 के तहत ओपन सोर्स है। इसमें ये कॉम्पोनेंट शामिल हैं:</string>
+    <string name="settings_licenses_intro">Spark Music, GNU GPL v3.0 के तहत ओपन सोर्स है। इसमें ये कॉम्पोनेंट शामिल हैं:</string>
 
     <!-- Feedback -->
     <string name="feedback_intro">हमें बताएं कि क्या गड़बड़ हुई या आप क्या देखना चाहेंगे, GitHub पर या ईमेल से। नीचे दी गई अपनी गुमनाम जानकारी शामिल करें ताकि हम आपके लॉग ढूंढकर जवाब दे सकें।</string>
@@ -278,10 +278,10 @@
     <string name="feedback_github_hint">सार्वजनिक। बग और सुझावों के लिए सबसे अच्छा — दूसरे लोग इसे फ़ॉलो कर सकते हैं और जोड़ सकते हैं।</string>
     <string name="feedback_email_title">%1$s पर ईमेल करें</string>
     <string name="feedback_email_hint">निजी। खाते या निजी सवालों के लिए सबसे अच्छा।</string>
-    <string name="feedback_email_subject">YMusic फ़ीडबैक</string>
+    <string name="feedback_email_subject">Spark Music फ़ीडबैक</string>
     <string name="feedback_prefilled_note">दोनों जानकारी पहले से भरी हुई के साथ खुलते हैं। अगर यह न हो, तो पेस्ट करें — इसके बिना हम मदद नहीं कर सकते।</string>
     <string name="feedback_reports_off_title">गुमनाम रिपोर्ट बंद हैं</string>
-    <string name="feedback_reports_off_message">आपकी समस्या की जांच के लिए हमें इस ऐप के लॉग चाहिए। जारी रखें पर टैप करें, YMusic गुमनाम रिपोर्ट फिर से चालू करके लॉग भेज देगा।</string>
+    <string name="feedback_reports_off_message">आपकी समस्या की जांच के लिए हमें इस ऐप के लॉग चाहिए। जारी रखें पर टैप करें, Spark Music गुमनाम रिपोर्ट फिर से चालू करके लॉग भेज देगा।</string>
     <string name="feedback_reports_off_note">कोई नाम, ईमेल या खाता नहीं भेजा जाता। आप सेटिंग्स में रिपोर्ट फिर से बंद कर सकते हैं।</string>
     <string name="feedback_continue">जारी रखें</string>
     <string name="feedback_sentry_link">या Sentry से</string>
@@ -339,7 +339,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">YouTube से साइन इन करें</string>
-    <string name="signin_preface_subtitle">और YMusic में YouTube की सभी सुविधाएं पाएं</string>
+    <string name="signin_preface_subtitle">और Spark Music में YouTube की सभी सुविधाएं पाएं</string>
     <string name="signin_enables">साइन इन करने से मिलता है:</string>
     <string name="signin_feature_home">आपके लिए YouTube होम फ़ीड</string>
     <string name="signin_feature_subscriptions">सब्सक्रिप्शन फ़ीड</string>
@@ -352,8 +352,8 @@
     <string name="signin_screen_title">साइन इन करें</string>
     <string name="signin_loading">साइन इन लोड हो रहा है…</string>
     <string name="signin_unavailable">इस डिवाइस पर अभी साइन इन उपलब्ध नहीं है</string>
-    <string name="signin_qr_title">YMusic ऐप से स्कैन करें</string>
-    <string name="signin_qr_hint">अपने फ़ोन पर YMusic खोलें → सेटिंग्स → डिवाइस लिंक करें → कैमरा खोलें, फिर यह कोड स्कैन करें।</string>
+    <string name="signin_qr_title">Spark Music ऐप से स्कैन करें</string>
+    <string name="signin_qr_hint">अपने फ़ोन पर Spark Music खोलें → सेटिंग्स → डिवाइस लिंक करें → कैमरा खोलें, फिर यह कोड स्कैन करें।</string>
     <string name="signin_qr_waiting">फ़ोन का इंतज़ार है…</string>
     <string name="signin_qr_sas_hint">आपका फ़ोन यही कोड दिखाएगा। सिर्फ़ मेल खाने पर ही भेजें।</string>
     <string name="signin_or_paste">या ब्राउज़र से कुकी पेस्ट करें</string>
@@ -379,11 +379,11 @@
     <string name="signin_paste_no_cookie_title">उस अनुरोध में कोई कुकी नहीं है</string>
     <string name="signin_paste_no_cookie_body">किसी दूसरे अनुरोध से, बेहतर हो तो Fetch/XHR से, Copy as cURL करें, जैसे:\nwww.youtube.com/generate_204\nwww.youtube.com/getDatasyncIdsEndpoint</string>
     <string name="signin_paste_no_cookie_ok">समझ गया</string>
-    <string name="cd_device_link_qr">YMusic ऐप से स्कैन करने के लिए QR कोड</string>
+    <string name="cd_device_link_qr">Spark Music ऐप से स्कैन करने के लिए QR कोड</string>
     <string name="settings_link_devices">डिवाइस लिंक करें</string>
     <string name="settings_link_devices_hint">कंप्यूटर का QR कोड स्कैन करके उस पर साइन इन करें</string>
     <string name="device_link_title">डिवाइस लिंक करें</string>
-    <string name="device_link_intro">अपने कंप्यूटर पर YMusic में दिख रहा QR कोड स्कैन करें। यह फ़ोन पहले से साइन इन होना चाहिए।</string>
+    <string name="device_link_intro">अपने कंप्यूटर पर Spark Music में दिख रहा QR कोड स्कैन करें। यह फ़ोन पहले से साइन इन होना चाहिए।</string>
     <string name="device_link_open_camera">कैमरा खोलें</string>
     <string name="device_link_scan_hint">कैमरे को कंप्यूटर के QR कोड की ओर करें</string>
     <string name="device_link_sas_hint">यह कोड कंप्यूटर से मेल खाना चाहिए। अगर नहीं खाता, तो रद्द करें पर टैप करें।</string>
@@ -549,8 +549,8 @@
     <string name="folder_picker_use_folder">इस फ़ोल्डर का इस्तेमाल करें</string>
     <string name="folder_picker_empty">यहाँ कोई फ़ोल्डर नहीं है</string>
     <string name="folder_picker_storage_denied">फ़ोल्डर चुनने के लिए सेटिंग में अपनी संगीत फ़ाइलों का ऐक्सेस दें।</string>
-    <string name="folder_picker_companion_message">इस डिवाइस में फ़ोल्डर चुनने का टूल नहीं है। फ़ोल्डर चुनने के लिए इस लिंक से YMusic का छोटा सहायक ऐप YMusic Files डाउनलोड और इंस्टॉल करें, फिर से कोशिश करें।</string>
-    <string name="folder_picker_companion_update">YMusic के इस वर्शन के साथ काम करने के लिए YMusic Files को अपडेट करना ज़रूरी है। इस लिंक से नया वर्शन डाउनलोड और इंस्टॉल करें, फिर से कोशिश करें।</string>
+    <string name="folder_picker_companion_message">इस डिवाइस में फ़ोल्डर चुनने का टूल नहीं है। फ़ोल्डर चुनने के लिए इस लिंक से Spark Music का छोटा सहायक ऐप Spark Music Files डाउनलोड और इंस्टॉल करें, फिर से कोशिश करें।</string>
+    <string name="folder_picker_companion_update">Spark Music के इस वर्शन के साथ काम करने के लिए Spark Music Files को अपडेट करना ज़रूरी है। इस लिंक से नया वर्शन डाउनलोड और इंस्टॉल करें, फिर से कोशिश करें।</string>
     <string name="folder_picker_companion_open">लिंक खोलें</string>
     <string name="folder_picker_missing">इस डिवाइस में फ़ोल्डर पिकर नहीं है, इसलिए फ़ोल्डर नहीं चुना जा सकता।</string>
     <string name="error_supervised_account">यह Google खाता निगरानी में है, इसलिए यहाँ YouTube का उपयोग नहीं किया जा सकता। साइन आउट करें या किसी दूसरे खाते पर जाएँ।</string>
@@ -599,7 +599,7 @@
     <string name="video_details_delete_message">अपनी टिप्पणी और उसके सभी जवाब हमेशा के लिए मिटाएं?</string>
     <string name="video_details_deleted">टिप्पणी मिटा दी गई</string>
     <string name="cookie_protect_title">अपने साइन इन को पासवर्ड से सुरक्षित करें?</string>
-    <string name="cookie_protect_body">आपका साइन इन इस कंप्यूटर पर सेव है, जहाँ आपके चलाए दूसरे ऐप उसे पढ़ सकते हैं। इसे लॉक करने के लिए पासवर्ड सेट करें; YMusic हर बार शुरू होने पर इसे पूछेगा।</string>
+    <string name="cookie_protect_body">आपका साइन इन इस कंप्यूटर पर सेव है, जहाँ आपके चलाए दूसरे ऐप उसे पढ़ सकते हैं। इसे लॉक करने के लिए पासवर्ड सेट करें; Spark Music हर बार शुरू होने पर इसे पूछेगा।</string>
     <string name="cookie_password">पासवर्ड</string>
     <string name="cookie_protect_confirm">पासवर्ड की पुष्टि करें</string>
     <string name="cookie_protect_mismatch">पासवर्ड मेल नहीं खाते।</string>
@@ -615,7 +615,7 @@
     <string name="cookie_unlock_sign_out">साइन आउट करें</string>
     <string name="cookie_unlock_sign_out_hint">सेव किया गया यह साइन इन हटा देता है।</string>
     <string name="cookie_unlock_sign_out_title">साइन आउट करें?</string>
-    <string name="cookie_unlock_sign_out_body">इससे सेव किया गया साइन इन इस कंप्यूटर से हट जाएगा। दोबारा साइन इन करने के लिए YMusic ऐप से QR कोड स्कैन करें।</string>
+    <string name="cookie_unlock_sign_out_body">इससे सेव किया गया साइन इन इस कंप्यूटर से हट जाएगा। दोबारा साइन इन करने के लिए Spark Music ऐप से QR कोड स्कैन करें।</string>
     <string name="menu_details_comments">जानकारी और टिप्पणियां</string>
     <string name="menu_search_lyrics">गाने के बोल खोजें</string>
     <string name="menu_speed_pitch">स्पीड और पिच</string>
@@ -627,7 +627,7 @@
     <string name="cd_move_to_top">सबसे ऊपर ले जाएं</string>
     <string name="dialog_undo">पूर्ववत करें</string>
     <string name="dialog_save">सहेजें</string>
-    <string name="upgraded_message">YMusic %1$s पर अपडेट हो गया</string>
+    <string name="upgraded_message">Spark Music %1$s पर अपडेट हो गया</string>
     <string name="upgraded_view_changelog">बदलाव देखें</string>
     <string name="menu_go_to_artist">कलाकार पर जाएं</string>
     <string name="menu_go_to_album">एल्बम पर जाएं</string>
@@ -666,9 +666,9 @@
     <string name="download_kbps">%1$d kbps</string>
 
     <!-- Windows refused a native library (desktop) -->
-    <string name="native_blocked">Windows ने YMusic के एक हिस्से को ब्लॉक कर दिया है।</string>
+    <string name="native_blocked">Windows ने Spark Music के एक हिस्से को ब्लॉक कर दिया है।</string>
     <string name="media_engine_unavailable">यहाँ संगीत और वीडियो नहीं चल सकते, लेकिन आप अब भी ब्राउज़ और खोज कर सकते हैं।</string>
-    <string name="native_blocked_help">ऑफ़िस या स्कूल के PC पर, अपने एडमिनिस्ट्रेटर से YMusic को अनुमति देने को कहें। अपने PC पर, Windows Security में Smart App Control जाँचें।</string>
+    <string name="native_blocked_help">ऑफ़िस या स्कूल के PC पर, अपने एडमिनिस्ट्रेटर से Spark Music को अनुमति देने को कहें। अपने PC पर, Windows Security में Smart App Control जाँचें।</string>
     <!-- A feed reloading in place (desktop) -->
     <string name="a11y_refreshing">रीफ़्रेश हो रहा है</string>
     <string name="a11y_loading">लोड हो रहा है</string>
@@ -696,5 +696,5 @@
     </plurals>
     <string name="downloads_cancel_selected_message">अब तक डाउनलोड किया गया हिस्सा मिटा दिया जाएगा।</string>
     <string name="downloads_cancel_selected_keep">रखें</string>
-    <string name="data_dir_unusable">YMusic अपना डेटा फ़ोल्डर, %1$s, नहीं खोल पा रहा है। पक्का करें कि यह ऐसा फ़ोल्डर है जिसमें आप लिख सकते हैं, फिर YMusic को फिर से खोलें। (%2$s)</string>
+    <string name="data_dir_unusable">Spark Music अपना डेटा फ़ोल्डर, %1$s, नहीं खोल पा रहा है। पक्का करें कि यह ऐसा फ़ोल्डर है जिसमें आप लिख सकते हैं, फिर Spark Music को फिर से खोलें। (%2$s)</string>
 </resources>

@@ -272,7 +272,7 @@
     <string name="settings_show_fps_hint">Показывать число кадров в секунду поверх видео на экране воспроизведения. Подсчёт останавливается на паузе или при уходе с экрана.</string>
     <string name="settings_licenses">Лицензии открытого ПО</string>
     <string name="settings_terms">Условия и конфиденциальность</string>
-    <string name="settings_licenses_intro">YMusic — открытое ПО под лицензией GNU GPL v3.0. В него входят следующие компоненты:</string>
+    <string name="settings_licenses_intro">Spark Music — открытое ПО под лицензией GNU GPL v3.0. В него входят следующие компоненты:</string>
 
     <!-- Feedback -->
     <string name="feedback_intro">Расскажите, что пошло не так или что бы вы хотели видеть, на GitHub или по почте. Приложите анонимные данные ниже, чтобы мы нашли ваши логи и ответили.</string>
@@ -288,10 +288,10 @@
     <string name="feedback_github_hint">Публично. Лучше всего для ошибок и идей — другие смогут следить и дополнять.</string>
     <string name="feedback_email_title">Написать на %1$s</string>
     <string name="feedback_email_hint">Лично. Лучше всего для вопросов об аккаунте или личных вопросов.</string>
-    <string name="feedback_email_subject">Отзыв о YMusic</string>
+    <string name="feedback_email_subject">Отзыв о Spark Music</string>
     <string name="feedback_prefilled_note">Оба варианта открываются с уже заполненными данными. Если их нет, вставьте их — без них мы не сможем помочь.</string>
     <string name="feedback_reports_off_title">Анонимные отчёты выключены</string>
-    <string name="feedback_reports_off_message">Чтобы разобраться в проблеме, нам нужны логи этого приложения. Нажмите «Продолжить», и YMusic снова включит анонимные отчёты и отправит логи.</string>
+    <string name="feedback_reports_off_message">Чтобы разобраться в проблеме, нам нужны логи этого приложения. Нажмите «Продолжить», и Spark Music снова включит анонимные отчёты и отправит логи.</string>
     <string name="feedback_reports_off_note">Имя, почта и аккаунт не отправляются. Отчёты можно снова выключить в Настройках.</string>
     <string name="feedback_continue">Продолжить</string>
     <string name="feedback_sentry_link">или через Sentry</string>
@@ -349,7 +349,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Войти через YouTube</string>
-    <string name="signin_preface_subtitle">и получить все функции YouTube в YMusic</string>
+    <string name="signin_preface_subtitle">и получить все функции YouTube в Spark Music</string>
     <string name="signin_enables">После входа доступны:</string>
     <string name="signin_feature_home">Персональная главная лента YouTube</string>
     <string name="signin_feature_subscriptions">Лента подписок</string>
@@ -362,8 +362,8 @@
     <string name="signin_screen_title">Вход</string>
     <string name="signin_loading">Загрузка страницы входа…</string>
     <string name="signin_unavailable">Вход пока недоступен на этом устройстве</string>
-    <string name="signin_qr_title">Отсканируйте в приложении YMusic</string>
-    <string name="signin_qr_hint">На телефоне откройте YMusic → Настройки → Связать устройства → Открыть камеру и отсканируйте этот код.</string>
+    <string name="signin_qr_title">Отсканируйте в приложении Spark Music</string>
+    <string name="signin_qr_hint">На телефоне откройте Spark Music → Настройки → Связать устройства → Открыть камеру и отсканируйте этот код.</string>
     <string name="signin_qr_waiting">Ожидание телефона…</string>
     <string name="signin_qr_sas_hint">На телефоне появится такой же код. Отправляйте, только если они совпадают.</string>
     <string name="signin_or_paste">Или вставьте cookies из браузера</string>
@@ -389,11 +389,11 @@
     <string name="signin_paste_no_cookie_title">В этом запросе нет cookies</string>
     <string name="signin_paste_no_cookie_body">Скопируйте как cURL другой запрос, лучше Fetch/XHR, например:\nwww.youtube.com/generate_204\nwww.youtube.com/getDatasyncIdsEndpoint</string>
     <string name="signin_paste_no_cookie_ok">Понятно</string>
-    <string name="cd_device_link_qr">QR-код для сканирования в приложении YMusic</string>
+    <string name="cd_device_link_qr">QR-код для сканирования в приложении Spark Music</string>
     <string name="settings_link_devices">Связать устройства</string>
     <string name="settings_link_devices_hint">Войдите на компьютере, отсканировав его QR-код</string>
     <string name="device_link_title">Связать устройства</string>
-    <string name="device_link_intro">Отсканируйте QR-код, показанный в YMusic на компьютере. На этом телефоне вход уже должен быть выполнен.</string>
+    <string name="device_link_intro">Отсканируйте QR-код, показанный в Spark Music на компьютере. На этом телефоне вход уже должен быть выполнен.</string>
     <string name="device_link_open_camera">Открыть камеру</string>
     <string name="device_link_scan_hint">Наведите камеру на QR-код на компьютере</string>
     <string name="device_link_sas_hint">Этот код должен совпадать с кодом на компьютере. Если нет — нажмите «Отмена».</string>
@@ -567,8 +567,8 @@
     <string name="folder_picker_use_folder">Выбрать эту папку</string>
     <string name="folder_picker_empty">Здесь нет папок</string>
     <string name="folder_picker_storage_denied">Чтобы выбрать папку, разрешите в настройках доступ к музыкальным файлам.</string>
-    <string name="folder_picker_companion_message">На этом устройстве нет средства выбора папок. Чтобы выбирать папки, скачайте по этой ссылке и установите YMusic Files — небольшое вспомогательное приложение для YMusic, — затем повторите попытку.</string>
-    <string name="folder_picker_companion_update">Для работы с этой версией YMusic нужно обновить YMusic Files. Скачайте по этой ссылке и установите последнюю версию, затем повторите попытку.</string>
+    <string name="folder_picker_companion_message">На этом устройстве нет средства выбора папок. Чтобы выбирать папки, скачайте по этой ссылке и установите Spark Music Files — небольшое вспомогательное приложение для Spark Music, — затем повторите попытку.</string>
+    <string name="folder_picker_companion_update">Для работы с этой версией Spark Music нужно обновить Spark Music Files. Скачайте по этой ссылке и установите последнюю версию, затем повторите попытку.</string>
     <string name="folder_picker_companion_open">Открыть ссылку</string>
     <string name="folder_picker_missing">На этом устройстве нет средства выбора папок, поэтому выбрать папку нельзя.</string>
     <string name="error_supervised_account">Этот аккаунт Google находится под родительским контролем, поэтому YouTube здесь использовать нельзя. Выйдите или переключитесь на другой аккаунт.</string>
@@ -617,7 +617,7 @@
     <string name="video_details_delete_message">Удалить комментарий и все ответы на него без возможности восстановления?</string>
     <string name="video_details_deleted">Комментарий удалён</string>
     <string name="cookie_protect_title">Защитить вход паролем?</string>
-    <string name="cookie_protect_body">Данные входа сохранены на этом компьютере, где их могут прочитать другие запускаемые вами приложения. Задайте пароль, чтобы их заблокировать; YMusic будет запрашивать его при каждом запуске.</string>
+    <string name="cookie_protect_body">Данные входа сохранены на этом компьютере, где их могут прочитать другие запускаемые вами приложения. Задайте пароль, чтобы их заблокировать; Spark Music будет запрашивать его при каждом запуске.</string>
     <string name="cookie_password">Пароль</string>
     <string name="cookie_protect_confirm">Подтвердите пароль</string>
     <string name="cookie_protect_mismatch">Пароли не совпадают.</string>
@@ -633,7 +633,7 @@
     <string name="cookie_unlock_sign_out">Выйти</string>
     <string name="cookie_unlock_sign_out_hint">Удаляет сохранённые данные входа.</string>
     <string name="cookie_unlock_sign_out_title">Выйти?</string>
-    <string name="cookie_unlock_sign_out_body">Сохранённые данные входа будут удалены с этого компьютера. Чтобы войти снова, отсканируйте QR-код с помощью приложения YMusic.</string>
+    <string name="cookie_unlock_sign_out_body">Сохранённые данные входа будут удалены с этого компьютера. Чтобы войти снова, отсканируйте QR-код с помощью приложения Spark Music.</string>
     <string name="menu_details_comments">Описание и комментарии</string>
     <string name="menu_search_lyrics">Найти текст песни</string>
     <string name="menu_speed_pitch">Скорость и тон</string>
@@ -645,7 +645,7 @@
     <string name="cd_move_to_top">Переместить наверх</string>
     <string name="dialog_undo">Отменить</string>
     <string name="dialog_save">Сохранить</string>
-    <string name="upgraded_message">YMusic обновлён до %1$s</string>
+    <string name="upgraded_message">Spark Music обновлён до %1$s</string>
     <string name="upgraded_view_changelog">Список изменений</string>
     <string name="menu_go_to_artist">Перейти к исполнителю</string>
     <string name="menu_go_to_album">Перейти к альбому</string>
@@ -684,9 +684,9 @@
     <string name="download_kbps">%1$d kbps</string>
 
     <!-- Windows refused a native library (desktop) -->
-    <string name="native_blocked">Windows заблокировала часть YMusic.</string>
+    <string name="native_blocked">Windows заблокировала часть Spark Music.</string>
     <string name="media_engine_unavailable">Здесь нельзя воспроизводить музыку и видео, но вы по-прежнему можете просматривать и искать.</string>
-    <string name="native_blocked_help">На рабочем или учебном компьютере попросите администратора разрешить YMusic. На личном компьютере проверьте Smart App Control в разделе «Безопасность Windows».</string>
+    <string name="native_blocked_help">На рабочем или учебном компьютере попросите администратора разрешить Spark Music. На личном компьютере проверьте Smart App Control в разделе «Безопасность Windows».</string>
     <!-- A feed reloading in place (desktop) -->
     <string name="a11y_refreshing">Обновление</string>
     <string name="a11y_loading">Загрузка</string>
@@ -722,5 +722,5 @@
     </plurals>
     <string name="downloads_cancel_selected_message">Уже скачанные данные будут удалены.</string>
     <string name="downloads_cancel_selected_keep">Оставить</string>
-    <string name="data_dir_unusable">YMusic не удаётся открыть папку с данными %1$s. Убедитесь, что это папка, в которую можно записывать, и снова откройте YMusic. (%2$s)</string>
+    <string name="data_dir_unusable">Spark Music не удаётся открыть папку с данными %1$s. Убедитесь, что это папка, в которую можно записывать, и снова откройте Spark Music. (%2$s)</string>
 </resources>

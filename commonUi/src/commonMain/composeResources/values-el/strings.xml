@@ -262,7 +262,7 @@
     <string name="settings_show_fps_hint">Εμφανίζει τα καρέ ανά δευτερόλεπτο πάνω στο βίντεο της Αναπαραγωγής τώρα. Η μέτρηση σταματά σε παύση ή όταν φύγετε από την οθόνη.</string>
     <string name="settings_licenses">Άδειες ανοιχτού κώδικα</string>
     <string name="settings_terms">Όροι &amp; απόρρητο</string>
-    <string name="settings_licenses_intro">Το YMusic είναι ανοιχτού κώδικα με άδεια GNU GPL v3.0. Περιλαμβάνει τα εξής στοιχεία:</string>
+    <string name="settings_licenses_intro">Το Spark Music είναι ανοιχτού κώδικα με άδεια GNU GPL v3.0. Περιλαμβάνει τα εξής στοιχεία:</string>
 
     <!-- Feedback -->
     <string name="feedback_intro">Πείτε μας τι πήγε στραβά ή τι θα θέλατε να δείτε, στο GitHub ή με email. Συμπεριλάβετε τις ανώνυμες πληροφορίες σας παρακάτω για να βρούμε τα αρχεία καταγραφής σας και να απαντήσουμε.</string>
@@ -278,10 +278,10 @@
     <string name="feedback_github_hint">Δημόσιο. Ιδανικό για σφάλματα και ιδέες — άλλοι μπορούν να το παρακολουθούν και να προσθέτουν.</string>
     <string name="feedback_email_title">Email στο %1$s</string>
     <string name="feedback_email_hint">Ιδιωτικό. Ιδανικό για ερωτήσεις λογαριασμού ή προσωπικές.</string>
-    <string name="feedback_email_subject">Σχόλια για το YMusic</string>
+    <string name="feedback_email_subject">Σχόλια για το Spark Music</string>
     <string name="feedback_prefilled_note">Και τα δύο ανοίγουν με τις πληροφορίες ήδη συμπληρωμένες. Αν λείπουν, επικολλήστε τις — χωρίς αυτές δεν μπορούμε να βοηθήσουμε.</string>
     <string name="feedback_reports_off_title">Οι ανώνυμες αναφορές είναι απενεργοποιημένες</string>
-    <string name="feedback_reports_off_message">Για να εξετάσουμε το πρόβλημά σας χρειαζόμαστε τα αρχεία καταγραφής της εφαρμογής. Πατήστε Συνέχεια και το YMusic θα ενεργοποιήσει ξανά τις ανώνυμες αναφορές και θα στείλει τα αρχεία.</string>
+    <string name="feedback_reports_off_message">Για να εξετάσουμε το πρόβλημά σας χρειαζόμαστε τα αρχεία καταγραφής της εφαρμογής. Πατήστε Συνέχεια και το Spark Music θα ενεργοποιήσει ξανά τις ανώνυμες αναφορές και θα στείλει τα αρχεία.</string>
     <string name="feedback_reports_off_note">Δεν αποστέλλεται όνομα, email ή λογαριασμός. Μπορείτε να απενεργοποιήσετε ξανά τις αναφορές στις Ρυθμίσεις.</string>
     <string name="feedback_continue">Συνέχεια</string>
     <string name="feedback_sentry_link">ή μέσω Sentry</string>
@@ -339,7 +339,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Σύνδεση με το YouTube</string>
-    <string name="signin_preface_subtitle">και αποκτήστε όλες τις λειτουργίες του YouTube μέσα στο YMusic</string>
+    <string name="signin_preface_subtitle">και αποκτήστε όλες τις λειτουργίες του YouTube μέσα στο Spark Music</string>
     <string name="signin_enables">Η σύνδεση ενεργοποιεί:</string>
     <string name="signin_feature_home">Εξατομικευμένη αρχική ροή YouTube</string>
     <string name="signin_feature_subscriptions">Ροή εγγραφών</string>
@@ -352,8 +352,8 @@
     <string name="signin_screen_title">Σύνδεση</string>
     <string name="signin_loading">Φόρτωση σύνδεσης…</string>
     <string name="signin_unavailable">Η σύνδεση δεν είναι ακόμη διαθέσιμη σε αυτήν τη συσκευή</string>
-    <string name="signin_qr_title">Σάρωση με την εφαρμογή YMusic</string>
-    <string name="signin_qr_hint">Στο τηλέφωνό σας, ανοίξτε YMusic → Ρυθμίσεις → Σύνδεση συσκευών → Άνοιγμα κάμερας και σαρώστε αυτόν τον κωδικό.</string>
+    <string name="signin_qr_title">Σάρωση με την εφαρμογή Spark Music</string>
+    <string name="signin_qr_hint">Στο τηλέφωνό σας, ανοίξτε Spark Music → Ρυθμίσεις → Σύνδεση συσκευών → Άνοιγμα κάμερας και σαρώστε αυτόν τον κωδικό.</string>
     <string name="signin_qr_waiting">Αναμονή για το τηλέφωνο…</string>
     <string name="signin_qr_sas_hint">Το τηλέφωνό σας θα δείξει τον ίδιο κωδικό. Στείλτε μόνο αν ταιριάζουν.</string>
     <string name="signin_or_paste">Ή επικολλήστε cookies από ένα πρόγραμμα περιήγησης</string>
@@ -379,11 +379,11 @@
     <string name="signin_paste_no_cookie_title">Αυτό το αίτημα δεν έχει cookies</string>
     <string name="signin_paste_no_cookie_body">Αντιγράψτε ως cURL από άλλο αίτημα, κατά προτίμηση Fetch/XHR, για παράδειγμα:\nwww.youtube.com/generate_204\nwww.youtube.com/getDatasyncIdsEndpoint</string>
     <string name="signin_paste_no_cookie_ok">Κατάλαβα</string>
-    <string name="cd_device_link_qr">Κωδικός QR για σάρωση με την εφαρμογή YMusic</string>
+    <string name="cd_device_link_qr">Κωδικός QR για σάρωση με την εφαρμογή Spark Music</string>
     <string name="settings_link_devices">Σύνδεση συσκευών</string>
     <string name="settings_link_devices_hint">Συνδεθείτε σε υπολογιστή σαρώνοντας τον κωδικό QR του</string>
     <string name="device_link_title">Σύνδεση συσκευών</string>
-    <string name="device_link_intro">Σαρώστε τον κωδικό QR που εμφανίζεται στο YMusic στον υπολογιστή σας. Αυτό το τηλέφωνο πρέπει να είναι ήδη συνδεδεμένο.</string>
+    <string name="device_link_intro">Σαρώστε τον κωδικό QR που εμφανίζεται στο Spark Music στον υπολογιστή σας. Αυτό το τηλέφωνο πρέπει να είναι ήδη συνδεδεμένο.</string>
     <string name="device_link_open_camera">Άνοιγμα κάμερας</string>
     <string name="device_link_scan_hint">Στρέψτε την κάμερα στον κωδικό QR του υπολογιστή</string>
     <string name="device_link_sas_hint">Αυτός ο κωδικός πρέπει να ταιριάζει με τον υπολογιστή. Αν όχι, πατήστε Ακύρωση.</string>
@@ -549,8 +549,8 @@
     <string name="folder_picker_use_folder">Χρήση αυτού του φακέλου</string>
     <string name="folder_picker_empty">Δεν υπάρχουν φάκελοι εδώ</string>
     <string name="folder_picker_storage_denied">Επιτρέψτε την πρόσβαση στα αρχεία μουσικής από τις ρυθμίσεις για να επιλέξετε φάκελο.</string>
-    <string name="folder_picker_companion_message">Αυτή η συσκευή δεν έχει επιλογέα φακέλων. Για να επιλέγετε φακέλους, κατεβάστε και εγκαταστήστε από αυτόν τον σύνδεσμο το YMusic Files, μια μικρή βοηθητική εφαρμογή του YMusic, και δοκιμάστε ξανά.</string>
-    <string name="folder_picker_companion_update">Το YMusic Files χρειάζεται ενημέρωση για να λειτουργεί με αυτήν την έκδοση του YMusic. Κατεβάστε και εγκαταστήστε την πιο πρόσφατη έκδοση από αυτόν τον σύνδεσμο και δοκιμάστε ξανά.</string>
+    <string name="folder_picker_companion_message">Αυτή η συσκευή δεν έχει επιλογέα φακέλων. Για να επιλέγετε φακέλους, κατεβάστε και εγκαταστήστε από αυτόν τον σύνδεσμο το Spark Music Files, μια μικρή βοηθητική εφαρμογή του Spark Music, και δοκιμάστε ξανά.</string>
+    <string name="folder_picker_companion_update">Το Spark Music Files χρειάζεται ενημέρωση για να λειτουργεί με αυτήν την έκδοση του Spark Music. Κατεβάστε και εγκαταστήστε την πιο πρόσφατη έκδοση από αυτόν τον σύνδεσμο και δοκιμάστε ξανά.</string>
     <string name="folder_picker_companion_open">Άνοιγμα συνδέσμου</string>
     <string name="folder_picker_missing">Αυτή η συσκευή δεν διαθέτει επιλογέα φακέλων, οπότε δεν μπορεί να επιλεγεί φάκελος.</string>
     <string name="error_supervised_account">Αυτός ο λογαριασμός Google είναι υπό επίβλεψη, επομένως το YouTube δεν μπορεί να χρησιμοποιηθεί εδώ. Αποσυνδεθείτε ή μεταβείτε σε άλλον λογαριασμό.</string>
@@ -599,7 +599,7 @@
     <string name="video_details_delete_message">Να διαγραφεί οριστικά το σχόλιό σας και όλες οι απαντήσεις του;</string>
     <string name="video_details_deleted">Το σχόλιο διαγράφηκε</string>
     <string name="cookie_protect_title">Να προστατευτεί η σύνδεσή σας με κωδικό πρόσβασης;</string>
-    <string name="cookie_protect_body">Η σύνδεσή σας είναι αποθηκευμένη σε αυτόν τον υπολογιστή, όπου μπορούν να τη διαβάσουν άλλες εφαρμογές που εκτελείτε. Ορίστε κωδικό πρόσβασης για να την κλειδώσετε. Το YMusic θα τον ζητά σε κάθε εκκίνηση.</string>
+    <string name="cookie_protect_body">Η σύνδεσή σας είναι αποθηκευμένη σε αυτόν τον υπολογιστή, όπου μπορούν να τη διαβάσουν άλλες εφαρμογές που εκτελείτε. Ορίστε κωδικό πρόσβασης για να την κλειδώσετε. Το Spark Music θα τον ζητά σε κάθε εκκίνηση.</string>
     <string name="cookie_password">Κωδικός πρόσβασης</string>
     <string name="cookie_protect_confirm">Επιβεβαίωση κωδικού πρόσβασης</string>
     <string name="cookie_protect_mismatch">Οι κωδικοί πρόσβασης δεν ταιριάζουν.</string>
@@ -615,7 +615,7 @@
     <string name="cookie_unlock_sign_out">Αποσύνδεση</string>
     <string name="cookie_unlock_sign_out_hint">Αφαιρεί αυτή την αποθηκευμένη σύνδεση.</string>
     <string name="cookie_unlock_sign_out_title">Αποσύνδεση;</string>
-    <string name="cookie_unlock_sign_out_body">Η αποθηκευμένη σύνδεση θα αφαιρεθεί από αυτόν τον υπολογιστή. Για να συνδεθείτε ξανά, σαρώστε τον κωδικό QR με την εφαρμογή YMusic.</string>
+    <string name="cookie_unlock_sign_out_body">Η αποθηκευμένη σύνδεση θα αφαιρεθεί από αυτόν τον υπολογιστή. Για να συνδεθείτε ξανά, σαρώστε τον κωδικό QR με την εφαρμογή Spark Music.</string>
     <string name="menu_details_comments">Λεπτομέρειες και σχόλια</string>
     <string name="menu_search_lyrics">Αναζήτηση στίχων</string>
     <string name="menu_speed_pitch">Ταχύτητα και τονικότητα</string>
@@ -627,7 +627,7 @@
     <string name="cd_move_to_top">Μετακίνηση στην κορυφή</string>
     <string name="dialog_undo">Αναίρεση</string>
     <string name="dialog_save">Αποθήκευση</string>
-    <string name="upgraded_message">Το YMusic ενημερώθηκε στην έκδοση %1$s</string>
+    <string name="upgraded_message">Το Spark Music ενημερώθηκε στην έκδοση %1$s</string>
     <string name="upgraded_view_changelog">Προβολή αλλαγών</string>
     <string name="menu_go_to_artist">Πήγαινε στον καλλιτέχνη</string>
     <string name="menu_go_to_album">Πήγαινε στο άλμπουμ</string>
@@ -666,9 +666,9 @@
     <string name="download_kbps">%1$d kbps</string>
 
     <!-- Windows refused a native library (desktop) -->
-    <string name="native_blocked">Τα Windows απέκλεισαν ένα μέρος του YMusic.</string>
+    <string name="native_blocked">Τα Windows απέκλεισαν ένα μέρος του Spark Music.</string>
     <string name="media_engine_unavailable">Η μουσική και τα βίντεο δεν μπορούν να αναπαραχθούν εδώ, αλλά μπορείτε ακόμη να περιηγείστε και να κάνετε αναζήτηση.</string>
-    <string name="native_blocked_help">Σε υπολογιστή εργασίας ή σχολείου, ζητήστε από τον διαχειριστή να επιτρέψει το YMusic. Στον δικό σας υπολογιστή, ελέγξτε το Smart App Control στην Ασφάλεια των Windows.</string>
+    <string name="native_blocked_help">Σε υπολογιστή εργασίας ή σχολείου, ζητήστε από τον διαχειριστή να επιτρέψει το Spark Music. Στον δικό σας υπολογιστή, ελέγξτε το Smart App Control στην Ασφάλεια των Windows.</string>
     <!-- A feed reloading in place (desktop) -->
     <string name="a11y_refreshing">Ανανέωση</string>
     <string name="a11y_loading">Φόρτωση</string>
@@ -696,5 +696,5 @@
     </plurals>
     <string name="downloads_cancel_selected_message">Ό,τι έχει ληφθεί μέχρι τώρα θα διαγραφεί.</string>
     <string name="downloads_cancel_selected_keep">Διατήρηση</string>
-    <string name="data_dir_unusable">Το YMusic δεν μπορεί να ανοίξει τον φάκελο δεδομένων του, %1$s. Βεβαιωθείτε ότι είναι φάκελος στον οποίο μπορείτε να γράψετε και ανοίξτε ξανά το YMusic. (%2$s)</string>
+    <string name="data_dir_unusable">Το Spark Music δεν μπορεί να ανοίξει τον φάκελο δεδομένων του, %1$s. Βεβαιωθείτε ότι είναι φάκελος στον οποίο μπορείτε να γράψετε και ανοίξτε ξανά το Spark Music. (%2$s)</string>
 </resources>

@@ -262,7 +262,7 @@
     <string name="settings_show_fps_hint">Toon beelden per seconde over de video in Speelt nu. Meten stopt bij pauzeren of als je dat scherm verlaat.</string>
     <string name="settings_licenses">Opensourcelicenties</string>
     <string name="settings_terms">Voorwaarden &amp; privacy</string>
-    <string name="settings_licenses_intro">YMusic is open source onder de GNU GPL v3.0. Het bevat deze componenten:</string>
+    <string name="settings_licenses_intro">Spark Music is open source onder de GNU GPL v3.0. Het bevat deze componenten:</string>
 
     <!-- Feedback -->
     <string name="feedback_intro">Vertel ons wat er misging of wat je graag zou zien, op GitHub of per e-mail. Voeg je anonieme info hieronder toe zodat we je logs kunnen vinden en kunnen antwoorden.</string>
@@ -278,10 +278,10 @@
     <string name="feedback_github_hint">Openbaar. Het beste voor bugs en ideeën — anderen kunnen meelezen en aanvullen.</string>
     <string name="feedback_email_title">E-mail naar %1$s</string>
     <string name="feedback_email_hint">Privé. Het beste voor vragen over je account of persoonlijke vragen.</string>
-    <string name="feedback_email_subject">YMusic-feedback</string>
+    <string name="feedback_email_subject">Spark Music-feedback</string>
     <string name="feedback_prefilled_note">Beide openen met de info al ingevuld. Ontbreekt die, plak hem dan — zonder kunnen we niet helpen.</string>
     <string name="feedback_reports_off_title">Anonieme rapporten staan uit</string>
-    <string name="feedback_reports_off_message">Om je probleem te onderzoeken hebben we de logs van deze app nodig. Tik op Doorgaan en YMusic zet anonieme rapporten weer aan en verstuurt de logs.</string>
+    <string name="feedback_reports_off_message">Om je probleem te onderzoeken hebben we de logs van deze app nodig. Tik op Doorgaan en Spark Music zet anonieme rapporten weer aan en verstuurt de logs.</string>
     <string name="feedback_reports_off_note">Er wordt geen naam, e-mail of account verstuurd. Je kunt rapporten in Instellingen weer uitzetten.</string>
     <string name="feedback_continue">Doorgaan</string>
     <string name="feedback_sentry_link">of via Sentry</string>
@@ -339,7 +339,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Inloggen met YouTube</string>
-    <string name="signin_preface_subtitle">en krijg alle YouTube-functies in YMusic</string>
+    <string name="signin_preface_subtitle">en krijg alle YouTube-functies in Spark Music</string>
     <string name="signin_enables">Door in te loggen kun je:</string>
     <string name="signin_feature_home">Gepersonaliseerde YouTube-homefeed</string>
     <string name="signin_feature_subscriptions">Abonnementenfeed</string>
@@ -352,8 +352,8 @@
     <string name="signin_screen_title">Inloggen</string>
     <string name="signin_loading">Inloggen laden…</string>
     <string name="signin_unavailable">Inloggen is nog niet beschikbaar op dit apparaat</string>
-    <string name="signin_qr_title">Scan met de YMusic-app</string>
-    <string name="signin_qr_hint">Open op je telefoon YMusic → Instellingen → Apparaten koppelen → Camera openen en scan deze code.</string>
+    <string name="signin_qr_title">Scan met de Spark Music-app</string>
+    <string name="signin_qr_hint">Open op je telefoon Spark Music → Instellingen → Apparaten koppelen → Camera openen en scan deze code.</string>
     <string name="signin_qr_waiting">Wachten op de telefoon…</string>
     <string name="signin_qr_sas_hint">Je telefoon toont dezelfde code. Verstuur alleen als ze overeenkomen.</string>
     <string name="signin_or_paste">Of plak cookies uit een browser</string>
@@ -379,11 +379,11 @@
     <string name="signin_paste_no_cookie_title">Dat verzoek bevat geen cookies</string>
     <string name="signin_paste_no_cookie_body">Gebruik Copy as cURL op een ander verzoek, bij voorkeur Fetch/XHR, bijvoorbeeld:\nwww.youtube.com/generate_204\nwww.youtube.com/getDatasyncIdsEndpoint</string>
     <string name="signin_paste_no_cookie_ok">Begrepen</string>
-    <string name="cd_device_link_qr">QR-code om te scannen met de YMusic-app</string>
+    <string name="cd_device_link_qr">QR-code om te scannen met de Spark Music-app</string>
     <string name="settings_link_devices">Apparaten koppelen</string>
     <string name="settings_link_devices_hint">Log in op een computer door de QR-code ervan te scannen</string>
     <string name="device_link_title">Apparaten koppelen</string>
-    <string name="device_link_intro">Scan de QR-code die YMusic op je computer toont. Deze telefoon moet al ingelogd zijn.</string>
+    <string name="device_link_intro">Scan de QR-code die Spark Music op je computer toont. Deze telefoon moet al ingelogd zijn.</string>
     <string name="device_link_open_camera">Camera openen</string>
     <string name="device_link_scan_hint">Richt de camera op de QR-code van de computer</string>
     <string name="device_link_sas_hint">Deze code moet overeenkomen met de computer. Zo niet, tik op Annuleren.</string>
@@ -549,8 +549,8 @@
     <string name="folder_picker_use_folder">Deze map gebruiken</string>
     <string name="folder_picker_empty">Geen mappen hier</string>
     <string name="folder_picker_storage_denied">Sta in de instellingen toegang tot je muziekbestanden toe om een map te kiezen.</string>
-    <string name="folder_picker_companion_message">Dit apparaat heeft geen mapkiezer. Download en installeer YMusic Files, een kleine hulp-app voor YMusic, via deze link om mappen te kiezen en probeer het daarna opnieuw.</string>
-    <string name="folder_picker_companion_update">YMusic Files moet worden bijgewerkt om met deze versie van YMusic te werken. Download en installeer de nieuwste versie via deze link en probeer het daarna opnieuw.</string>
+    <string name="folder_picker_companion_message">Dit apparaat heeft geen mapkiezer. Download en installeer Spark Music Files, een kleine hulp-app voor Spark Music, via deze link om mappen te kiezen en probeer het daarna opnieuw.</string>
+    <string name="folder_picker_companion_update">Spark Music Files moet worden bijgewerkt om met deze versie van Spark Music te werken. Download en installeer de nieuwste versie via deze link en probeer het daarna opnieuw.</string>
     <string name="folder_picker_companion_open">Link openen</string>
     <string name="folder_picker_missing">Dit apparaat heeft geen mapkiezer, dus er kan geen map worden gekozen.</string>
     <string name="error_supervised_account">Dit Google-account staat onder toezicht, dus YouTube kan hier niet worden gebruikt. Log uit of schakel over naar een ander account.</string>
@@ -599,7 +599,7 @@
     <string name="video_details_delete_message">Je reactie en alle antwoorden erop definitief verwijderen?</string>
     <string name="video_details_deleted">Reactie verwijderd</string>
     <string name="cookie_protect_title">Inloggegevens beveiligen met een wachtwoord?</string>
-    <string name="cookie_protect_body">Je inloggegevens zijn op deze computer opgeslagen, waar andere apps die je gebruikt ze kunnen lezen. Stel een wachtwoord in om ze te vergrendelen; YMusic vraagt er bij elke start om.</string>
+    <string name="cookie_protect_body">Je inloggegevens zijn op deze computer opgeslagen, waar andere apps die je gebruikt ze kunnen lezen. Stel een wachtwoord in om ze te vergrendelen; Spark Music vraagt er bij elke start om.</string>
     <string name="cookie_password">Wachtwoord</string>
     <string name="cookie_protect_confirm">Wachtwoord bevestigen</string>
     <string name="cookie_protect_mismatch">De wachtwoorden komen niet overeen.</string>
@@ -615,7 +615,7 @@
     <string name="cookie_unlock_sign_out">Uitloggen</string>
     <string name="cookie_unlock_sign_out_hint">Verwijdert deze opgeslagen inloggegevens.</string>
     <string name="cookie_unlock_sign_out_title">Uitloggen?</string>
-    <string name="cookie_unlock_sign_out_body">Hiermee worden de opgeslagen inloggegevens van deze computer verwijderd. Scan de QR-code met de YMusic-app om opnieuw in te loggen.</string>
+    <string name="cookie_unlock_sign_out_body">Hiermee worden de opgeslagen inloggegevens van deze computer verwijderd. Scan de QR-code met de Spark Music-app om opnieuw in te loggen.</string>
     <string name="menu_details_comments">Details en reacties</string>
     <string name="menu_search_lyrics">Songtekst zoeken</string>
     <string name="menu_speed_pitch">Snelheid en toonhoogte</string>
@@ -627,7 +627,7 @@
     <string name="cd_move_to_top">Naar boven verplaatsen</string>
     <string name="dialog_undo">Ongedaan maken</string>
     <string name="dialog_save">Opslaan</string>
-    <string name="upgraded_message">YMusic is bijgewerkt naar %1$s</string>
+    <string name="upgraded_message">Spark Music is bijgewerkt naar %1$s</string>
     <string name="upgraded_view_changelog">Wijzigingen bekijken</string>
     <string name="menu_go_to_artist">Ga naar artiest</string>
     <string name="menu_go_to_album">Ga naar album</string>
@@ -666,9 +666,9 @@
     <string name="download_kbps">%1$d kbps</string>
 
     <!-- Windows refused a native library (desktop) -->
-    <string name="native_blocked">Windows heeft een deel van YMusic geblokkeerd.</string>
+    <string name="native_blocked">Windows heeft een deel van Spark Music geblokkeerd.</string>
     <string name="media_engine_unavailable">Muziek en video's kunnen hier niet worden afgespeeld, maar je kunt nog wel bladeren en zoeken.</string>
-    <string name="native_blocked_help">Vraag op een werk- of school-pc je beheerder om YMusic toe te staan. Controleer op je eigen pc Smart App Control in Windows-beveiliging.</string>
+    <string name="native_blocked_help">Vraag op een werk- of school-pc je beheerder om Spark Music toe te staan. Controleer op je eigen pc Smart App Control in Windows-beveiliging.</string>
     <!-- A feed reloading in place (desktop) -->
     <string name="a11y_refreshing">Vernieuwen</string>
     <string name="a11y_loading">Laden</string>
@@ -696,5 +696,5 @@
     </plurals>
     <string name="downloads_cancel_selected_message">Wat tot nu toe is gedownload, wordt verwijderd.</string>
     <string name="downloads_cancel_selected_keep">Behouden</string>
-    <string name="data_dir_unusable">YMusic kan zijn gegevensmap, %1$s, niet openen. Zorg dat het een map is waarin je kunt schrijven en open YMusic daarna opnieuw. (%2$s)</string>
+    <string name="data_dir_unusable">Spark Music kan zijn gegevensmap, %1$s, niet openen. Zorg dat het een map is waarin je kunt schrijven en open Spark Music daarna opnieuw. (%2$s)</string>
 </resources>

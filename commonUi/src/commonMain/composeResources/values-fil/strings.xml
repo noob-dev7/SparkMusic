@@ -262,7 +262,7 @@
     <string name="settings_show_fps_hint">Ipakita ang frames per second sa ibabaw ng video sa Now Playing. Humihinto ang sampling kapag naka-pause o umalis ka sa screen na iyon.</string>
     <string name="settings_licenses">Mga open source na lisensya</string>
     <string name="settings_terms">Mga tuntunin at privacy</string>
-    <string name="settings_licenses_intro">Open source ang YMusic sa ilalim ng GNU GPL v3.0. Kasama rito ang mga component na ito:</string>
+    <string name="settings_licenses_intro">Open source ang Spark Music sa ilalim ng GNU GPL v3.0. Kasama rito ang mga component na ito:</string>
 
     <!-- Feedback -->
     <string name="feedback_intro">Sabihin sa amin kung ano ang nagkaproblema o kung ano ang gusto mong makita, sa GitHub o sa email. Isama ang iyong anonymous na impormasyon sa ibaba para mahanap namin ang iyong mga log at makasagot kami.</string>
@@ -278,10 +278,10 @@
     <string name="feedback_github_hint">Pampubliko. Pinakamainam para sa mga bug at ideya — puwedeng sumubaybay at magdagdag ang iba.</string>
     <string name="feedback_email_title">Mag-email sa %1$s</string>
     <string name="feedback_email_hint">Pribado. Pinakamainam para sa mga tanong tungkol sa account o personal.</string>
-    <string name="feedback_email_subject">Feedback sa YMusic</string>
+    <string name="feedback_email_subject">Feedback sa Spark Music</string>
     <string name="feedback_prefilled_note">Pareho silang nagbubukas nang may nakalagay nang impormasyon. Kung wala ito, i-paste ito — hindi kami makakatulong kung wala ito.</string>
     <string name="feedback_reports_off_title">Naka-off ang mga anonymous na report</string>
-    <string name="feedback_reports_off_message">Para masuri ang problema mo, kailangan namin ang mga log ng app na ito. I-tap ang Magpatuloy at ibabalik ng YMusic ang mga anonymous na report at ipapadala ang mga log.</string>
+    <string name="feedback_reports_off_message">Para masuri ang problema mo, kailangan namin ang mga log ng app na ito. I-tap ang Magpatuloy at ibabalik ng Spark Music ang mga anonymous na report at ipapadala ang mga log.</string>
     <string name="feedback_reports_off_note">Walang ipinapadalang pangalan, email o account. Puwede mong i-off ulit ang mga report sa Mga setting.</string>
     <string name="feedback_continue">Magpatuloy</string>
     <string name="feedback_sentry_link">o sa pamamagitan ng Sentry</string>
@@ -339,7 +339,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Mag-sign in gamit ang YouTube</string>
-    <string name="signin_preface_subtitle">at makuha ang lahat ng feature ng YouTube sa YMusic</string>
+    <string name="signin_preface_subtitle">at makuha ang lahat ng feature ng YouTube sa Spark Music</string>
     <string name="signin_enables">Kapag nag-sign in, magagamit mo ang:</string>
     <string name="signin_feature_home">Personalized na YouTube home feed</string>
     <string name="signin_feature_subscriptions">Feed ng mga subscription</string>
@@ -352,8 +352,8 @@
     <string name="signin_screen_title">Mag-sign in</string>
     <string name="signin_loading">Nilo-load ang pag-sign in…</string>
     <string name="signin_unavailable">Hindi pa available ang pag-sign in sa device na ito</string>
-    <string name="signin_qr_title">I-scan gamit ang YMusic app</string>
-    <string name="signin_qr_hint">Sa iyong phone, buksan ang YMusic → Mga setting → I-link ang mga device → Buksan ang camera, pagkatapos ay i-scan ang code na ito.</string>
+    <string name="signin_qr_title">I-scan gamit ang Spark Music app</string>
+    <string name="signin_qr_hint">Sa iyong phone, buksan ang Spark Music → Mga setting → I-link ang mga device → Buksan ang camera, pagkatapos ay i-scan ang code na ito.</string>
     <string name="signin_qr_waiting">Hinihintay ang phone…</string>
     <string name="signin_qr_sas_hint">Ipapakita ng iyong phone ang parehong code. Ipadala lang kung magkatugma ang mga ito.</string>
     <string name="signin_or_paste">O i-paste ang cookies mula sa browser</string>
@@ -379,11 +379,11 @@
     <string name="signin_paste_no_cookie_title">Walang cookies ang request na iyon</string>
     <string name="signin_paste_no_cookie_body">Gamitin ang Copy as cURL sa ibang request, mas mainam kung Fetch/XHR, halimbawa:\nwww.youtube.com/generate_204\nwww.youtube.com/getDatasyncIdsEndpoint</string>
     <string name="signin_paste_no_cookie_ok">Sige</string>
-    <string name="cd_device_link_qr">QR code na ii-scan gamit ang YMusic app</string>
+    <string name="cd_device_link_qr">QR code na ii-scan gamit ang Spark Music app</string>
     <string name="settings_link_devices">I-link ang mga device</string>
     <string name="settings_link_devices_hint">Mag-sign in sa isang computer sa pamamagitan ng pag-scan sa QR code nito</string>
     <string name="device_link_title">I-link ang mga device</string>
-    <string name="device_link_intro">I-scan ang QR code na ipinapakita ng YMusic sa iyong computer. Dapat ay naka-sign in na ang phone na ito.</string>
+    <string name="device_link_intro">I-scan ang QR code na ipinapakita ng Spark Music sa iyong computer. Dapat ay naka-sign in na ang phone na ito.</string>
     <string name="device_link_open_camera">Buksan ang camera</string>
     <string name="device_link_scan_hint">Itutok ang camera sa QR code ng computer</string>
     <string name="device_link_sas_hint">Dapat tumugma ang code na ito sa computer. Kung hindi, i-tap ang Kanselahin.</string>
@@ -549,8 +549,8 @@
     <string name="folder_picker_use_folder">Gamitin ang folder na ito</string>
     <string name="folder_picker_empty">Walang folder dito</string>
     <string name="folder_picker_storage_denied">Payagan ang access sa iyong mga music file sa mga setting para makapili ng folder.</string>
-    <string name="folder_picker_companion_message">Walang folder picker ang device na ito. Para makapili ng mga folder, i-download at i-install ang YMusic Files, isang maliit na helper para sa YMusic, mula sa link na ito, saka subukan ulit.</string>
-    <string name="folder_picker_companion_update">Kailangang i-update ang YMusic Files para gumana sa bersyong ito ng YMusic. I-download at i-install ang pinakabagong bersyon mula sa link na ito, saka subukan ulit.</string>
+    <string name="folder_picker_companion_message">Walang folder picker ang device na ito. Para makapili ng mga folder, i-download at i-install ang Spark Music Files, isang maliit na helper para sa Spark Music, mula sa link na ito, saka subukan ulit.</string>
+    <string name="folder_picker_companion_update">Kailangang i-update ang Spark Music Files para gumana sa bersyong ito ng Spark Music. I-download at i-install ang pinakabagong bersyon mula sa link na ito, saka subukan ulit.</string>
     <string name="folder_picker_companion_open">Buksan ang link</string>
     <string name="folder_picker_missing">Walang folder picker ang device na ito, kaya hindi makakapili ng folder.</string>
     <string name="error_supervised_account">Pinangangasiwaan ang Google account na ito, kaya hindi magagamit dito ang YouTube. Mag-sign out o lumipat sa ibang account.</string>
@@ -599,7 +599,7 @@
     <string name="video_details_delete_message">Permanenteng i-delete ang iyong komento at lahat ng sagot dito?</string>
     <string name="video_details_deleted">Na-delete ang komento</string>
     <string name="cookie_protect_title">Protektahan ang iyong sign-in gamit ang password?</string>
-    <string name="cookie_protect_body">Naka-save ang iyong sign-in sa computer na ito, kung saan mababasa ito ng ibang app na pinapatakbo mo. Magtakda ng password para i-lock ito; hihingin ito ng YMusic sa bawat pagbukas.</string>
+    <string name="cookie_protect_body">Naka-save ang iyong sign-in sa computer na ito, kung saan mababasa ito ng ibang app na pinapatakbo mo. Magtakda ng password para i-lock ito; hihingin ito ng Spark Music sa bawat pagbukas.</string>
     <string name="cookie_password">Password</string>
     <string name="cookie_protect_confirm">Kumpirmahin ang password</string>
     <string name="cookie_protect_mismatch">Hindi magkatugma ang mga password.</string>
@@ -615,7 +615,7 @@
     <string name="cookie_unlock_sign_out">Mag-sign out</string>
     <string name="cookie_unlock_sign_out_hint">Inaalis ang naka-save na sign-in na ito.</string>
     <string name="cookie_unlock_sign_out_title">Mag-sign out?</string>
-    <string name="cookie_unlock_sign_out_body">Aalisin nito ang naka-save na sign-in sa computer na ito. Para mag-sign in ulit, i-scan ang QR code gamit ang YMusic app.</string>
+    <string name="cookie_unlock_sign_out_body">Aalisin nito ang naka-save na sign-in sa computer na ito. Para mag-sign in ulit, i-scan ang QR code gamit ang Spark Music app.</string>
     <string name="menu_details_comments">Mga detalye at komento</string>
     <string name="menu_search_lyrics">Hanapin ang lyrics</string>
     <string name="menu_speed_pitch">Bilis at pitch</string>
@@ -627,7 +627,7 @@
     <string name="cd_move_to_top">Ilipat sa itaas</string>
     <string name="dialog_undo">I-undo</string>
     <string name="dialog_save">I-save</string>
-    <string name="upgraded_message">Na-update ang YMusic sa %1$s</string>
+    <string name="upgraded_message">Na-update ang Spark Music sa %1$s</string>
     <string name="upgraded_view_changelog">Tingnan ang changelog</string>
     <string name="menu_go_to_artist">Pumunta sa artist</string>
     <string name="menu_go_to_album">Pumunta sa album</string>
@@ -666,9 +666,9 @@
     <string name="download_kbps">%1$d kbps</string>
 
     <!-- Windows refused a native library (desktop) -->
-    <string name="native_blocked">Hinarang ng Windows ang isang bahagi ng YMusic.</string>
+    <string name="native_blocked">Hinarang ng Windows ang isang bahagi ng Spark Music.</string>
     <string name="media_engine_unavailable">Hindi mape-play dito ang musika at mga video, pero puwede ka pa ring mag-browse at maghanap.</string>
-    <string name="native_blocked_help">Sa PC sa trabaho o paaralan, hilingin sa administrator na payagan ang YMusic. Sa sarili mong PC, tingnan ang Smart App Control sa Windows Security.</string>
+    <string name="native_blocked_help">Sa PC sa trabaho o paaralan, hilingin sa administrator na payagan ang Spark Music. Sa sarili mong PC, tingnan ang Smart App Control sa Windows Security.</string>
     <!-- A feed reloading in place (desktop) -->
     <string name="a11y_refreshing">Nire-refresh</string>
     <string name="a11y_loading">Naglo-load</string>
@@ -696,5 +696,5 @@
     </plurals>
     <string name="downloads_cancel_selected_message">Buburahin ang na-download na sa ngayon.</string>
     <string name="downloads_cancel_selected_keep">Panatilihin</string>
-    <string name="data_dir_unusable">Hindi mabuksan ng YMusic ang data folder nito, %1$s. Tiyaking folder ito na kaya mong sulatan, pagkatapos ay buksan muli ang YMusic. (%2$s)</string>
+    <string name="data_dir_unusable">Hindi mabuksan ng Spark Music ang data folder nito, %1$s. Tiyaking folder ito na kaya mong sulatan, pagkatapos ay buksan muli ang Spark Music. (%2$s)</string>
 </resources>

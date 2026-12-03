@@ -262,7 +262,7 @@
     <string name="settings_show_fps_hint">Ցուցադրում է կադրերի քանակը վայրկյանում «Հիմա հնչում է» տեսանյութի վրա։ Չափումը դադարում է դադարի ժամանակ կամ էկրանից դուրս գալիս։</string>
     <string name="settings_licenses">Բաց կոդի լիցենզիաներ</string>
     <string name="settings_terms">Պայմաններ և գաղտնիություն</string>
-    <string name="settings_licenses_intro">YMusic-ը բաց կոդով է՝ GNU GPL v3.0 լիցենզիայով։ Այն ներառում է հետևյալ բաղադրիչները՝</string>
+    <string name="settings_licenses_intro">Spark Music-ը բաց կոդով է՝ GNU GPL v3.0 լիցենզիայով։ Այն ներառում է հետևյալ բաղադրիչները՝</string>
 
     <!-- Feedback -->
     <string name="feedback_intro">Պատմեք մեզ, թե ինչն է սխալ գնացել կամ ինչ կցանկանայիք տեսնել՝ GitHub-ում կամ էլ. փոստով։ Կցեք ձեր անանուն տվյալները ստորև, որպեսզի գտնենք ձեր մատյանները և պատասխանենք։</string>
@@ -278,10 +278,10 @@
     <string name="feedback_github_hint">Հրապարակային։ Լավագույնը սխալների և գաղափարների համար — մյուսները կարող են հետևել և լրացնել։</string>
     <string name="feedback_email_title">Գրել %1$s հասցեին</string>
     <string name="feedback_email_hint">Անձնական։ Լավագույնը հաշվի կամ անձնական հարցերի համար։</string>
-    <string name="feedback_email_subject">YMusic-ի կարծիք</string>
+    <string name="feedback_email_subject">Spark Music-ի կարծիք</string>
     <string name="feedback_prefilled_note">Երկուսն էլ բացվում են արդեն լրացված տեղեկությամբ։ Եթե այն բացակայում է, տեղադրեք այն — առանց դրա չենք կարող օգնել։</string>
     <string name="feedback_reports_off_title">Անանուն հաշվետվություններն անջատված են</string>
-    <string name="feedback_reports_off_message">Ձեր խնդիրն ուսումնասիրելու համար մեզ պետք են այս հավելվածի մատյանները։ Հպեք Շարունակել, և YMusic-ը նորից կմիացնի անանուն հաշվետվությունները ու կուղարկի մատյանները։</string>
+    <string name="feedback_reports_off_message">Ձեր խնդիրն ուսումնասիրելու համար մեզ պետք են այս հավելվածի մատյանները։ Հպեք Շարունակել, և Spark Music-ը նորից կմիացնի անանուն հաշվետվությունները ու կուղարկի մատյանները։</string>
     <string name="feedback_reports_off_note">Անուն, էլ. փոստ կամ հաշիվ չի ուղարկվում։ Հաշվետվությունները կարող եք նորից անջատել Կարգավորումներում։</string>
     <string name="feedback_continue">Շարունակել</string>
     <string name="feedback_sentry_link">կամ Sentry-ի միջոցով</string>
@@ -339,7 +339,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Մուտք գործել YouTube-ով</string>
-    <string name="signin_preface_subtitle">և ստանալ YouTube-ի բոլոր հնարավորությունները YMusic-ում</string>
+    <string name="signin_preface_subtitle">և ստանալ YouTube-ի բոլոր հնարավորությունները Spark Music-ում</string>
     <string name="signin_enables">Մուտք գործելով ակտիվանում են՝</string>
     <string name="signin_feature_home">Անհատականացված YouTube գլխավոր լրահոս</string>
     <string name="signin_feature_subscriptions">Բաժանորդագրությունների լրահոս</string>
@@ -352,8 +352,8 @@
     <string name="signin_screen_title">Մուտք գործել</string>
     <string name="signin_loading">Մուտքը բեռնվում է…</string>
     <string name="signin_unavailable">Մուտքն այս սարքում դեռ հասանելի չէ</string>
-    <string name="signin_qr_title">Սկանավորեք YMusic հավելվածով</string>
-    <string name="signin_qr_hint">Ձեր հեռախոսում բացեք YMusic → Կարգավորումներ → Կապել սարքերը → Բացել տեսախցիկը, ապա սկանավորեք այս կոդը։</string>
+    <string name="signin_qr_title">Սկանավորեք Spark Music հավելվածով</string>
+    <string name="signin_qr_hint">Ձեր հեռախոսում բացեք Spark Music → Կարգավորումներ → Կապել սարքերը → Բացել տեսախցիկը, ապա սկանավորեք այս կոդը։</string>
     <string name="signin_qr_waiting">Սպասում ենք հեռախոսին…</string>
     <string name="signin_qr_sas_hint">Ձեր հեռախոսը կցուցադրի նույն կոդը։ Ուղարկեք միայն եթե դրանք համընկնում են։</string>
     <string name="signin_or_paste">Կամ տեղադրեք cookie-ները դիտարկիչից</string>
@@ -379,11 +379,11 @@
     <string name="signin_paste_no_cookie_title">Այս հարցումը cookie-ներ չունի</string>
     <string name="signin_paste_no_cookie_body">Պատճենեք Copy as cURL-ով այլ հարցումից, նախընտրելի է Fetch/XHR, օրինակ՝\nwww.youtube.com/generate_204\nwww.youtube.com/getDatasyncIdsEndpoint</string>
     <string name="signin_paste_no_cookie_ok">Հասկանալի է</string>
-    <string name="cd_device_link_qr">QR կոդ՝ YMusic հավելվածով սկանավորելու համար</string>
+    <string name="cd_device_link_qr">QR կոդ՝ Spark Music հավելվածով սկանավորելու համար</string>
     <string name="settings_link_devices">Կապել սարքերը</string>
     <string name="settings_link_devices_hint">Մուտք գործեք համակարգչում՝ սկանավորելով դրա QR կոդը</string>
     <string name="device_link_title">Կապել սարքերը</string>
-    <string name="device_link_intro">Սկանավորեք ձեր համակարգչի YMusic-ում ցուցադրված QR կոդը։ Այս հեռախոսում արդեն պետք է մուտք գործած լինեք։</string>
+    <string name="device_link_intro">Սկանավորեք ձեր համակարգչի Spark Music-ում ցուցադրված QR կոդը։ Այս հեռախոսում արդեն պետք է մուտք գործած լինեք։</string>
     <string name="device_link_open_camera">Բացել տեսախցիկը</string>
     <string name="device_link_scan_hint">Ուղղեք տեսախցիկը համակարգչի QR կոդին</string>
     <string name="device_link_sas_hint">Այս կոդը պետք է համընկնի համակարգչի կոդի հետ։ Եթե չի համընկնում, սեղմեք Չեղարկել։</string>
@@ -549,8 +549,8 @@
     <string name="folder_picker_use_folder">Օգտագործել այս թղթապանակը</string>
     <string name="folder_picker_empty">Այստեղ թղթապանակներ չկան</string>
     <string name="folder_picker_storage_denied">Թղթապանակ ընտրելու համար կարգավորումներում թույլատրեք մուտքը ձեր երաժշտական ֆայլեր։</string>
-    <string name="folder_picker_companion_message">Այս սարքում թղթապանակ ընտրելու գործիք չկա։ Թղթապանակներ ընտրելու համար այս հղումից ներբեռնեք և տեղադրեք YMusic Files-ը՝ YMusic-ի փոքր օգնական հավելվածը, ապա նորից փորձեք։</string>
-    <string name="folder_picker_companion_update">YMusic Files-ը պետք է թարմացվի, որպեսզի աշխատի YMusic-ի այս տարբերակի հետ։ Ներբեռնեք և տեղադրեք վերջին տարբերակը այս հղումից, ապա նորից փորձեք։</string>
+    <string name="folder_picker_companion_message">Այս սարքում թղթապանակ ընտրելու գործիք չկա։ Թղթապանակներ ընտրելու համար այս հղումից ներբեռնեք և տեղադրեք Spark Music Files-ը՝ Spark Music-ի փոքր օգնական հավելվածը, ապա նորից փորձեք։</string>
+    <string name="folder_picker_companion_update">Spark Music Files-ը պետք է թարմացվի, որպեսզի աշխատի Spark Music-ի այս տարբերակի հետ։ Ներբեռնեք և տեղադրեք վերջին տարբերակը այս հղումից, ապա նորից փորձեք։</string>
     <string name="folder_picker_companion_open">Բացել հղումը</string>
     <string name="folder_picker_missing">Այս սարքը չունի թղթապանակի ընտրիչ, ուստի թղթապանակ ընտրել հնարավոր չէ։</string>
     <string name="error_supervised_account">Այս Google հաշիվը վերահսկվում է, ուստի YouTube-ն այստեղ հնարավոր չէ օգտագործել։ Դուրս եկեք կամ անցեք այլ հաշվի։</string>
@@ -599,7 +599,7 @@
     <string name="video_details_delete_message">Ընդմիշտ ջնջե՞լ ձեր մեկնաբանությունը և դրա բոլոր պատասխանները։</string>
     <string name="video_details_deleted">Մեկնաբանությունը ջնջվեց</string>
     <string name="cookie_protect_title">Պաշտպանե՞լ ձեր մուտքը գաղտնաբառով</string>
-    <string name="cookie_protect_body">Ձեր մուտքը պահված է այս համակարգչում, որտեղ ձեր գործարկած այլ հավելվածները կարող են կարդալ այն։ Սահմանեք գաղտնաբառ՝ այն կողպելու համար։ YMusic-ը այն կհարցնի ամեն գործարկման ժամանակ։</string>
+    <string name="cookie_protect_body">Ձեր մուտքը պահված է այս համակարգչում, որտեղ ձեր գործարկած այլ հավելվածները կարող են կարդալ այն։ Սահմանեք գաղտնաբառ՝ այն կողպելու համար։ Spark Music-ը այն կհարցնի ամեն գործարկման ժամանակ։</string>
     <string name="cookie_password">Գաղտնաբառ</string>
     <string name="cookie_protect_confirm">Հաստատել գաղտնաբառը</string>
     <string name="cookie_protect_mismatch">Գաղտնաբառերը չեն համընկնում։</string>
@@ -615,7 +615,7 @@
     <string name="cookie_unlock_sign_out">Դուրս գալ</string>
     <string name="cookie_unlock_sign_out_hint">Հեռացնում է այս պահված մուտքը։</string>
     <string name="cookie_unlock_sign_out_title">Դուրս գա՞լ</string>
-    <string name="cookie_unlock_sign_out_body">Սա կհեռացնի պահված մուտքը այս համակարգչից։ Կրկին մուտք գործելու համար սկանավորեք QR կոդը YMusic հավելվածով։</string>
+    <string name="cookie_unlock_sign_out_body">Սա կհեռացնի պահված մուտքը այս համակարգչից։ Կրկին մուտք գործելու համար սկանավորեք QR կոդը Spark Music հավելվածով։</string>
     <string name="menu_details_comments">Մանրամասներ և մեկնաբանություններ</string>
     <string name="menu_search_lyrics">Որոնել երգի բառերը</string>
     <string name="menu_speed_pitch">Արագություն և տոն</string>
@@ -627,7 +627,7 @@
     <string name="cd_move_to_top">Տեղափոխել վերև</string>
     <string name="dialog_undo">Հետարկել</string>
     <string name="dialog_save">Պահել</string>
-    <string name="upgraded_message">YMusic-ը թարմացվեց %1$s տարբերակի</string>
+    <string name="upgraded_message">Spark Music-ը թարմացվեց %1$s տարբերակի</string>
     <string name="upgraded_view_changelog">Դիտել փոփոխությունները</string>
     <string name="menu_go_to_artist">Անցնել կատարողին</string>
     <string name="menu_go_to_album">Անցնել ալբոմին</string>
@@ -666,9 +666,9 @@
     <string name="download_kbps">%1$d kbps</string>
 
     <!-- Windows refused a native library (desktop) -->
-    <string name="native_blocked">Windows-ն արգելափակել է YMusic-ի մի մասը։</string>
+    <string name="native_blocked">Windows-ն արգելափակել է Spark Music-ի մի մասը։</string>
     <string name="media_engine_unavailable">Երաժշտությունն ու տեսանյութերն այստեղ չեն կարող նվագարկվել, բայց դուք դեռ կարող եք դիտել և որոնել։</string>
-    <string name="native_blocked_help">Աշխատանքային կամ դպրոցական համակարգչում խնդրեք ադմինիստրատորին թույլատրել YMusic-ը։ Ձեր համակարգչում ստուգեք Smart App Control-ը Windows Security-ում։</string>
+    <string name="native_blocked_help">Աշխատանքային կամ դպրոցական համակարգչում խնդրեք ադմինիստրատորին թույլատրել Spark Music-ը։ Ձեր համակարգչում ստուգեք Smart App Control-ը Windows Security-ում։</string>
     <!-- A feed reloading in place (desktop) -->
     <string name="a11y_refreshing">Թարմացվում է</string>
     <string name="a11y_loading">Բեռնվում է</string>
@@ -696,5 +696,5 @@
     </plurals>
     <string name="downloads_cancel_selected_message">Մինչ այժմ ներբեռնվածը կջնջվի։</string>
     <string name="downloads_cancel_selected_keep">Պահել</string>
-    <string name="data_dir_unusable">YMusic-ը չի կարող բացել իր տվյալների պանակը՝ %1$s։ Համոզվեք, որ այն պանակ է, որտեղ կարող եք գրել, ապա նորից բացեք YMusic-ը։ (%2$s)</string>
+    <string name="data_dir_unusable">Spark Music-ը չի կարող բացել իր տվյալների պանակը՝ %1$s։ Համոզվեք, որ այն պանակ է, որտեղ կարող եք գրել, ապա նորից բացեք Spark Music-ը։ (%2$s)</string>
 </resources>

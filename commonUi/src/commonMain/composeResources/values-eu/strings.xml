@@ -262,7 +262,7 @@
     <string name="settings_show_fps_hint">Erakutsi segundoko irudiak Orain erreproduzitzen pantailako bideoaren gainean. Neurketa gelditu egiten da pausatzean edo pantaila hori uztean.</string>
     <string name="settings_licenses">Kode irekiko lizentziak</string>
     <string name="settings_terms">Baldintzak eta pribatutasuna</string>
-    <string name="settings_licenses_intro">YMusic kode irekikoa da GNU GPL v3.0 lizentziapean. Osagai hauek ditu:</string>
+    <string name="settings_licenses_intro">Spark Music kode irekikoa da GNU GPL v3.0 lizentziapean. Osagai hauek ditu:</string>
 
     <!-- Feedback -->
     <string name="feedback_intro">Esaiguzu zer joan den gaizki edo zer ikusi nahiko zenukeen, GitHub-en edo posta elektronikoz. Gehitu beheko zure informazio anonimoa zure erregistroak aurkitu eta erantzun ahal izateko.</string>
@@ -278,10 +278,10 @@
     <string name="feedback_github_hint">Publikoa. Akatsetarako eta ideietarako onena — beste batzuek jarraitu eta gehitu dezakete.</string>
     <string name="feedback_email_title">Bidali mezua helbide honetara: %1$s</string>
     <string name="feedback_email_hint">Pribatua. Kontuari buruzko galderetarako edo galdera pertsonaletarako onena.</string>
-    <string name="feedback_email_subject">YMusic-i buruzko iritzia</string>
+    <string name="feedback_email_subject">Spark Music-i buruzko iritzia</string>
     <string name="feedback_prefilled_note">Biak informazioa beteta dutela irekitzen dira. Falta bada, itsatsi — hura gabe ezin dizugu lagundu.</string>
     <string name="feedback_reports_off_title">Txosten anonimoak desaktibatuta daude</string>
-    <string name="feedback_reports_off_message">Zure arazoa aztertzeko aplikazio honen erregistroak behar ditugu. Sakatu Jarraitu, eta YMusic-ek txosten anonimoak berriro aktibatu eta erregistroak bidaliko ditu.</string>
+    <string name="feedback_reports_off_message">Zure arazoa aztertzeko aplikazio honen erregistroak behar ditugu. Sakatu Jarraitu, eta Spark Music-ek txosten anonimoak berriro aktibatu eta erregistroak bidaliko ditu.</string>
     <string name="feedback_reports_off_note">Ez da izenik, helbide elektronikorik edo konturik bidaltzen. Txostenak berriro desaktiba ditzakezu Ezarpenetan.</string>
     <string name="feedback_continue">Jarraitu</string>
     <string name="feedback_sentry_link">edo Sentry bidez</string>
@@ -339,7 +339,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Hasi saioa YouTuberekin</string>
-    <string name="signin_preface_subtitle">eta izan YouTuberen eginbide guztiak YMusicen</string>
+    <string name="signin_preface_subtitle">eta izan YouTuberen eginbide guztiak Spark Musicen</string>
     <string name="signin_enables">Saioa hasita, hauek izango dituzu:</string>
     <string name="signin_feature_home">YouTube hasierako jario pertsonalizatua</string>
     <string name="signin_feature_subscriptions">Harpidetzen jarioa</string>
@@ -352,8 +352,8 @@
     <string name="signin_screen_title">Hasi saioa</string>
     <string name="signin_loading">Saio-hasiera kargatzen…</string>
     <string name="signin_unavailable">Saioa hastea ez dago erabilgarri gailu honetan oraindik</string>
-    <string name="signin_qr_title">Eskaneatu YMusic aplikazioarekin</string>
-    <string name="signin_qr_hint">Telefonoan, ireki YMusic → Ezarpenak → Lotu gailuak → Ireki kamera, eta eskaneatu kode hau.</string>
+    <string name="signin_qr_title">Eskaneatu Spark Music aplikazioarekin</string>
+    <string name="signin_qr_hint">Telefonoan, ireki Spark Music → Ezarpenak → Lotu gailuak → Ireki kamera, eta eskaneatu kode hau.</string>
     <string name="signin_qr_waiting">Telefonoaren zain…</string>
     <string name="signin_qr_sas_hint">Telefonoak kode bera erakutsiko du. Bidali bat badatoz soilik.</string>
     <string name="signin_or_paste">Edo itsatsi arakatzaile bateko cookieak</string>
@@ -379,11 +379,11 @@
     <string name="signin_paste_no_cookie_title">Eskaera horrek ez du cookierik</string>
     <string name="signin_paste_no_cookie_body">Egin Copy as cURL beste eskaera batetik, ahal bada Fetch/XHR, adibidez:\nwww.youtube.com/generate_204\nwww.youtube.com/getDatasyncIdsEndpoint</string>
     <string name="signin_paste_no_cookie_ok">Ados</string>
-    <string name="cd_device_link_qr">YMusic aplikazioarekin eskaneatzeko QR kodea</string>
+    <string name="cd_device_link_qr">Spark Music aplikazioarekin eskaneatzeko QR kodea</string>
     <string name="settings_link_devices">Lotu gailuak</string>
     <string name="settings_link_devices_hint">Hasi saioa ordenagailu batean haren QR kodea eskaneatuta</string>
     <string name="device_link_title">Lotu gailuak</string>
-    <string name="device_link_intro">Eskaneatu ordenagailuko YMusicek erakusten duen QR kodea. Telefono honek saioa hasita izan behar du.</string>
+    <string name="device_link_intro">Eskaneatu ordenagailuko Spark Musicek erakusten duen QR kodea. Telefono honek saioa hasita izan behar du.</string>
     <string name="device_link_open_camera">Ireki kamera</string>
     <string name="device_link_scan_hint">Zuzendu kamera ordenagailuko QR kodera</string>
     <string name="device_link_sas_hint">Kode honek ordenagailukoarekin bat etorri behar du. Bestela, sakatu Utzi.</string>
@@ -549,8 +549,8 @@
     <string name="folder_picker_use_folder">Erabili karpeta hau</string>
     <string name="folder_picker_empty">Ez dago karpetarik hemen</string>
     <string name="folder_picker_storage_denied">Karpeta bat aukeratzeko, eman musika-fitxategietarako sarbidea ezarpenetan.</string>
-    <string name="folder_picker_companion_message">Gailu honek ez du karpeta-hautatzailerik. Karpetak aukeratzeko, deskargatu eta instalatu YMusic Files, YMusic-en laguntzaile txiki bat, esteka honetatik, eta saiatu berriro.</string>
-    <string name="folder_picker_companion_update">YMusic Files eguneratu egin behar da YMusic-en bertsio honekin funtziona dezan. Deskargatu eta instalatu azken bertsioa esteka honetatik, eta saiatu berriro.</string>
+    <string name="folder_picker_companion_message">Gailu honek ez du karpeta-hautatzailerik. Karpetak aukeratzeko, deskargatu eta instalatu Spark Music Files, Spark Music-en laguntzaile txiki bat, esteka honetatik, eta saiatu berriro.</string>
+    <string name="folder_picker_companion_update">Spark Music Files eguneratu egin behar da Spark Music-en bertsio honekin funtziona dezan. Deskargatu eta instalatu azken bertsioa esteka honetatik, eta saiatu berriro.</string>
     <string name="folder_picker_companion_open">Ireki esteka</string>
     <string name="folder_picker_missing">Gailu honek ez du karpeta-hautatzailerik; beraz, ezin da karpetarik aukeratu.</string>
     <string name="error_supervised_account">Google kontu hau gainbegiratuta dago; beraz, ezin da YouTube hemen erabili. Amaitu saioa edo aldatu beste kontu batera.</string>
@@ -599,7 +599,7 @@
     <string name="video_details_delete_message">Zure iruzkina eta haren erantzun guztiak betiko ezabatu nahi dituzu?</string>
     <string name="video_details_deleted">Iruzkina ezabatu da</string>
     <string name="cookie_protect_title">Saio-hasiera pasahitz batekin babestu nahi duzu?</string>
-    <string name="cookie_protect_body">Zure saio-hasiera ordenagailu honetan gordeta dago, eta exekutatzen dituzun beste aplikazioek irakur dezakete. Ezarri pasahitz bat blokeatzeko; YMusic-ek abiarazten den bakoitzean eskatuko dizu.</string>
+    <string name="cookie_protect_body">Zure saio-hasiera ordenagailu honetan gordeta dago, eta exekutatzen dituzun beste aplikazioek irakur dezakete. Ezarri pasahitz bat blokeatzeko; Spark Music-ek abiarazten den bakoitzean eskatuko dizu.</string>
     <string name="cookie_password">Pasahitza</string>
     <string name="cookie_protect_confirm">Berretsi pasahitza</string>
     <string name="cookie_protect_mismatch">Pasahitzak ez datoz bat.</string>
@@ -615,7 +615,7 @@
     <string name="cookie_unlock_sign_out">Amaitu saioa</string>
     <string name="cookie_unlock_sign_out_hint">Gordetako saio-hasiera hau kentzen du.</string>
     <string name="cookie_unlock_sign_out_title">Saioa amaitu nahi duzu?</string>
-    <string name="cookie_unlock_sign_out_body">Gordetako saio-hasiera ordenagailu honetatik kenduko da. Berriro saioa hasteko, eskaneatu QR kodea YMusic aplikazioarekin.</string>
+    <string name="cookie_unlock_sign_out_body">Gordetako saio-hasiera ordenagailu honetatik kenduko da. Berriro saioa hasteko, eskaneatu QR kodea Spark Music aplikazioarekin.</string>
     <string name="menu_details_comments">Xehetasunak eta iruzkinak</string>
     <string name="menu_search_lyrics">Bilatu letra</string>
     <string name="menu_speed_pitch">Abiadura eta tonua</string>
@@ -627,7 +627,7 @@
     <string name="cd_move_to_top">Eraman goiko aldera</string>
     <string name="dialog_undo">Desegin</string>
     <string name="dialog_save">Gorde</string>
-    <string name="upgraded_message">YMusic %1$s bertsiora eguneratu da</string>
+    <string name="upgraded_message">Spark Music %1$s bertsiora eguneratu da</string>
     <string name="upgraded_view_changelog">Ikusi aldaketak</string>
     <string name="menu_go_to_artist">Joan artistara</string>
     <string name="menu_go_to_album">Joan albumera</string>
@@ -666,9 +666,9 @@
     <string name="download_kbps">%1$d kbps</string>
 
     <!-- Windows refused a native library (desktop) -->
-    <string name="native_blocked">Windows-ek YMusic-en zati bat blokeatu du.</string>
+    <string name="native_blocked">Windows-ek Spark Music-en zati bat blokeatu du.</string>
     <string name="media_engine_unavailable">Ezin da musika eta bideorik erreproduzitu hemen, baina oraindik ere arakatu eta bilatu dezakezu.</string>
-    <string name="native_blocked_help">Laneko edo ikastetxeko ordenagailu batean, eskatu administratzaileari YMusic baimentzeko. Zure ordenagailuan, begiratu Smart App Control Windows Security atalean.</string>
+    <string name="native_blocked_help">Laneko edo ikastetxeko ordenagailu batean, eskatu administratzaileari Spark Music baimentzeko. Zure ordenagailuan, begiratu Smart App Control Windows Security atalean.</string>
     <!-- A feed reloading in place (desktop) -->
     <string name="a11y_refreshing">Freskatzen</string>
     <string name="a11y_loading">Kargatzen</string>
@@ -696,5 +696,5 @@
     </plurals>
     <string name="downloads_cancel_selected_message">Orain arte deskargatutakoa ezabatu egingo da.</string>
     <string name="downloads_cancel_selected_keep">Mantendu</string>
-    <string name="data_dir_unusable">YMusic-ek ezin du bere datu-karpeta ireki, %1$s. Ziurtatu idatz dezakezun karpeta bat dela, eta ireki berriro YMusic. (%2$s)</string>
+    <string name="data_dir_unusable">Spark Music-ek ezin du bere datu-karpeta ireki, %1$s. Ziurtatu idatz dezakezun karpeta bat dela, eta ireki berriro Spark Music. (%2$s)</string>
 </resources>

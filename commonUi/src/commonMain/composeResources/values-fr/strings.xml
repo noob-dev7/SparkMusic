@@ -267,7 +267,7 @@
     <string name="settings_show_fps_hint">Affiche les images par seconde sur la vidéo en cours de lecture. La mesure s'arrête en pause ou quand vous quittez cet écran.</string>
     <string name="settings_licenses">Licences open source</string>
     <string name="settings_terms">Conditions et confidentialité</string>
-    <string name="settings_licenses_intro">YMusic est open source sous licence GNU GPL v3.0. Il inclut ces composants :</string>
+    <string name="settings_licenses_intro">Spark Music est open source sous licence GNU GPL v3.0. Il inclut ces composants :</string>
 
     <!-- Feedback -->
     <string name="feedback_intro">Dites-nous ce qui ne marche pas ou ce que vous aimeriez voir, sur GitHub ou par e-mail. Joignez vos infos anonymes ci-dessous pour que nous retrouvions vos journaux et vous répondions.</string>
@@ -283,10 +283,10 @@
     <string name="feedback_github_hint">Public. Idéal pour les bugs et les idées — d’autres peuvent suivre et compléter.</string>
     <string name="feedback_email_title">Écrire à %1$s</string>
     <string name="feedback_email_hint">Privé. Idéal pour les questions de compte ou personnelles.</string>
-    <string name="feedback_email_subject">Avis sur YMusic</string>
+    <string name="feedback_email_subject">Avis sur Spark Music</string>
     <string name="feedback_prefilled_note">Les deux s’ouvrent avec les infos déjà remplies. Si elles manquent, collez-les — sans elles, nous ne pouvons pas vous aider.</string>
     <string name="feedback_reports_off_title">Les rapports anonymes sont désactivés</string>
-    <string name="feedback_reports_off_message">Pour étudier votre problème, nous avons besoin des journaux de cette app. Appuyez sur Continuer : YMusic réactivera les rapports anonymes et enverra les journaux.</string>
+    <string name="feedback_reports_off_message">Pour étudier votre problème, nous avons besoin des journaux de cette app. Appuyez sur Continuer : Spark Music réactivera les rapports anonymes et enverra les journaux.</string>
     <string name="feedback_reports_off_note">Aucun nom, e-mail ni compte n’est envoyé. Vous pouvez désactiver à nouveau les rapports dans les Paramètres.</string>
     <string name="feedback_continue">Continuer</string>
     <string name="feedback_sentry_link">ou via Sentry</string>
@@ -344,7 +344,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Se connecter avec YouTube</string>
-    <string name="signin_preface_subtitle">et profiter de toutes les fonctionnalités YouTube dans YMusic</string>
+    <string name="signin_preface_subtitle">et profiter de toutes les fonctionnalités YouTube dans Spark Music</string>
     <string name="signin_enables">La connexion permet :</string>
     <string name="signin_feature_home">Un fil d'accueil YouTube personnalisé</string>
     <string name="signin_feature_subscriptions">Le fil des abonnements</string>
@@ -357,8 +357,8 @@
     <string name="signin_screen_title">Connexion</string>
     <string name="signin_loading">Chargement de la connexion…</string>
     <string name="signin_unavailable">La connexion n'est pas encore disponible sur cet appareil</string>
-    <string name="signin_qr_title">Scanner avec l'app YMusic</string>
-    <string name="signin_qr_hint">Sur votre téléphone, ouvrez YMusic → Paramètres → Associer des appareils → Ouvrir l'appareil photo, puis scannez ce code.</string>
+    <string name="signin_qr_title">Scanner avec l'app Spark Music</string>
+    <string name="signin_qr_hint">Sur votre téléphone, ouvrez Spark Music → Paramètres → Associer des appareils → Ouvrir l'appareil photo, puis scannez ce code.</string>
     <string name="signin_qr_waiting">En attente du téléphone…</string>
     <string name="signin_qr_sas_hint">Votre téléphone affichera ce même code. N'envoyez que s'ils correspondent.</string>
     <string name="signin_or_paste">Ou collez les cookies d'un navigateur</string>
@@ -384,11 +384,11 @@
     <string name="signin_paste_no_cookie_title">Cette requête ne contient aucun cookie</string>
     <string name="signin_paste_no_cookie_body">Copiez en tant que cURL depuis une autre requête, de préférence Fetch/XHR, par exemple :\nwww.youtube.com/generate_204\nwww.youtube.com/getDatasyncIdsEndpoint</string>
     <string name="signin_paste_no_cookie_ok">Compris</string>
-    <string name="cd_device_link_qr">Code QR à scanner avec l'app YMusic</string>
+    <string name="cd_device_link_qr">Code QR à scanner avec l'app Spark Music</string>
     <string name="settings_link_devices">Associer des appareils</string>
     <string name="settings_link_devices_hint">Connectez-vous sur un ordinateur en scannant son code QR</string>
     <string name="device_link_title">Associer des appareils</string>
-    <string name="device_link_intro">Scannez le code QR affiché par YMusic sur votre ordinateur. Ce téléphone doit déjà être connecté.</string>
+    <string name="device_link_intro">Scannez le code QR affiché par Spark Music sur votre ordinateur. Ce téléphone doit déjà être connecté.</string>
     <string name="device_link_open_camera">Ouvrir l'appareil photo</string>
     <string name="device_link_scan_hint">Pointez l'appareil photo vers le code QR de l'ordinateur</string>
     <string name="device_link_sas_hint">Ce code doit correspondre à celui de l'ordinateur. Sinon, appuyez sur Annuler.</string>
@@ -558,8 +558,8 @@
     <string name="folder_picker_use_folder">Utiliser ce dossier</string>
     <string name="folder_picker_empty">Aucun dossier ici</string>
     <string name="folder_picker_storage_denied">Autorisez l’accès à vos fichiers musicaux dans les paramètres pour choisir un dossier.</string>
-    <string name="folder_picker_companion_message">Cet appareil n’a pas de sélecteur de dossiers. Pour choisir des dossiers, téléchargez et installez YMusic Files, un petit assistant pour YMusic, depuis ce lien, puis réessayez.</string>
-    <string name="folder_picker_companion_update">YMusic Files doit être mis à jour pour fonctionner avec cette version de YMusic. Téléchargez et installez la dernière version depuis ce lien, puis réessayez.</string>
+    <string name="folder_picker_companion_message">Cet appareil n’a pas de sélecteur de dossiers. Pour choisir des dossiers, téléchargez et installez Spark Music Files, un petit assistant pour Spark Music, depuis ce lien, puis réessayez.</string>
+    <string name="folder_picker_companion_update">Spark Music Files doit être mis à jour pour fonctionner avec cette version de Spark Music. Téléchargez et installez la dernière version depuis ce lien, puis réessayez.</string>
     <string name="folder_picker_companion_open">Ouvrir le lien</string>
     <string name="folder_picker_missing">Cet appareil n'a pas de sélecteur de dossier, impossible de choisir un dossier.</string>
     <string name="error_supervised_account">Ce compte Google est supervisé, YouTube ne peut donc pas être utilisé ici. Déconnectez-vous ou changez de compte.</string>
@@ -608,7 +608,7 @@
     <string name="video_details_delete_message">Supprimer définitivement votre commentaire et toutes ses réponses ?</string>
     <string name="video_details_deleted">Commentaire supprimé</string>
     <string name="cookie_protect_title">Protéger votre connexion par un mot de passe ?</string>
-    <string name="cookie_protect_body">Votre connexion est enregistrée sur cet ordinateur, où d'autres apps que vous lancez peuvent la lire. Définissez un mot de passe pour la verrouiller ; YMusic vous le demandera à chaque démarrage.</string>
+    <string name="cookie_protect_body">Votre connexion est enregistrée sur cet ordinateur, où d'autres apps que vous lancez peuvent la lire. Définissez un mot de passe pour la verrouiller ; Spark Music vous le demandera à chaque démarrage.</string>
     <string name="cookie_password">Mot de passe</string>
     <string name="cookie_protect_confirm">Confirmer le mot de passe</string>
     <string name="cookie_protect_mismatch">Les mots de passe ne correspondent pas.</string>
@@ -624,7 +624,7 @@
     <string name="cookie_unlock_sign_out">Se déconnecter</string>
     <string name="cookie_unlock_sign_out_hint">Supprime cette connexion enregistrée.</string>
     <string name="cookie_unlock_sign_out_title">Se déconnecter ?</string>
-    <string name="cookie_unlock_sign_out_body">La connexion enregistrée sera supprimée de cet ordinateur. Pour vous reconnecter, scannez le code QR avec l'app YMusic.</string>
+    <string name="cookie_unlock_sign_out_body">La connexion enregistrée sera supprimée de cet ordinateur. Pour vous reconnecter, scannez le code QR avec l'app Spark Music.</string>
     <string name="menu_details_comments">Détails et commentaires</string>
     <string name="menu_search_lyrics">Rechercher les paroles</string>
     <string name="menu_speed_pitch">Vitesse et tonalité</string>
@@ -636,7 +636,7 @@
     <string name="cd_move_to_top">Placer en haut</string>
     <string name="dialog_undo">Annuler</string>
     <string name="dialog_save">Enregistrer</string>
-    <string name="upgraded_message">YMusic a été mis à jour en %1$s</string>
+    <string name="upgraded_message">Spark Music a été mis à jour en %1$s</string>
     <string name="upgraded_view_changelog">Voir les nouveautés</string>
     <string name="menu_go_to_artist">Aller à l'artiste</string>
     <string name="menu_go_to_album">Aller à l'album</string>
@@ -675,9 +675,9 @@
     <string name="download_kbps">%1$d kbps</string>
 
     <!-- Windows refused a native library (desktop) -->
-    <string name="native_blocked">Windows a bloqué une partie de YMusic.</string>
+    <string name="native_blocked">Windows a bloqué une partie de Spark Music.</string>
     <string name="media_engine_unavailable">La musique et les vidéos ne peuvent pas être lues ici, mais vous pouvez toujours parcourir et rechercher.</string>
-    <string name="native_blocked_help">Sur un PC professionnel ou scolaire, demandez à votre administrateur d'autoriser YMusic. Sur votre propre PC, vérifiez le Contrôle intelligent des applications dans Sécurité Windows.</string>
+    <string name="native_blocked_help">Sur un PC professionnel ou scolaire, demandez à votre administrateur d'autoriser Spark Music. Sur votre propre PC, vérifiez le Contrôle intelligent des applications dans Sécurité Windows.</string>
     <!-- A feed reloading in place (desktop) -->
     <string name="a11y_refreshing">Actualisation</string>
     <string name="a11y_loading">Chargement</string>
@@ -709,5 +709,5 @@
     </plurals>
     <string name="downloads_cancel_selected_message">Ce qui a déjà été téléchargé sera supprimé.</string>
     <string name="downloads_cancel_selected_keep">Conserver</string>
-    <string name="data_dir_unusable">YMusic ne peut pas ouvrir son dossier de données, %1$s. Vérifiez qu'il s'agit d'un dossier dans lequel vous pouvez écrire, puis rouvrez YMusic. (%2$s)</string>
+    <string name="data_dir_unusable">Spark Music ne peut pas ouvrir son dossier de données, %1$s. Vérifiez qu'il s'agit d'un dossier dans lequel vous pouvez écrire, puis rouvrez Spark Music. (%2$s)</string>
 </resources>

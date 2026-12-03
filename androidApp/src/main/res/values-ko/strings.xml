@@ -5,7 +5,7 @@
     <string name="notification_pause">일시중지</string>
     <string name="notification_next">다음</string>
     <string name="notification_close">닫기</string>
-    <string name="notifications_required">YMusic은 재생 알림을 표시해야 하는 백그라운드 서비스에서 음악을 재생합니다. 계속하려면 알림을 허용하세요.</string>
+    <string name="notifications_required">Spark Music은 재생 알림을 표시해야 하는 백그라운드 서비스에서 음악을 재생합니다. 계속하려면 알림을 허용하세요.</string>
     <string name="notifications_allow">알림 허용</string>
     <string name="download_notification_channel">다운로드</string>
     <string name="notification_downloads_running">다운로드 중…</string>
@@ -31,5 +31,5 @@
     <string name="widget_square_name">플레이어 · 정사각형</string>
     <string name="widget_description">현재 재생 중인 곡과 재생 컨트롤</string>
     <string name="widget_nothing_playing">재생 중인 곡 없음</string>
-    <string name="widget_open_to_start">YMusic을 열어 감상을 시작하세요</string>
+    <string name="widget_open_to_start">Spark Music을 열어 감상을 시작하세요</string>
 </resources>

@@ -262,7 +262,7 @@
     <string name="settings_show_fps_hint">Ku tus tirada sawirada ilbiriqsigiiba muuqaalka La daarayo. Cabbiriddu way joogsataa marka la hakiyo ama aad ka baxdo shaashaddaas.</string>
     <string name="settings_licenses">Laysinada tixraaca furan</string>
     <string name="settings_terms">Shuruudaha &amp; asturnaanta</string>
-    <string name="settings_licenses_intro">YMusic waa tixraac furan oo hoos yimaada GNU GPL v3.0. Wuxuu ka kooban yahay qaybahan:</string>
+    <string name="settings_licenses_intro">Spark Music waa tixraac furan oo hoos yimaada GNU GPL v3.0. Wuxuu ka kooban yahay qaybahan:</string>
 
     <!-- Feedback -->
     <string name="feedback_intro">Noo sheeg waxa khaldamay ama waxaad jeclaan lahayd inaad aragto, GitHub ama iimayl. Ku dar xogtaada qarsoon ee hoose si aan u helno diiwaannadaada oo aan kuugu jawaabno.</string>
@@ -278,10 +278,10 @@
     <string name="feedback_github_hint">Dadweyne. Ugu fiican cilladaha iyo fikradaha — kuwo kale ayaa raaci kara oo ku dari kara.</string>
     <string name="feedback_email_title">Iimayl u dir %1$s</string>
     <string name="feedback_email_hint">Gaar ah. Ugu fiican su’aalaha akoonka ama kuwa shakhsiga ah.</string>
-    <string name="feedback_email_subject">Jawaab-celin YMusic</string>
+    <string name="feedback_email_subject">Jawaab-celin Spark Music</string>
     <string name="feedback_prefilled_note">Labaduba waxay ku furmaan macluumaadka oo horay loo buuxiyay. Haddii uu maqan yahay, ku dheji — la’aantiis kuma caawin karno.</string>
     <string name="feedback_reports_off_title">Warbixinnada qarsoodiga ah way dansan yihiin</string>
-    <string name="feedback_reports_off_message">Si aan u baarno dhibaatadaada waxaan u baahanahay diiwaannada app-kan. Taabo Sii wad, YMusic waxay dib u shidaysaa warbixinnada qarsoodiga ah oo diraysaa diiwaannada.</string>
+    <string name="feedback_reports_off_message">Si aan u baarno dhibaatadaada waxaan u baahanahay diiwaannada app-kan. Taabo Sii wad, Spark Music waxay dib u shidaysaa warbixinnada qarsoodiga ah oo diraysaa diiwaannada.</string>
     <string name="feedback_reports_off_note">Magac, iimayl ama akoon lama diro. Waxaad mar kale ka dami kartaa warbixinnada Fadhiga.</string>
     <string name="feedback_continue">Sii wad</string>
     <string name="feedback_sentry_link">ama adigoo isticmaalaya Sentry</string>
@@ -339,7 +339,7 @@
 
     <!-- YouTube sign-in -->
     <string name="signin_preface_title">Ku gal YouTube</string>
-    <string name="signin_preface_subtitle">oo YMusic gudihiisa ka hel dhammaan adeegyada YouTube</string>
+    <string name="signin_preface_subtitle">oo Spark Music gudihiisa ka hel dhammaan adeegyada YouTube</string>
     <string name="signin_enables">Markaad gasho waxaa kuu furmaya:</string>
     <string name="signin_feature_home">Bogga hore ee YouTube oo kuu gaar ah</string>
     <string name="signin_feature_subscriptions">Bogga rukunka</string>
@@ -352,8 +352,8 @@
     <string name="signin_screen_title">Gal</string>
     <string name="signin_loading">Soo kicinaya galitaanka…</string>
     <string name="signin_unavailable">Galitaanku weli kama shaqeeyo aaladdan</string>
-    <string name="signin_qr_title">Ku baadh app-ka YMusic</string>
-    <string name="signin_qr_hint">Taleefankaaga, fur YMusic → Fadhiga → Isku xidh aaladaha → Fur kamarada, kadibna baadh koodhkan.</string>
+    <string name="signin_qr_title">Ku baadh app-ka Spark Music</string>
+    <string name="signin_qr_hint">Taleefankaaga, fur Spark Music → Fadhiga → Isku xidh aaladaha → Fur kamarada, kadibna baadh koodhkan.</string>
     <string name="signin_qr_waiting">Sugaya taleefanka…</string>
     <string name="signin_qr_sas_hint">Taleefankaagu wuxuu tusi doonaa isla koodhkan. Dir kaliya haddii ay is waafaqaan.</string>
     <string name="signin_or_paste">Ama ku dheji cookies-ka biraawsarka</string>
@@ -379,11 +379,11 @@
     <string name="signin_paste_no_cookie_title">Codsigaasi cookies ma laha</string>
     <string name="signin_paste_no_cookie_body">Ka samee Copy as cURL codsi kale, ugu fiican Fetch/XHR, tusaale:\nwww.youtube.com/generate_204\nwww.youtube.com/getDatasyncIdsEndpoint</string>
     <string name="signin_paste_no_cookie_ok">Fahmay</string>
-    <string name="cd_device_link_qr">Koodh QR ah oo lagu baadho app-ka YMusic</string>
+    <string name="cd_device_link_qr">Koodh QR ah oo lagu baadho app-ka Spark Music</string>
     <string name="settings_link_devices">Isku xidh aaladaha</string>
     <string name="settings_link_devices_hint">Ku gal kombiyuutar adigoo baadhaya koodhkiisa QR</string>
     <string name="device_link_title">Isku xidh aaladaha</string>
-    <string name="device_link_intro">Baadh koodhka QR ee ka muuqda YMusic kombiyuutarkaaga. Taleefankani waa inuu horay u galay.</string>
+    <string name="device_link_intro">Baadh koodhka QR ee ka muuqda Spark Music kombiyuutarkaaga. Taleefankani waa inuu horay u galay.</string>
     <string name="device_link_open_camera">Fur kamarada</string>
     <string name="device_link_scan_hint">Kamarada u jeedi koodhka QR ee kombiyuutarka</string>
     <string name="device_link_sas_hint">Koodhkani waa inuu la mid yahay kan kombiyuutarka. Haddii aanu ahayn, taabo Ka noqo.</string>
@@ -549,8 +549,8 @@
     <string name="folder_picker_use_folder">Isticmaal galkan</string>
     <string name="folder_picker_empty">Gal halkan kuma jiro</string>
     <string name="folder_picker_storage_denied">U oggolow gelitaanka faylasha muusiggaaga dejinta si aad gal u doorato.</string>
-    <string name="folder_picker_companion_message">Qalabkan ma laha dooraha galalka. Si aad galal u doorato, ka soo deji oo ku rakib YMusic Files, caawiye yar oo YMusic ah, linkigan, kadibna isku day mar kale.</string>
-    <string name="folder_picker_companion_update">YMusic Files waa in la cusboonaysiiyaa si uu ula shaqeeyo noocan YMusic. Ka soo deji oo ku rakib nooca ugu dambeeyay linkigan, kadibna isku day mar kale.</string>
+    <string name="folder_picker_companion_message">Qalabkan ma laha dooraha galalka. Si aad galal u doorato, ka soo deji oo ku rakib Spark Music Files, caawiye yar oo Spark Music ah, linkigan, kadibna isku day mar kale.</string>
+    <string name="folder_picker_companion_update">Spark Music Files waa in la cusboonaysiiyaa si uu ula shaqeeyo noocan Spark Music. Ka soo deji oo ku rakib nooca ugu dambeeyay linkigan, kadibna isku day mar kale.</string>
     <string name="folder_picker_companion_open">Fur linkiga</string>
     <string name="folder_picker_missing">Qalabkan ma laha dooraha galka, sidaa darteed gal lama dooran karo.</string>
     <string name="error_supervised_account">Akoonkan Google waa la kormeeraa, sidaa darteed YouTube halkan laguma isticmaali karo. Ka bax ama u beddel akoon kale.</string>
@@ -599,7 +599,7 @@
     <string name="video_details_delete_message">Ma rabtaa inaad si joogto ah u tirtirto faalladaada iyo dhammaan jawaabaheeda?</string>
     <string name="video_details_deleted">Faallada waa la tirtiray</string>
     <string name="cookie_protect_title">Ku ilaali galitaankaaga erey sir ah?</string>
-    <string name="cookie_protect_body">Galitaankaagu wuxuu ku kaydsan yahay kombiyuutarkan, halkaas oo apps kale oo aad furto ay akhrin karaan. Deji erey sir ah si aad u xidho; YMusic wuxuu ku weydiinayaa mar kasta oo uu furmo.</string>
+    <string name="cookie_protect_body">Galitaankaagu wuxuu ku kaydsan yahay kombiyuutarkan, halkaas oo apps kale oo aad furto ay akhrin karaan. Deji erey sir ah si aad u xidho; Spark Music wuxuu ku weydiinayaa mar kasta oo uu furmo.</string>
     <string name="cookie_password">Erey sir ah</string>
     <string name="cookie_protect_confirm">Xaqiiji ereyga sirta ah</string>
     <string name="cookie_protect_mismatch">Ereyada sirta ahi isma waafaqsana.</string>
@@ -615,7 +615,7 @@
     <string name="cookie_unlock_sign_out">Ka bax</string>
     <string name="cookie_unlock_sign_out_hint">Wuxuu tirtiraa galitaankan la kaydiyay.</string>
     <string name="cookie_unlock_sign_out_title">Ka bax?</string>
-    <string name="cookie_unlock_sign_out_body">Tani waxay kombiyuutarkan ka tirtiraysaa galitaanka la kaydiyay. Si aad mar kale u gasho, ku baadh koodhka QR app-ka YMusic.</string>
+    <string name="cookie_unlock_sign_out_body">Tani waxay kombiyuutarkan ka tirtiraysaa galitaanka la kaydiyay. Si aad mar kale u gasho, ku baadh koodhka QR app-ka Spark Music.</string>
     <string name="menu_details_comments">Faahfaahin iyo faallooyin</string>
     <string name="menu_search_lyrics">Raadi erayada heesta</string>
     <string name="menu_speed_pitch">Xawaaraha iyo teembada</string>
@@ -627,7 +627,7 @@
     <string name="cd_move_to_top">U dhaqaaji xagga sare</string>
     <string name="dialog_undo">Ka noqo</string>
     <string name="dialog_save">Kaydi</string>
-    <string name="upgraded_message">YMusic waxaa loo cusboonaysiiyay %1$s</string>
+    <string name="upgraded_message">Spark Music waxaa loo cusboonaysiiyay %1$s</string>
     <string name="upgraded_view_changelog">Eeg isbeddelada</string>
     <string name="menu_go_to_artist">Booqo fanaanka</string>
     <string name="menu_go_to_album">Booqo albumka</string>
@@ -666,9 +666,9 @@
     <string name="download_kbps">%1$d kbps</string>
 
     <!-- Windows refused a native library (desktop) -->
-    <string name="native_blocked">Windows wuxuu xannibay qayb ka mid ah YMusic.</string>
+    <string name="native_blocked">Windows wuxuu xannibay qayb ka mid ah Spark Music.</string>
     <string name="media_engine_unavailable">Muusikada iyo fiidiyowyada halkan lagama shidi karo, laakiin weli waad baadhi kartaa oo raadin kartaa.</string>
-    <string name="native_blocked_help">Kombiyuutarka shaqada ama dugsiga, ka codso maamulahaaga inuu oggolaado YMusic. Kombiyuutarkaaga, hubi Smart App Control oo ku jira Windows Security.</string>
+    <string name="native_blocked_help">Kombiyuutarka shaqada ama dugsiga, ka codso maamulahaaga inuu oggolaado Spark Music. Kombiyuutarkaaga, hubi Smart App Control oo ku jira Windows Security.</string>
     <!-- A feed reloading in place (desktop) -->
     <string name="a11y_refreshing">Cusboonaysiinaya</string>
     <string name="a11y_loading">Waa la soo rarayaa</string>
@@ -696,5 +696,5 @@
     </plurals>
     <string name="downloads_cancel_selected_message">Wixii ilaa hadda la soo dejiyay waa la tirtirayaa.</string>
     <string name="downloads_cancel_selected_keep">Hay</string>
-    <string name="data_dir_unusable">YMusic ma furi karto galkadeeda xogta, %1$s. Hubi inay tahay gal aad wax ku qori karto, kadibna mar kale fur YMusic. (%2$s)</string>
+    <string name="data_dir_unusable">Spark Music ma furi karto galkadeeda xogta, %1$s. Hubi inay tahay gal aad wax ku qori karto, kadibna mar kale fur Spark Music. (%2$s)</string>
 </resources>
