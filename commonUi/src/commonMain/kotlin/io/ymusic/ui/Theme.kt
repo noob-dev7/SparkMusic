@@ -63,7 +63,7 @@ data class DesignPalette(
     val BrandGreen: Color,
 ) {
     /** On-artwork badge fill — fixed across themes (sits on imagery, not the surface). */
-    val BadgeInk = Color(0xFF333333)
+    val BadgeInk = Color(0xFF2C2C2E)
     val BadgeScrim = Color(0xB8000000)
     val WatchedTrack = Color(0x66FFFFFF)
     val WatchedFill = Color(0xFFFF0000)
@@ -75,43 +75,43 @@ val DefaultAccent = Color(0xFFE8732A)
 val LightDesignColors = DesignPalette(
     isDark = false,
     Accent = DefaultAccent,
-    InkStrong = Color(0xFF222222),
+    InkStrong = Color(0xFF1D1D1F),
     Ink = Color(0xFF333333),
-    InkMuted = Color(0xFF555555),
-    InkSoft = Color(0xFF666666),
-    InkSecondary = Color(0xFF8A8A8A),
-    InkFaint = Color(0xFF9A9A9A),
-    IconDots = Color(0xFF999999),
+    InkMuted = Color(0xFF48484A),
+    InkSoft = Color(0xFF59595D),
+    InkSecondary = Color(0xFF8E8E93),
+    InkFaint = Color(0xFFAEAEB2),
+    IconDots = Color(0xFF98989E),
     OnInk = Color.White,
     OnAccent = Color.White,
-    Placeholder = Color(0xFFE3E3E3),
-    PlaceholderDim = Color(0xFFE0E0E0),
-    PlaceholderIcon = Color(0xFFB3B3B3),
-    StackNear = Color(0xFFECECEC),
-    StackFar = Color(0xFFF3F3F3),
-    StackTab = Color(0xFFEDEDED),
-    Outline = Color(0xFFCFCFCF),
-    OutlineSoft = Color(0xFFD8D8D8),
-    Divider = Color(0xFFE6E6E6),
-    DividerMini = Color(0xFFE2E2E2),
-    Surface = Color.White,
-    SurfaceDim = Color(0xFFFAFAFA),
-    SurfaceElevated = Color(0xFFF5F5F5),
-    SettingsCard = Color(0xFFF2F2F2),
-    FieldPill = Color(0xFFF1F1F1),
+    Placeholder = Color(0xFFE2E2E8),
+    PlaceholderDim = Color(0xFFDFDFE5),
+    PlaceholderIcon = Color(0xFFAEAEB2),
+    StackNear = Color(0xFFE5E5EA),
+    StackFar = Color(0xFFF0F0F5),
+    StackTab = Color(0xFFE8E8ED),
+    Outline = Color(0xFFD1D1D6),
+    OutlineSoft = Color(0xFFD9D9DE),
+    Divider = Color(0xFFE2E2E7),
+    DividerMini = Color(0xFFE5E5EA),
+    Surface = Color(0xFFF2F2F7),
+    SurfaceDim = Color(0xFFE9E9EF),
+    SurfaceElevated = Color(0xFFFFFFFF),
+    SettingsCard = Color(0xFFFFFFFF),
+    FieldPill = Color(0xFFE5E5EA),
     BrandGreen = Color(0xFF1DB954),
 )
 
 val DarkDesignColors = DesignPalette(
     isDark = true,
     Accent = DefaultAccent,
-    InkStrong = Color(0xFFEDEDED),
-    Ink = Color(0xFFE2E2E2),
-    InkMuted = Color(0xFFC6C6C6),
-    InkSoft = Color(0xFFB2B2B2),
-    InkSecondary = Color(0xFF9A9A9A),
-    InkFaint = Color(0xFF7E7E7E),
-    IconDots = Color(0xFF8E8E8E),
+    InkStrong = Color(0xFFF5F5F7),
+    Ink = Color(0xFFEAEAEC),
+    InkMuted = Color(0xFFC9C9CE),
+    InkSoft = Color(0xFFAEAEB2),
+    InkSecondary = Color(0xFF98989E),
+    InkFaint = Color(0xFF78787E),
+    IconDots = Color(0xFF8E8E93),
     OnInk = Color(0xFF141414),
     OnAccent = Color.White,
     // The legacy YMusic grounds (#303030 / #343434 / #383838, from the v3 app) and their
@@ -119,21 +119,21 @@ val DarkDesignColors = DesignPalette(
     // (0xFF121212 / 0xFF171717 / 0xFF1F1F1F): placeholders/stacks/pills sit clearly above the
     // surface, outlines lift further, and dividers stay the legacy way — slightly DARKER lines
     // cut into the grey rather than light hairlines on black.
-    Placeholder = Color(0xFF454545),
-    PlaceholderDim = Color(0xFF414141),
-    PlaceholderIcon = Color(0xFF767676),
-    StackNear = Color(0xFF454545),
-    StackFar = Color(0xFF3D3D3D),
-    StackTab = Color(0xFF424242),
-    Outline = Color(0xFF5C5C5C),
-    OutlineSoft = Color(0xFF525252),
-    Divider = Color(0xFF2A2A2A),
-    DividerMini = Color(0xFF2D2D2D),
-    Surface = Color(0xFF272727),
-    SurfaceDim = Color(0xFF313131),
-    SurfaceElevated = Color(0xFF292929),
-    SettingsCard = Color(0xFF333333),
-    FieldPill = Color(0xFF3F3F3F),
+    Placeholder = Color(0xFF333336),
+    PlaceholderDim = Color(0xFF2E2E31),
+    PlaceholderIcon = Color(0xFF6E6E73),
+    StackNear = Color(0xFF2C2C2E),
+    StackFar = Color(0xFF232326),
+    StackTab = Color(0xFF28282B),
+    Outline = Color(0xFF3A3A3E),
+    OutlineSoft = Color(0xFF333336),
+    Divider = Color(0xFF242427),
+    DividerMini = Color(0xFF27272A),
+    Surface = Color(0xFF151517),
+    SurfaceDim = Color(0xFF1C1C1E),
+    SurfaceElevated = Color(0xFF232326),
+    SettingsCard = Color(0xFF2C2C2E),
+    FieldPill = Color(0xFF2A2A2D),
     BrandGreen = Color(0xFF1DB954),
 )
 
@@ -244,7 +244,7 @@ object DesignSpacing {
 
     /** Settings section card: its margin from the screen edge, corner, and the gap above each header. */
     val SettingsCardInset = Space16
-    val SettingsCardCorner = 12.dp
+    val SettingsCardCorner = 18.dp
     val SettingsSectionGap = Space24
 
     /** Row insets inside the elevated-bar picker dialog ([ElevatedBarDialog]) — the choice rows align
