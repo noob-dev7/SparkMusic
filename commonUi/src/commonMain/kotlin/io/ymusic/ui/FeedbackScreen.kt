@@ -24,6 +24,7 @@ import androidx.compose.material.icons.automirrored.outlined.OpenInNew
 import androidx.compose.material.icons.outlined.Check
 import androidx.compose.material.icons.outlined.ContentCopy
 import androidx.compose.material.icons.outlined.Email
+import androidx.compose.material.icons.outlined.Send
 import androidx.compose.material.icons.outlined.Public
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
@@ -111,12 +112,12 @@ internal fun FeedbackScreen(graph: AppGraph, onDismiss: () -> Unit) {
     val info = FeedbackInfo(
         deviceId = deviceId,
         app = listOfNotNull(
-            "YMusic" + (graph.appVersionName?.let { name -> " $name" + (graph.appVersionCode?.let { " ($it)" } ?: "") } ?: ""),
+            "Spark Music" + (graph.appVersionName?.let { name -> " $name" + (graph.appVersionCode?.let { " ($it)" } ?: "") } ?: ""),
             graph.platformInfo,
         ).joinToString(" · "),
         engine = bundles?.let { "engine ${it.reportedEngine ?: "-"} · player ${it.reportedPlayer ?: "-"}" },
         language = Locale.current.toLanguageTag(),
-        email = links.feedbackEmail,
+        email = "t.me/pearlspark",
         issueUrl = links.feedbackIssue,
     )
     val currentInfo by rememberUpdatedState(info)
@@ -205,14 +206,13 @@ internal fun FeedbackScreen(graph: AppGraph, onDismiss: () -> Unit) {
                         uriHandler.openUri(currentInfo.githubIssueUrl())
                     },
                 )
-                val subject = stringResource(Res.string.feedback_email_subject)
                 ContactRow(
-                    icon = Icons.Outlined.Email,
-                    title = stringResource(Res.string.feedback_email_title, links.feedbackEmail),
-                    hint = stringResource(Res.string.feedback_email_hint),
+                    icon = Icons.Outlined.Send,
+                    title = "Telegram",
+                    hint = "t.me/pearlspark",
                     onClick = {
-                        sendContactReport("Email")
-                        uriHandler.openUri(currentInfo.mailtoUrl(subject))
+                        sendContactReport("Telegram")
+                        uriHandler.openUri("https://t.me/pearlspark")
                     },
                 )
                 if (capture != null) {

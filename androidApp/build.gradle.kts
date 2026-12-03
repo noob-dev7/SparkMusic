@@ -62,7 +62,7 @@ android {
         buildConfigField("String", "SENTRY_ENVIRONMENT", "\"${sentryEnvironment()}\"")
         buildConfigField("String", "GIT_COMMIT", "\"${gitCommit()}\"")
         // Base url of the remote config service. Empty = no request, compiled-in defaults.
-        val configUrl = remoteConfigUrl()
+        val configUrl = "" // Spark Music: remote config stays off, everything is local
         buildConfigField("String", "REMOTE_CONFIG_URL", "\"$configUrl\"")
         // local.server.ip with -PuseLocalServerIp ("" otherwise). A dev server is
         // plain http: cleartext is allowed only for a build whose service url is http.

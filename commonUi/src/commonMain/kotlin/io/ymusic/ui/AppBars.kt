@@ -221,7 +221,9 @@ internal fun ReplaceAppBar(enabled: Boolean, slot: AppBarSlot? = LocalAppBarSlot
 /** The app chrome's tone, shared by the app bars and the rail so they read as one layer. */
 @Composable
 internal fun chromeTone(elevated: Boolean): Color =
-    animateColorAsState(if (elevated) DesignColors.SurfaceElevated else DesignColors.Surface).value
+    animateColorAsState(
+        (if (elevated) DesignColors.SurfaceElevated else DesignColors.Surface).copy(alpha = 0.90f),
+    ).value
 
 /** The painted elevation falloff, nearest the surface first. Approximates the 6dp blur of [ElevatedBarDialog]'s bars. */
 internal fun elevationShadowStops(alpha: Float): Array<Pair<Float, Color>> = arrayOf(

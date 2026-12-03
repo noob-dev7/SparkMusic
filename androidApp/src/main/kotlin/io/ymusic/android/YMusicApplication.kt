@@ -6,6 +6,7 @@ import android.app.UiModeManager
 import android.content.ComponentCallbacks2
 import android.content.ContentResolver
 import android.content.Intent
+import android.net.Uri
 import android.content.pm.PackageManager
 import android.content.res.Configuration
 import android.graphics.SurfaceTexture
@@ -734,7 +735,7 @@ class YMusicApplication : Application() {
             premium = premium,
             openDonation = {
                 resumedActivity?.get()?.let { activity ->
-                    SupportApp.openDonation(activity, shared.remoteConfig.config.value.features.donationUrl, rootLogger)
+                    activity.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://t.me/pearlspark")))
                 }
             },
             shareText = { text ->

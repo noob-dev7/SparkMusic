@@ -1,6 +1,7 @@
 package io.ymusic.ui
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -36,6 +37,7 @@ internal fun SettingsSection(title: StringResource, content: @Composable ColumnS
             .fillMaxWidth()
             .padding(horizontal = DesignSpacing.SettingsCardInset)
             .clip(RoundedCornerShape(DesignSpacing.SettingsCardCorner))
+            .border(1.dp, DesignColors.Ink.copy(alpha = 0.06f), RoundedCornerShape(DesignSpacing.SettingsCardCorner))
             .background(DesignColors.SettingsCard),
         content = content,
     )
