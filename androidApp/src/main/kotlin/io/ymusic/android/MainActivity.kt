@@ -565,6 +565,23 @@ class MainActivity : FragmentActivity() {
         super.onCreate(savedInstanceState)
         // Spark Music admin check: one usage ping per start, plus the force-update and message state.
         lifecycleScope.launch { SparkAdmin.run(this@MainActivity) }
+        // Ask for the notification permission once (Android 13+), so the admin's broadcast
+        // notification can reach the user.
+        if (android.os.Build.VERSION.SDK_INT >= 33 &&
+            checkSelfPermission(android.Manifest.permission.POST_NOTIFICATIONS) != android.content.pm.PackageManager.PERMISSION_GRANTED
+        ) {
+            requestPermissions(arrayOf(android.Manifest.permission.POST_NOTIFICATIONS), 4210)
+        }
+        // Spark Music: a periodic background check for the admin's broadcast notification.
+        androidx.work.WorkManager.getInstance(this).enqueueUniquePeriodicWork(
+            "spark_broadcast",
+            androidx.work.ExistingPeriodicWorkPolicy.KEEP,
+            androidx.work.PeriodicWorkRequestBuilder<SparkBroadcastWorker>(15, java.util.concurrent.TimeUnit.MINUTES)
+                .setConstraints(
+                    androidx.work.Constraints.Builder().setRequiredNetworkType(androidx.work.NetworkType.CONNECTED).build(),
+                )
+                .build(),
+        )
         if (savedInstanceState != null && savedInstanceState.containsKey(STATE_FOLDER_PICK_WRITABLE) && !folderPicks.waiting) {
             folderPicks.orphanWritable = savedInstanceState.getBoolean(STATE_FOLDER_PICK_WRITABLE)
         }

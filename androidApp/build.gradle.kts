@@ -166,6 +166,8 @@ dependencies {
     implementation(project(":log-store")) // the app log (logs.db)
     // androidx.media.app.NotificationCompat.MediaStyle for the playback notification.
     implementation("androidx.media:media:1.7.0")
+    // androidx.work: the periodic background check for the admin's broadcast notification.
+    implementation("androidx.work:work-runtime-ktx:2.10.0")
     implementation(compose.material3)
     implementation(compose.foundation)
     implementation(compose.materialIconsExtended)

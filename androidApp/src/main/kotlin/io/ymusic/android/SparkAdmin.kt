@@ -1,9 +1,17 @@
 package io.ymusic.android
 
+import android.Manifest
 import android.app.Activity
+import android.app.NotificationChannel
+import android.app.NotificationManager
+import android.app.PendingIntent
 import android.content.Context
 import android.content.Intent
+import android.content.pm.PackageManager
+import android.content.SharedPreferences
 import android.net.Uri
+import android.os.Build
+import androidx.core.app.NotificationCompat
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import org.json.JSONObject
@@ -17,7 +25,9 @@ import java.util.UUID
  * mode on, every install older than the admin's latest version shows a blocking "download the new
  * version" window whose only button opens the Telegram channel; nothing else in the app stays
  * usable. When force mode is off, old versions keep working, and the admin's message shows once
- * per install as a dismissible notice.
+ * per install as a dismissible notice. The admin's broadcast notification is checked here and by
+ * a periodic background worker, so an announcement reaches the phone as a system notification
+ * within about fifteen minutes even when the app is closed.
  */
 object SparkAdmin {
     /** The admin panel's URL (the Heroku app that serves the stats and the admin's controls). */
@@ -29,6 +39,9 @@ object SparkAdmin {
     private const val PREFS = "spark_admin"
     private const val KEY_DEVICE = "device_id"
     private const val KEY_LAST_MESSAGE = "last_message_id"
+    private const val KEY_LAST_NOTIF = "last_notif_id"
+    private const val NOTIF_CHANNEL = "spark_broadcast"
+    private val ACCENT = 0xFF2E6BE6.toInt()
 
     /** What the admin currently tells every install to do. */
     private data class Config(
@@ -36,16 +49,15 @@ object SparkAdmin {
         val latestVersionCode: Int,
         val message: String,
         val messageId: Int,
+        val notifId: Int,
+        val notifTitle: String,
+        val notifBody: String,
     )
 
     /** Pings the admin server once and acts on what it sends back; any failure is silent. */
     suspend fun run(activity: Activity) {
-        val config = try {
-            withContext(Dispatchers.IO) { fetch(context = activity) }
-        } catch (e: Exception) {
-            null
-        } ?: return
-        val prefs = activity.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+        val config = fetchConfig(activity) ?: return
+        val prefs = prefs(activity)
         if (config.forceUpdate && config.latestVersionCode > BuildConfig.VERSION_CODE) {
             showForce(activity)
             return
@@ -54,9 +66,36 @@ object SparkAdmin {
             prefs.edit().putInt(KEY_LAST_MESSAGE, config.messageId).apply()
             showMessage(activity, config.message)
         }
+        deliverBroadcast(activity, config, prefs)
     }
 
-    private fun fetch(context: Context): Config? = try {
+    /** The background worker's entry point: a silent ping that posts a new broadcast, if any. */
+    suspend fun checkBroadcast(context: Context) = withContext(Dispatchers.IO) {
+        fetchConfig(context)?.let { deliverBroadcast(context, it, prefs(context)) }
+        Unit
+    }
+
+    /** Shows the broadcast notification once per broadcast id, then remembers the id. */
+    private fun deliverBroadcast(context: Context, config: Config, prefs: SharedPreferences) {
+        if (config.notifId <= prefs.getInt(KEY_LAST_NOTIF, 0)) return
+        prefs.edit().putInt(KEY_LAST_NOTIF, config.notifId).apply()
+        if (config.notifBody.isBlank()) return
+        if (
+            Build.VERSION.SDK_INT >= 33 &&
+            context.checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
+        ) {
+            return
+        }
+        try {
+            postNotification(context, config.notifTitle.ifBlank { "Spark Music" }, config.notifBody)
+        } catch (e: Exception) {
+        }
+    }
+
+    private fun prefs(context: Context): SharedPreferences =
+        context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+
+    private fun fetchConfig(context: Context): Config? = try {
         val body = JSONObject()
             .put("device_id", deviceId(context))
             .put("version_code", BuildConfig.VERSION_CODE)
@@ -78,6 +117,9 @@ object SparkAdmin {
             latestVersionCode = json.optInt("latest_version_code", 0),
             message = json.optString("message", ""),
             messageId = json.optInt("message_id", 0),
+            notifId = json.optInt("notif_id", 0),
+            notifTitle = json.optString("notif_title", ""),
+            notifBody = json.optString("notif_body", ""),
         )
     } catch (e: Exception) {
         null
@@ -85,7 +127,7 @@ object SparkAdmin {
 
     /** A random install id kept for the life of the app; the server counts devices with it. */
     private fun deviceId(context: Context): String {
-        val prefs = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+        val prefs = prefs(context)
         prefs.getString(KEY_DEVICE, null)?.let { return it }
         val fresh = UUID.randomUUID().toString()
         prefs.edit().putString(KEY_DEVICE, fresh).apply()
@@ -117,5 +159,30 @@ object SparkAdmin {
             .setMessage(message)
             .setPositiveButton("OK", null)
             .show()
+    }
+
+    /** The broadcast, as a system notification; tapping it opens the app. */
+    private fun postNotification(context: Context, title: String, body: String) {
+        val manager = context.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
+        if (Build.VERSION.SDK_INT >= 26) {
+            manager.createNotificationChannel(
+                NotificationChannel(NOTIF_CHANNEL, "Spark Music updates", NotificationManager.IMPORTANCE_DEFAULT),
+            )
+        }
+        val open = context.packageManager.getLaunchIntentForPackage(context.packageName)
+            ?: Intent().setPackage(context.packageName)
+        val tap = PendingIntent.getActivity(
+            context, 0, open, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
+        )
+        val notification = NotificationCompat.Builder(context, NOTIF_CHANNEL)
+            .setSmallIcon(R.drawable.ic_launcher_monochrome)
+            .setContentTitle(title)
+            .setContentText(body)
+            .setStyle(NotificationCompat.BigTextStyle().bigText(body))
+            .setColor(ACCENT)
+            .setAutoCancel(true)
+            .setContentIntent(tap)
+            .build()
+        manager.notify(2001, notification)
     }
 }
