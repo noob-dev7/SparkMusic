@@ -21,7 +21,7 @@ import java.util.UUID
  */
 object SparkAdmin {
     /** The admin panel's URL (the Heroku app that serves the stats and the admin's controls). */
-    private const val BASE_URL = "https://spark-music-admin-8fecec33b78c.herokuapp.com"
+    private const val BASE_URL = "https://sparkmusic-admin.herokuapp.com"
 
     /** Where the user is sent to get the new version. */
     private const val CHANNEL_URL = "https://t.me/pearlspark"
