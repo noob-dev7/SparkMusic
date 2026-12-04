@@ -19,7 +19,7 @@ import androidx.compose.ui.unit.sp
 
 /**
  * The wireframe design language (design/final/…html) as a resolvable palette: the mockups are the
- * light theme (white surfaces, near-black #333 text, gray placeholders, the orange accent); the
+ * light theme (white surfaces, near-black #333 text, gray placeholders, the blue accent); the
  * dark palette mirrors each role on near-black surfaces. Composables read the active palette
  * through [DesignColors] — the call sites look exactly like the old constant object.
  *
@@ -70,7 +70,7 @@ data class DesignPalette(
 }
 
 /** The accent when the user has not picked one. */
-val DefaultAccent = Color(0xFFE8732A)
+val DefaultAccent = Color(0xFF2E6BE6)
 
 val LightDesignColors = DesignPalette(
     isDark = false,
