@@ -142,8 +142,8 @@
                 <category android:name="android.intent.category.BROWSABLE" />
                 <data android:scheme="http" />
                 <data android:scheme="https" />
-                <data android:host="ymusicapp.com" />
-                <data android:host="www.ymusicapp.com" />
+                <data android:host="music.pearlspark.xyz" />
+                <data android:host="www.music.pearlspark.xyz" />
             </intent-filter>
         </activity>
 
