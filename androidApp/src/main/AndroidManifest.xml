@@ -220,6 +220,15 @@
             </intent-filter>
         </activity-alias>
 
+        <!-- The admin's broadcast arriving as Firebase push while the app is closed. -->
+        <service
+            android:name=".SparkFirebaseService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
         <activity
             android:name=".QrScanActivity"
             android:exported="false"

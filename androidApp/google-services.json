@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "346107824589",
+    "project_id": "spark-music-ac803",
+    "storage_bucket": "spark-music-ac803.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:346107824589:android:140e7ebca80692c311dc84",
+        "android_client_info": {
+          "package_name": "com.sparkmusic.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGwynTS_sGB320dsbD5m0_HEt4gVrHmyo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,4 +1,4 @@
-== gradle run start Fri Dec  4 20:39:47 UTC 2026
+== gradle run start Sat Dec  5 04:26:44 UTC 2026
 To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.4.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
 Daemon will be stopped at the end of the build 
 Configuration on demand is an incubating feature.
@@ -382,7 +382,7 @@ Run with --info for a stacktrace.
 > Task :commonUi:bundleAndroidMainClassesToCompileJar UP-TO-DATE
 > Task :telemetry:bundleAndroidMainClassesToCompileJar UP-TO-DATE
 > Task :androidApp:compileReleaseKotlin
-w: file:///workspace/ym/androidApp/src/main/kotlin/io/ymusic/android/YMusicApplication.kt:1081:42 'static field TRIM_MEMORY_RUNNING_LOW: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/ym/androidApp/src/main/kotlin/io/ymusic/android/YMusicApplication.kt:1106:42 'static field TRIM_MEMORY_RUNNING_LOW: Int' is deprecated. Deprecated in Java.
 
 > Task :androidApp:javaPreCompileRelease UP-TO-DATE
 > Task :androidApp:compileReleaseJavaWithJavac
@@ -456,7 +456,7 @@ To disable this warning, set 'org.gradle.daemon.performance.disable-logging=true
 > Task :androidApp:mergeReleaseAssets UP-TO-DATE
 > Task :androidApp:injectSentryDebugMetaPropertiesIntoAssetsRelease
 > Task :androidApp:compressReleaseAssets
-> Task :androidApp:extractReleaseVersionControlInfo UP-TO-DATE
+> Task :androidApp:extractReleaseVersionControlInfo
 > Task :androidApp:convertShrunkResourcesToBinaryRelease
 > Task :androidApp:optimizeReleaseResources
 > Task :androidApp:collectReleaseDependencies UP-TO-DATE
@@ -467,3 +467,13 @@ To disable this warning, set 'org.gradle.daemon.performance.disable-logging=true
 > Task :androidApp:packageRelease
 > Task :androidApp:createReleaseApkListingFileRedirect
 > Task :androidApp:assembleRelease
+
+> Task :androidApp:uploadSentryProguardMappingsRelease
+> skipping upload.
+
+[Incubating] Problems report is available at: file:///workspace/ym/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 12m 37s
+304 actionable tasks: 45 executed, 259 up-to-date
+BUILD_EXIT=0
+Sat Dec  5 04:39:22 UTC 2026

@@ -14,6 +14,8 @@ import android.os.Build
 import androidx.core.app.NotificationCompat
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import com.google.android.gms.tasks.Tasks
+import com.google.firebase.messaging.FirebaseMessaging
 import org.json.JSONObject
 import java.net.HttpURLConnection
 import java.net.URL
@@ -74,6 +76,64 @@ object SparkAdmin {
     /** The background worker's entry point: a silent ping that posts a new broadcast, if any. */
     suspend fun checkBroadcast(context: Context) = withContext(Dispatchers.IO) {
         fetchConfig(context)?.let { deliverBroadcast(context, it, prefs(context)) }
+        Unit
+    }
+
+    /** A broadcast that arrived as Firebase push data: post it once, same dedupe as the ping. */
+    fun handleFcm(context: Context, data: Map<String, String>) {
+        val id = data["notif_id"]?.toIntOrNull() ?: return
+        val body = data["notif_body"] ?: ""
+        if (body.isBlank()) return
+        val prefs = prefs(context)
+        if (id <= prefs.getInt(KEY_LAST_NOTIF, 0)) return
+        prefs.edit().putInt(KEY_LAST_NOTIF, id).apply()
+        try {
+            postNotification(context, (data["notif_title"] ?: "Spark Music").ifBlank { "Spark Music" }, body)
+        } catch (e: Exception) {
+        }
+    }
+
+    /** Firebase handed out a fresh token: post it right away (runs on a background thread). */
+    fun handleNewFcmToken(context: Context, token: String) {
+        try {
+            val body = JSONObject()
+                .put("device_id", deviceId(context))
+                .put("fcm_token", token)
+            val connection = URL("$BASE_URL/api/fcm/register").openConnection() as HttpURLConnection
+            connection.requestMethod = "POST"
+            connection.connectTimeout = 5_000
+            connection.readTimeout = 8_000
+            connection.doOutput = true
+            connection.setRequestProperty("Content-Type", "application/json")
+            connection.outputStream.use { it.write(body.toString().toByteArray(Charsets.UTF_8)) }
+            connection.responseCode
+            connection.disconnect()
+        } catch (e: Exception) {
+        }
+    }
+
+    /** Uploads this install's Firebase token so the admin's broadcast can be pushed to it. */
+    suspend fun uploadFcmToken(context: Context) = withContext(Dispatchers.IO) {
+        val token = try {
+            Tasks.await(FirebaseMessaging.getInstance().token)
+        } catch (e: Exception) {
+            return@withContext
+        }
+        try {
+            val body = JSONObject()
+                .put("device_id", deviceId(context))
+                .put("fcm_token", token)
+            val connection = URL("$BASE_URL/api/fcm/register").openConnection() as HttpURLConnection
+            connection.requestMethod = "POST"
+            connection.connectTimeout = 5_000
+            connection.readTimeout = 8_000
+            connection.doOutput = true
+            connection.setRequestProperty("Content-Type", "application/json")
+            connection.outputStream.use { it.write(body.toString().toByteArray(Charsets.UTF_8)) }
+            connection.responseCode
+            connection.disconnect()
+        } catch (e: Exception) {
+        }
         Unit
     }
 

@@ -3,6 +3,7 @@ plugins {
     id("org.jetbrains.compose")
     id("org.jetbrains.kotlin.plugin.compose")
     id("io.sentry.android.gradle") version "6.18.0"
+    id("com.google.gms.google-services")
 }
 
 // Upload-only Sentry integration: the plugin injects the proguard UUID and ships release
@@ -168,6 +169,7 @@ dependencies {
     implementation("androidx.media:media:1.7.0")
     // androidx.work: the periodic background check for the admin's broadcast notification.
     implementation("androidx.work:work-runtime-ktx:2.10.0")
+    implementation("com.google.firebase:firebase-messaging:24.1.0")
     implementation(compose.material3)
     implementation(compose.foundation)
     implementation(compose.materialIconsExtended)

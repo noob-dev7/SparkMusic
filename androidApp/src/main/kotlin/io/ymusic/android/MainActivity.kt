@@ -575,6 +575,16 @@ class MainActivity : FragmentActivity() {
                 } catch (e: Exception) {
                 }
             }
+            // Hand the admin server this install's Firebase token, so its broadcast reaches
+            // us as real push even while the app is closed.
+            lifecycleScope.launch {
+                try {
+                    SparkAdmin.uploadFcmToken(this@MainActivity)
+                } catch (c: kotlinx.coroutines.CancellationException) {
+                    throw c
+                } catch (e: Exception) {
+                }
+            }
             // Ask for the notification permission once (Android 13+), so the admin's broadcast
             // notification can reach the user.
             if (android.os.Build.VERSION.SDK_INT >= 33 &&

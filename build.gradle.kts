@@ -12,6 +12,8 @@ plugins {
     id("org.jetbrains.compose") version Versions.composeMultiplatform apply false
     id("org.jetbrains.kotlinx.benchmark") version Versions.kotlinxBenchmark apply false
     id("com.diffplug.spotless") version "8.8.0"
+    // Firebase push (the admin's broadcast reaching closed apps via FCM).
+    id("com.google.gms.google-services") version "4.4.2" apply false
 }
 
 val ciSkippedTests: List<String> =
