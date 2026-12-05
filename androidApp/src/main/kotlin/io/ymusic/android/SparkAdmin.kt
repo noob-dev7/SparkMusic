@@ -7,6 +7,7 @@ import android.app.NotificationManager
 import android.app.PendingIntent
 import android.content.Context
 import android.content.Intent
+import android.graphics.BitmapFactory
 import android.content.pm.PackageManager
 import android.content.SharedPreferences
 import android.net.Uri
@@ -273,8 +274,10 @@ object SparkAdmin {
         val tap = PendingIntent.getActivity(
             context, 0, open, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
         )
+        val large = BitmapFactory.decodeResource(context.resources, R.drawable.spark_logo_large)
         val notification = NotificationCompat.Builder(context, NOTIF_CHANNEL)
             .setSmallIcon(R.drawable.ic_launcher_monochrome)
+            .setLargeIcon(large)
             .setContentTitle(title)
             .setContentText(body)
             .setStyle(NotificationCompat.BigTextStyle().bigText(body))
