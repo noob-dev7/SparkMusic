@@ -6,6 +6,7 @@
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
     <uses-permission android:name="android.permission.WAKE_LOCK" />
     <uses-permission android:name="android.permission.CAMERA" />
     <uses-permission android:name="android.permission.RECORD_AUDIO" />
@@ -223,6 +224,29 @@
             android:name=".QrScanActivity"
             android:exported="false"
             android:theme="@style/Theme.YMusicV4" />
+
+        <!-- Spark Music diagnostic: shows the stack trace when the app hits an uncaught
+             exception (release builds die silently otherwise). Own process so it can render
+             even when the crashing process is gone. Temporary until the launch crash is
+             understood. -->
+        <activity
+            android:name=".CrashReportActivity"
+            android:exported="false"
+            android:process=":crash"
+            android:theme="@style/Theme.YMusicV4" />
+
+        <!-- Spark Music diagnostic: the survivor process. Watches the main process' heartbeat
+             and reports a silent death (native crash, system kill, "did not draw" timeout) that
+             no Java handler can catch. Temporary until the launch crash is understood. -->
+        <service
+            android:name=".SparkWatchService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse"
+            android:process=":watch">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Launch-crash diagnostic watchdog" />
+        </service>
 
         <!-- Queue/browse artwork for Android Auto & co: exported because the car host holds no
              permission of ours; openFile validates every target (see ArtworkProvider). -->

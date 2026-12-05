@@ -564,24 +564,36 @@ class MainActivity : FragmentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         // Spark Music admin check: one usage ping per start, plus the force-update and message state.
-        lifecycleScope.launch { SparkAdmin.run(this@MainActivity) }
-        // Ask for the notification permission once (Android 13+), so the admin's broadcast
-        // notification can reach the user.
-        if (android.os.Build.VERSION.SDK_INT >= 33 &&
-            checkSelfPermission(android.Manifest.permission.POST_NOTIFICATIONS) != android.content.pm.PackageManager.PERMISSION_GRANTED
-        ) {
-            requestPermissions(arrayOf(android.Manifest.permission.POST_NOTIFICATIONS), 4210)
+        // The ping and the periodic-work setup are wrapped: a failure there must never take the
+        // whole app down at launch.
+        try {
+            lifecycleScope.launch {
+                try {
+                    SparkAdmin.run(this@MainActivity)
+                } catch (c: kotlinx.coroutines.CancellationException) {
+                    throw c
+                } catch (e: Exception) {
+                }
+            }
+            // Ask for the notification permission once (Android 13+), so the admin's broadcast
+            // notification can reach the user.
+            if (android.os.Build.VERSION.SDK_INT >= 33 &&
+                checkSelfPermission(android.Manifest.permission.POST_NOTIFICATIONS) != android.content.pm.PackageManager.PERMISSION_GRANTED
+            ) {
+                requestPermissions(arrayOf(android.Manifest.permission.POST_NOTIFICATIONS), 4210)
+            }
+            // Spark Music: a periodic background check for the admin's broadcast notification.
+            androidx.work.WorkManager.getInstance(this).enqueueUniquePeriodicWork(
+                "spark_broadcast",
+                androidx.work.ExistingPeriodicWorkPolicy.KEEP,
+                androidx.work.PeriodicWorkRequestBuilder<SparkBroadcastWorker>(15, java.util.concurrent.TimeUnit.MINUTES)
+                    .setConstraints(
+                        androidx.work.Constraints.Builder().setRequiredNetworkType(androidx.work.NetworkType.CONNECTED).build(),
+                    )
+                    .build(),
+            )
+        } catch (e: Exception) {
         }
-        // Spark Music: a periodic background check for the admin's broadcast notification.
-        androidx.work.WorkManager.getInstance(this).enqueueUniquePeriodicWork(
-            "spark_broadcast",
-            androidx.work.ExistingPeriodicWorkPolicy.KEEP,
-            androidx.work.PeriodicWorkRequestBuilder<SparkBroadcastWorker>(15, java.util.concurrent.TimeUnit.MINUTES)
-                .setConstraints(
-                    androidx.work.Constraints.Builder().setRequiredNetworkType(androidx.work.NetworkType.CONNECTED).build(),
-                )
-                .build(),
-        )
         if (savedInstanceState != null && savedInstanceState.containsKey(STATE_FOLDER_PICK_WRITABLE) && !folderPicks.waiting) {
             folderPicks.orphanWritable = savedInstanceState.getBoolean(STATE_FOLDER_PICK_WRITABLE)
         }
@@ -711,6 +723,12 @@ class MainActivity : FragmentActivity() {
 
     override fun onResume() {
         super.onResume()
+        // The force-update block must survive coming back from another app (Telegram, say):
+        // re-assert it on every resume, before anything else can react to the surface.
+        try {
+            SparkAdmin.reassertForce(this)
+        } catch (e: Exception) {
+        }
         // Covers 13+ permission AND the pre-13 app-level notification toggle.
         notificationsEnabled.value = NotificationManagerCompat.from(this).areNotificationsEnabled()
         // The Support Development app may have been installed or removed while we were away.

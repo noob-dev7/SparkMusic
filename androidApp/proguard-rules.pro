@@ -35,3 +35,11 @@
 # beforeSend matches TrailMark by name: unrenamed, and pinned against R8 class merging folding
 # unrelated exceptions into one type. Unused throwables are still removed.
 -keepnames class * extends java.lang.Throwable
+
+# WorkManager initializes through androidx.startup, whose WorkManagerInitializer opens its Room
+# database reflectively. R8 full mode stripped the generated WorkDatabase_Impl no-arg constructor,
+# so every release build died during handleBindApplication, before the first frame
+# (NoSuchMethodException: androidx.work.impl.WorkDatabase_Impl.<init>).
+-keepclassmembers class * extends androidx.room.RoomDatabase {
+    <init>();
+}

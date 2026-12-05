@@ -1,0 +1,14 @@
+prefix=../../out/android-arm64-v8a
+exec_prefix=${prefix}
+libdir=../../out/android-arm64-v8a/lib
+includedir=../../out/android-arm64-v8a/include
+
+Name: libswscale
+Description: FFmpeg image rescaling library
+Version: 10.2.100
+Requires: 
+Requires.private: libavutil >= 61.2.100
+Conflicts:
+Libs: -L${libdir}  -lswscale 
+Libs.private: -lm -latomic
+Cflags: -I${includedir}

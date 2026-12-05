@@ -1,0 +1,122 @@
++ date
+Fri Dec  4 14:22:34 UTC 2026
++ mkdir -p /tmp/android-sdk /workspace/ym/ffmpeg-build/out
++ '[' '!' -d /tmp/jdk21 ']'
++ curl -sL -o /tmp/jdk21.tar.gz https://api.adoptium.net/v3/binary/latest/21/ga/linux/x64/jdk/hotspot/normal/eclipse
++ wait
++ curl -sL -o /tmp/cmdtools.zip https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip
++ mkdir -p /tmp/jdk21
++ tar -xzf /tmp/jdk21.tar.gz -C /tmp/jdk21 --strip-components=1
++ unzip -q /tmp/cmdtools.zip -d /tmp/android-sdk/cmdline-tools-tmp
+/workspace/localbuild.sh: line 13: unzip: command not found
++ mkdir -p /tmp/android-sdk/cmdline-tools/latest
++ mv '/tmp/android-sdk/cmdline-tools-tmp/*' /tmp/android-sdk/cmdline-tools/latest/
+mv: cannot stat '/tmp/android-sdk/cmdline-tools-tmp/*': No such file or directory
++ export JAVA_HOME=/tmp/jdk21
++ JAVA_HOME=/tmp/jdk21
++ export PATH=/tmp/jdk21/bin:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++ PATH=/tmp/jdk21/bin:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++ yes
++ /tmp/android-sdk/cmdline-tools/latest/bin/sdkmanager --sdk_root=/tmp/android-sdk --licenses
++ yes
++ /tmp/android-sdk/cmdline-tools/latest/bin/sdkmanager --sdk_root=/tmp/android-sdk platform-tools 'platforms;android-36' 'build-tools;36.0.0' 'ndk;28.2.13676358'
++ ls /tmp/android-sdk
+cmdline-tools
++ ls /tmp/android-sdk/ndk/
+ls: cannot access '/tmp/android-sdk/ndk/': No such file or directory
++ cd /workspace/ym
++ for abi in armeabi-v7a arm64-v8a x86 x86_64
++ tar -xf /workspace/ffmpeg_pkgs/ffmpeg-android-armeabi-v7a.tar -C ffmpeg-build/out
++ for abi in armeabi-v7a arm64-v8a x86 x86_64
++ tar -xf /workspace/ffmpeg_pkgs/ffmpeg-android-arm64-v8a.tar -C ffmpeg-build/out
++ for abi in armeabi-v7a arm64-v8a x86 x86_64
++ tar -xf /workspace/ffmpeg_pkgs/ffmpeg-android-x86.tar -C ffmpeg-build/out
++ for abi in armeabi-v7a arm64-v8a x86 x86_64
++ tar -xf /workspace/ffmpeg_pkgs/ffmpeg-android-x86_64.tar -C ffmpeg-build/out
++ ls ffmpeg-build/out
+android-arm64-v8a
+android-armeabi-v7a
+android-x86
+android-x86_64
++ export ANDROID_HOME=/tmp/android-sdk
++ ANDROID_HOME=/tmp/android-sdk
++ export ANDROID_NDK_ROOT=/tmp/android-sdk/ndk/28.2.13676358
++ ANDROID_NDK_ROOT=/tmp/android-sdk/ndk/28.2.13676358
++ export GRADLE_USER_HOME=/tmp/gradle-home
++ GRADLE_USER_HOME=/tmp/gradle-home
++ ./gradlew --no-daemon -Pproduction=true '-Dorg.gradle.jvmargs=-Xmx2g -XX:MaxMetaspaceSize=512m' -Dkotlin.daemon.jvm.options=-Xmx1g :androidApp:assembleRelease :engine-js:closureJs :engine-js:closurePlayerJs
+Downloading https://services.gradle.org/distributions/gradle-9.4.1-bin.zip
+.............10%.............20%.............30%.............40%.............50%.............60%..............70%.............80%.............90%.............100%
+
+Welcome to Gradle 9.4.1!
+
+Here are the highlights of this release:
+ - Java 26 support
+ - Non-class-based JVM tests
+ - Enhanced console progress bar
+
+For more details see https://docs.gradle.org/9.4.1/release-notes.html
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.4.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Configuration on demand is an incubating feature.
+> Task :buildSrc:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :buildSrc:generateExternalPluginSpecBuilders
+> Task :buildSrc:extractPrecompiledScriptPluginPlugins
+> Task :buildSrc:compilePluginsBlocks
+> Task :buildSrc:generateScriptPluginAdapters
+> Task :buildSrc:pluginDescriptors
+> Task :buildSrc:processResources
+> Task :buildSrc:generatePrecompiledScriptPluginAccessors
+> Task :buildSrc:compileKotlin
+w: file:///workspace/ym/buildSrc/src/main/kotlin/KmpTargets.kt:40:13 'fun macosX64(): KotlinNativeTargetWithHostTests' is deprecated. Target will be removed in a future release. See: https://kotl.in/native-targets-tiers.
+w: file:///workspace/ym/buildSrc/src/main/kotlin/KmpTargets.kt:41:13 'fun tvosX64(): KotlinNativeTargetWithSimulatorTests' is deprecated. Target will be removed in a future release. See: https://kotl.in/native-targets-tiers.
+w: file:///workspace/ym/buildSrc/src/main/kotlin/KmpTargets.kt:42:13 'fun watchosX64(): KotlinNativeTargetWithSimulatorTests' is deprecated. Target will be removed in a future release. See: https://kotl.in/native-targets-tiers.
+w: file:///workspace/ym/buildSrc/src/main/kotlin/KmpTargets.kt:89:9 'fun macosX64(): KotlinNativeTargetWithHostTests' is deprecated. Target will be removed in a future release. See: https://kotl.in/native-targets-tiers.
+
+> Task :buildSrc:compileJava NO-SOURCE
+> Task :buildSrc:compileGroovy NO-SOURCE
+> Task :buildSrc:classes
+> Task :buildSrc:jar
+
+> Configure project :androidApp
+WARNING: The option setting 'android.experimental.testOptions.managedDevices.allowOldApiLevelDevices=true' is experimental.
+The current default is 'false'.
+WARNING: The option setting 'android.enableJetifier=true' is deprecated.
+The current default is 'false'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+w: file:///workspace/ym/androidApp/build.gradle.kts:132:32: 'fun srcDir(srcDir: Any): Any' is deprecated. Use `directories` mutable set instead.
+w: file:///workspace/ym/androidApp/build.gradle.kts:171:28: 'val material3: String' is deprecated. Specify dependency directly.
+w: file:///workspace/ym/androidApp/build.gradle.kts:172:28: 'val foundation: String' is deprecated. Specify dependency directly.
+w: file:///workspace/ym/androidApp/build.gradle.kts:173:28: 'val materialIconsExtended: String' is deprecated. This artifact is pinned to version 1.7.3 and will not receive updates. Either use this version explicitly or migrate to Material Symbols (vector resources). See https://kotlinlang.org/docs/multiplatform/whats-new-compose-180.html.
+w: file:///workspace/ym/androidApp/build.gradle.kts:174:28: 'val components: ComposePlugin.CommonComponentsDependencies' is deprecated. Specify dependency directly.
+w: file:///workspace/ym/androidApp/build.gradle.kts:174:39: 'val resources: String' is deprecated. Specify dependency directly.
+
+> Configure project :commonUi
+w: file:///workspace/ym/commonUi/build.gradle.kts:53:40: 'val runtime: String' is deprecated. Specify dependency directly.
+w: file:///workspace/ym/commonUi/build.gradle.kts:54:40: 'val foundation: String' is deprecated. Specify dependency directly.
+w: file:///workspace/ym/commonUi/build.gradle.kts:55:40: 'val material3: String' is deprecated. Specify dependency directly.
+w: file:///workspace/ym/commonUi/build.gradle.kts:56:40: 'val materialIconsExtended: String' is deprecated. This artifact is pinned to version 1.7.3 and will not receive updates. Either use this version explicitly or migrate to Material Symbols (vector resources). See https://kotlinlang.org/docs/multiplatform/whats-new-compose-180.html.
+w: file:///workspace/ym/commonUi/build.gradle.kts:57:40: 'val ui: String' is deprecated. Specify dependency directly.
+w: file:///workspace/ym/commonUi/build.gradle.kts:58:40: 'val components: ComposePlugin.CommonComponentsDependencies' is deprecated. Specify dependency directly.
+w: file:///workspace/ym/commonUi/build.gradle.kts:58:51: 'val resources: String' is deprecated. Specify dependency directly.
+w: file:///workspace/ym/commonUi/build.gradle.kts:100:46: 'annotation class ExperimentalComposeLibrary : Annotation' is deprecated. Please specify dependency via version catalog.
+w: file:///workspace/ym/commonUi/build.gradle.kts:101:40: 'val uiTest: String' is deprecated. Specify dependency directly.
+
+> Configure project :media-scanner
+WARNING: The 'commonTest' source directory exists, but android host tests are not enabled. To enable android host tests, add `withHostTest {}` to your android target configuration in the Gradle build file.
+
+> Configure project :quickjs
+WARNING: The 'commonTest' source directory exists, but android host tests are not enabled. To enable android host tests, add `withHostTest {}` to your android target configuration in the Gradle build file.
+
+> Configure project :remote-config
+WARNING: The 'commonTest' source directory exists, but android host tests are not enabled. To enable android host tests, add `withHostTest {}` to your android target configuration in the Gradle build file.
+
+> Configure project :yt-media
+WARNING: The 'commonTest' source directory exists, but android host tests are not enabled. To enable android host tests, add `withHostTest {}` to your android target configuration in the Gradle build file.
+
+> Configure project :player
+WARNING: The 'commonTest' source directory exists, but android host tests are not enabled. To enable android host tests, add `withHostTest {}` to your android target configuration in the Gradle build file.
+
+> Configure project :dynamic-engine
+WARNING: The 'commonTest' source directory exists, but android host tests are not enabled. To enable android host tests, add `withHostTest {}` to your android target configuration in the Gradle build file.

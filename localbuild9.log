@@ -1,0 +1,407 @@
+== gradle run start Fri Dec  4 23:52:44 UTC 2026
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.4.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Configuration on demand is an incubating feature.
+> Task :buildSrc:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :buildSrc:generateExternalPluginSpecBuilders UP-TO-DATE
+> Task :buildSrc:extractPrecompiledScriptPluginPlugins UP-TO-DATE
+> Task :buildSrc:compilePluginsBlocks UP-TO-DATE
+> Task :buildSrc:generatePrecompiledScriptPluginAccessors UP-TO-DATE
+> Task :buildSrc:generateScriptPluginAdapters UP-TO-DATE
+> Task :buildSrc:compileKotlin UP-TO-DATE
+> Task :buildSrc:compileJava NO-SOURCE
+> Task :buildSrc:compileGroovy NO-SOURCE
+> Task :buildSrc:pluginDescriptors UP-TO-DATE
+> Task :buildSrc:processResources UP-TO-DATE
+> Task :buildSrc:classes UP-TO-DATE
+> Task :buildSrc:jar UP-TO-DATE
+
+> Configure project :androidApp
+WARNING: The option setting 'android.experimental.testOptions.managedDevices.allowOldApiLevelDevices=true' is experimental.
+The current default is 'false'.
+WARNING: The option setting 'android.enableJetifier=true' is deprecated.
+The current default is 'false'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+
+> Configure project :media-scanner
+WARNING: The 'commonTest' source directory exists, but android host tests are not enabled. To enable android host tests, add `withHostTest {}` to your android target configuration in the Gradle build file.
+
+> Configure project :quickjs
+WARNING: The 'commonTest' source directory exists, but android host tests are not enabled. To enable android host tests, add `withHostTest {}` to your android target configuration in the Gradle build file.
+
+> Configure project :remote-config
+WARNING: The 'commonTest' source directory exists, but android host tests are not enabled. To enable android host tests, add `withHostTest {}` to your android target configuration in the Gradle build file.
+
+> Configure project :yt-media
+WARNING: The 'commonTest' source directory exists, but android host tests are not enabled. To enable android host tests, add `withHostTest {}` to your android target configuration in the Gradle build file.
+
+> Configure project :player
+WARNING: The 'commonTest' source directory exists, but android host tests are not enabled. To enable android host tests, add `withHostTest {}` to your android target configuration in the Gradle build file.
+
+> Configure project :dynamic-engine
+WARNING: The 'commonTest' source directory exists, but android host tests are not enabled. To enable android host tests, add `withHostTest {}` to your android target configuration in the Gradle build file.
+
+> Configure project :media-store
+WARNING: The 'commonTest' source directory exists, but android host tests are not enabled. To enable android host tests, add `withHostTest {}` to your android target configuration in the Gradle build file.
+
+> Configure project :image-loader
+WARNING: The 'commonTest' source directory exists, but android host tests are not enabled. To enable android host tests, add `withHostTest {}` to your android target configuration in the Gradle build file.
+
+> Configure project :settings
+WARNING: The 'commonTest' source directory exists, but android host tests are not enabled. To enable android host tests, add `withHostTest {}` to your android target configuration in the Gradle build file.
+
+> Configure project :kmpFfmpeg
+WARNING: The 'commonTest' source directory exists, but android host tests are not enabled. To enable android host tests, add `withHostTest {}` to your android target configuration in the Gradle build file.
+w: ⚠️ Unused Kotlin Source Sets
+The Kotlin source set appleNoProcessMain was configured but not added to any Kotlin compilation.
+Solution: You can add a source set to a target's compilation by connecting it with the compilation's default source set using 'dependsOn'.
+See https://kotl.in/connecting-source-sets
+
+
+> Configure project :download
+WARNING: The 'commonTest' source directory exists, but android host tests are not enabled. To enable android host tests, add `withHostTest {}` to your android target configuration in the Gradle build file.
+Configuration 'releaseRuntimeClasspath' was resolved during configuration time.
+This is a build performance and scalability issue.
+See https://github.com/gradle/gradle/issues/2298
+Run with --info for a stacktrace.
+
+> Task :kmpCommon:kmpPartiallyResolvedDependenciesChecker
+> Task :kmpCommon:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :kmpCommon:generateBuildFlags UP-TO-DATE
+> Task :kmpCommon:generateDebugBuildFlag UP-TO-DATE
+> Task :kmpCommon:compileKotlinJvm UP-TO-DATE
+> Task :kmpCommon:compileJvmMainJava NO-SOURCE
+> Task :kmpCommon:jvmProcessResources NO-SOURCE
+> Task :kmpCommon:processJvmMainResources SKIPPED
+> Task :kmpCommon:jvmMainClasses UP-TO-DATE
+> Task :kmpCommon:jvmJar UP-TO-DATE
+> Task :projectCommon:kmpPartiallyResolvedDependenciesChecker
+> Task :projectCommon:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :projectCommon:generateDebugBuildFlag UP-TO-DATE
+> Task :kmpHttp:core:kmpPartiallyResolvedDependenciesChecker
+> Task :kmpHttp:core:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :kmpHttp:core:generateDebugBuildFlag UP-TO-DATE
+> Task :kmpHttp:core:compileKotlinJvm UP-TO-DATE
+> Task :kmpHttp:core:compileJvmMainJava NO-SOURCE
+> Task :kmpHttp:core:jvmProcessResources NO-SOURCE
+> Task :kmpHttp:core:processJvmMainResources SKIPPED
+> Task :kmpHttp:core:jvmMainClasses UP-TO-DATE
+> Task :kmpHttp:core:jvmJar UP-TO-DATE
+> Task :projectCommon:compileKotlinJvm UP-TO-DATE
+> Task :projectCommon:compileJvmMainJava NO-SOURCE
+> Task :projectCommon:jvmProcessResources NO-SOURCE
+> Task :projectCommon:processJvmMainResources SKIPPED
+> Task :projectCommon:jvmMainClasses UP-TO-DATE
+> Task :projectCommon:jvmJar UP-TO-DATE
+> Task :kmpHttp:json:kmpPartiallyResolvedDependenciesChecker
+> Task :kmpHttp:json:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :kmpHttp:json:generateDebugBuildFlag UP-TO-DATE
+> Task :kmpHttp:json:compileKotlinJvm UP-TO-DATE
+> Task :kmpHttp:json:compileJvmMainJava NO-SOURCE
+> Task :kmpHttp:json:jvmProcessResources NO-SOURCE
+> Task :kmpHttp:json:processJvmMainResources SKIPPED
+> Task :kmpHttp:json:jvmMainClasses UP-TO-DATE
+> Task :kmpHttp:json:jvmJar UP-TO-DATE
+> Task :androidApp:preBuild UP-TO-DATE
+> Task :androidApp:preReleaseBuild UP-TO-DATE
+> Task :syncFfmpegAndroid UP-TO-DATE
+> Task :androidApp:stageFfmpeg UP-TO-DATE
+> Task :androidApp:mergeReleaseJniLibFolders UP-TO-DATE
+> Task :commonUi:androidPreBuild UP-TO-DATE
+> Task :commonUi:preAndroidMainBuild UP-TO-DATE
+> Task :commonUi:mergeAndroidMainJniLibFolders UP-TO-DATE
+> Task :commonUi:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :commonUi:copyAndroidMainJniLibsProjectOnly UP-TO-DATE
+> Task :download:androidPreBuild UP-TO-DATE
+> Task :download:preAndroidMainBuild UP-TO-DATE
+> Task :download:mergeAndroidMainJniLibFolders UP-TO-DATE
+> Task :download:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :download:copyAndroidMainJniLibsProjectOnly UP-TO-DATE
+> Task :dynamic-engine:androidPreBuild UP-TO-DATE
+> Task :dynamic-engine:preAndroidMainBuild UP-TO-DATE
+> Task :dynamic-engine:mergeAndroidMainJniLibFolders UP-TO-DATE
+> Task :dynamic-engine:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :dynamic-engine:copyAndroidMainJniLibsProjectOnly UP-TO-DATE
+> Task :image-loader:androidPreBuild UP-TO-DATE
+> Task :image-loader:preAndroidMainBuild UP-TO-DATE
+> Task :image-loader:mergeAndroidMainJniLibFolders UP-TO-DATE
+> Task :image-loader:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :image-loader:copyAndroidMainJniLibsProjectOnly UP-TO-DATE
+> Task :kmpFfmpeg:androidPreBuild UP-TO-DATE
+> Task :kmpFfmpeg:preAndroidMainBuild UP-TO-DATE
+> Task :kmpFfmpeg:mergeAndroidMainJniLibFolders UP-TO-DATE
+> Task :kmpFfmpeg:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :kmpFfmpeg:copyAndroidMainJniLibsProjectOnly UP-TO-DATE
+> Task :log-store:androidPreBuild UP-TO-DATE
+> Task :log-store:preAndroidMainBuild UP-TO-DATE
+> Task :log-store:mergeAndroidMainJniLibFolders UP-TO-DATE
+> Task :log-store:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :log-store:copyAndroidMainJniLibsProjectOnly UP-TO-DATE
+> Task :media-scanner:androidPreBuild UP-TO-DATE
+> Task :media-scanner:preAndroidMainBuild UP-TO-DATE
+> Task :media-scanner:mergeAndroidMainJniLibFolders UP-TO-DATE
+> Task :media-scanner:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :media-scanner:copyAndroidMainJniLibsProjectOnly UP-TO-DATE
+> Task :media-store:androidPreBuild UP-TO-DATE
+> Task :media-store:preAndroidMainBuild UP-TO-DATE
+> Task :media-store:mergeAndroidMainJniLibFolders UP-TO-DATE
+> Task :media-store:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :media-store:copyAndroidMainJniLibsProjectOnly UP-TO-DATE
+> Task :mse:androidPreBuild UP-TO-DATE
+> Task :mse:preAndroidMainBuild UP-TO-DATE
+> Task :mse:stageAndroidJni UP-TO-DATE
+> Task :mse:mergeAndroidMainJniLibFolders UP-TO-DATE
+> Task :mse:mergeAndroidMainNativeLibs UP-TO-DATE
+> Task :mse:copyAndroidMainJniLibsProjectOnly UP-TO-DATE
+> Task :player:androidPreBuild UP-TO-DATE
+> Task :player:preAndroidMainBuild UP-TO-DATE
+> Task :player:mergeAndroidMainJniLibFolders UP-TO-DATE
+> Task :player:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :player:copyAndroidMainJniLibsProjectOnly UP-TO-DATE
+> Task :quickjs:androidPreBuild UP-TO-DATE
+> Task :quickjs:preAndroidMainBuild UP-TO-DATE
+> Task :quickjs:stageAndroidJni UP-TO-DATE
+> Task :quickjs:mergeAndroidMainJniLibFolders UP-TO-DATE
+> Task :quickjs:mergeAndroidMainNativeLibs UP-TO-DATE
+> Task :quickjs:copyAndroidMainJniLibsProjectOnly UP-TO-DATE
+> Task :remote-config:androidPreBuild UP-TO-DATE
+> Task :remote-config:preAndroidMainBuild UP-TO-DATE
+> Task :remote-config:mergeAndroidMainJniLibFolders UP-TO-DATE
+> Task :remote-config:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :remote-config:copyAndroidMainJniLibsProjectOnly UP-TO-DATE
+> Task :settings:androidPreBuild UP-TO-DATE
+> Task :settings:preAndroidMainBuild UP-TO-DATE
+> Task :settings:mergeAndroidMainJniLibFolders UP-TO-DATE
+> Task :settings:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :settings:copyAndroidMainJniLibsProjectOnly UP-TO-DATE
+> Task :telemetry:androidPreBuild UP-TO-DATE
+> Task :telemetry:preAndroidMainBuild UP-TO-DATE
+> Task :telemetry:mergeAndroidMainJniLibFolders UP-TO-DATE
+> Task :telemetry:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :telemetry:copyAndroidMainJniLibsProjectOnly UP-TO-DATE
+> Task :yt-media:androidPreBuild UP-TO-DATE
+> Task :yt-media:preAndroidMainBuild UP-TO-DATE
+> Task :yt-media:mergeAndroidMainJniLibFolders UP-TO-DATE
+> Task :yt-media:mergeAndroidMainNativeLibs NO-SOURCE
+> Task :yt-media:copyAndroidMainJniLibsProjectOnly UP-TO-DATE
+> Task :androidApp:mergeReleaseNativeLibs UP-TO-DATE
+> Task :androidApp:stripReleaseDebugSymbols UP-TO-DATE
+> Task :androidApp:extractReleaseNativeSymbolTables UP-TO-DATE
+> Task :androidApp:mergeReleaseNativeDebugMetadata UP-TO-DATE
+> Task :commonUi:prepareAndroidMainArtProfile UP-TO-DATE
+> Task :download:prepareAndroidMainArtProfile UP-TO-DATE
+> Task :dynamic-engine:prepareAndroidMainArtProfile UP-TO-DATE
+> Task :image-loader:prepareAndroidMainArtProfile UP-TO-DATE
+> Task :kmpFfmpeg:prepareAndroidMainArtProfile UP-TO-DATE
+> Task :log-store:prepareAndroidMainArtProfile UP-TO-DATE
+> Task :media-scanner:prepareAndroidMainArtProfile UP-TO-DATE
+> Task :media-store:prepareAndroidMainArtProfile UP-TO-DATE
+> Task :mse:prepareAndroidMainArtProfile UP-TO-DATE
+> Task :player:prepareAndroidMainArtProfile UP-TO-DATE
+> Task :quickjs:prepareAndroidMainArtProfile UP-TO-DATE
+> Task :remote-config:prepareAndroidMainArtProfile UP-TO-DATE
+> Task :settings:prepareAndroidMainArtProfile UP-TO-DATE
+> Task :telemetry:prepareAndroidMainArtProfile UP-TO-DATE
+> Task :yt-media:prepareAndroidMainArtProfile UP-TO-DATE
+> Task :androidApp:mergeReleaseArtProfile UP-TO-DATE
+> Task :androidApp:expandReleaseL8ArtProfileWildcards UP-TO-DATE
+> Task :commonUi:kmpPartiallyResolvedDependenciesChecker
+> Task :commonUi:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :commonUi:convertXmlValueResourcesForAndroidMain NO-SOURCE
+> Task :commonUi:copyNonXmlValueResourcesForAndroidMain NO-SOURCE
+> Task :commonUi:prepareComposeResourcesTaskForAndroidMain NO-SOURCE
+> Task :commonUi:generateResourceAccessorsForAndroidMain NO-SOURCE
+> Task :commonUi:convertXmlValueResourcesForCommonMain UP-TO-DATE
+> Task :commonUi:copyNonXmlValueResourcesForCommonMain UP-TO-DATE
+> Task :commonUi:prepareComposeResourcesTaskForCommonMain UP-TO-DATE
+> Task :commonUi:generateResourceAccessorsForCommonMain UP-TO-DATE
+> Task :commonUi:generateActualResourceCollectorsForAndroidMain UP-TO-DATE
+> Task :commonUi:generateComposeResClass UP-TO-DATE
+> Task :commonUi:generateDebugBuildFlag UP-TO-DATE
+> Task :commonUi:generateExpectResourceCollectorsForCommonMain UP-TO-DATE
+> Task :download:kmpPartiallyResolvedDependenciesChecker
+> Task :download:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :download:generateCommonMainDownloadDatabaseInterface UP-TO-DATE
+> Task :download:generateDebugBuildFlag UP-TO-DATE
+> Task :kmpFfmpeg:kmpPartiallyResolvedDependenciesChecker
+> Task :kmpFfmpeg:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :kmpFfmpeg:generateDebugBuildFlag UP-TO-DATE
+> Task :kmpFfmpeg:compileAndroidMain UP-TO-DATE
+> Task :kmpFfmpeg:bundleAndroidMainClassesToCompileJar UP-TO-DATE
+> Task :yt-media:kmpPartiallyResolvedDependenciesChecker
+> Task :yt-media:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :yt-media:generateCommonMainSegmentDatabaseInterface UP-TO-DATE
+> Task :yt-media:generateDebugBuildFlag UP-TO-DATE
+> Task :yt-media:compileAndroidMain UP-TO-DATE
+> Task :yt-media:bundleAndroidMainClassesToCompileJar UP-TO-DATE
+> Task :download:compileAndroidMain UP-TO-DATE
+> Task :download:bundleAndroidMainClassesToCompileJar UP-TO-DATE
+> Task :dynamic-engine:kmpPartiallyResolvedDependenciesChecker
+> Task :dynamic-engine:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :dynamic-engine:generateCommonMainCacheDatabaseInterface UP-TO-DATE
+> Task :dynamic-engine:generateDebugBuildFlag UP-TO-DATE
+> Task :engine-js:typecheckJs UP-TO-DATE
+> Task :engine-js:bundleRawJs UP-TO-DATE
+> Task :engine-js:closureJs UP-TO-DATE
+> Task :dynamic-engine:generateEngineJsBundleKt UP-TO-DATE
+> Task :engine-js:bundleRawPlayerJs UP-TO-DATE
+> Task :engine-js:closurePlayerJs UP-TO-DATE
+> Task :dynamic-engine:generateEnginePlayerJsBundleKt UP-TO-DATE
+> Task :mse:kmpPartiallyResolvedDependenciesChecker
+> Task :mse:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :mse:generateDebugBuildFlag UP-TO-DATE
+> Task :mse:compileAndroidMain UP-TO-DATE
+> Task :mse:bundleAndroidMainClassesToCompileJar UP-TO-DATE
+> Task :quickjs:kmpPartiallyResolvedDependenciesChecker
+> Task :quickjs:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :quickjs:generateDebugBuildFlag UP-TO-DATE
+> Task :quickjs:compileAndroidMain UP-TO-DATE
+> Task :quickjs:bundleAndroidMainClassesToCompileJar UP-TO-DATE
+> Task :settings:kmpPartiallyResolvedDependenciesChecker
+> Task :settings:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :settings:generateDebugBuildFlag UP-TO-DATE
+> Task :settings:compileAndroidMain UP-TO-DATE
+> Task :settings:bundleAndroidMainClassesToCompileJar UP-TO-DATE
+> Task :dynamic-engine:compileAndroidMain UP-TO-DATE
+> Task :dynamic-engine:bundleAndroidMainClassesToCompileJar UP-TO-DATE
+> Task :image-loader:kmpPartiallyResolvedDependenciesChecker
+> Task :image-loader:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :image-loader:convertXmlValueResourcesForAndroidMain NO-SOURCE
+> Task :image-loader:copyNonXmlValueResourcesForAndroidMain NO-SOURCE
+> Task :image-loader:prepareComposeResourcesTaskForAndroidMain NO-SOURCE
+> Task :image-loader:generateResourceAccessorsForAndroidMain SKIPPED
+> Task :image-loader:convertXmlValueResourcesForCommonMain NO-SOURCE
+> Task :image-loader:copyNonXmlValueResourcesForCommonMain NO-SOURCE
+> Task :image-loader:prepareComposeResourcesTaskForCommonMain NO-SOURCE
+> Task :image-loader:generateResourceAccessorsForCommonMain SKIPPED
+> Task :image-loader:generateActualResourceCollectorsForAndroidMain SKIPPED
+> Task :image-loader:generateComposeResClass SKIPPED
+> Task :image-loader:generateDebugBuildFlag UP-TO-DATE
+> Task :image-loader:generateExpectResourceCollectorsForCommonMain SKIPPED
+> Task :image-loader:compileAndroidMain UP-TO-DATE
+> Task :image-loader:bundleAndroidMainClassesToCompileJar UP-TO-DATE
+> Task :media-scanner:kmpPartiallyResolvedDependenciesChecker
+> Task :media-scanner:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :media-scanner:generateDebugBuildFlag UP-TO-DATE
+> Task :media-store:kmpPartiallyResolvedDependenciesChecker
+> Task :media-store:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :media-store:generateCommonMainMediaStoreDatabaseInterface UP-TO-DATE
+> Task :media-store:generateDebugBuildFlag UP-TO-DATE
+> Task :media-store:compileAndroidMain UP-TO-DATE
+> Task :media-store:bundleAndroidMainClassesToCompileJar UP-TO-DATE
+> Task :media-scanner:compileAndroidMain UP-TO-DATE
+> Task :media-scanner:bundleAndroidMainClassesToCompileJar UP-TO-DATE
+> Task :player:kmpPartiallyResolvedDependenciesChecker
+> Task :player:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :player:generateDebugBuildFlag UP-TO-DATE
+> Task :player:compileAndroidMain UP-TO-DATE
+> Task :player:bundleAndroidMainClassesToCompileJar UP-TO-DATE
+> Task :remote-config:kmpPartiallyResolvedDependenciesChecker
+> Task :remote-config:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :remote-config:generateDebugBuildFlag UP-TO-DATE
+> Task :remote-config:compileAndroidMain UP-TO-DATE
+> Task :remote-config:bundleAndroidMainClassesToCompileJar UP-TO-DATE
+> Task :commonUi:compileAndroidMain UP-TO-DATE
+> Task :commonUi:bundleAndroidMainClassesToRuntimeJar UP-TO-DATE
+> Task :commonUi:processAndroidMainJavaRes UP-TO-DATE
+> Task :commonUi:createFullJarAndroidMain UP-TO-DATE
+> Task :media-scanner:bundleAndroidMainClassesToRuntimeJar UP-TO-DATE
+> Task :media-scanner:processAndroidMainJavaRes UP-TO-DATE
+> Task :media-scanner:createFullJarAndroidMain UP-TO-DATE
+> Task :log-store:kmpPartiallyResolvedDependenciesChecker
+> Task :log-store:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :log-store:generateCommonMainLogDatabaseInterface UP-TO-DATE
+> Task :log-store:generateDebugBuildFlag UP-TO-DATE
+> Task :log-store:compileAndroidMain UP-TO-DATE
+> Task :log-store:bundleAndroidMainClassesToCompileJar UP-TO-DATE
+> Task :telemetry:kmpPartiallyResolvedDependenciesChecker
+> Task :telemetry:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :telemetry:generateDebugBuildFlag UP-TO-DATE
+> Task :telemetry:compileAndroidMain UP-TO-DATE
+> Task :telemetry:bundleAndroidMainClassesToRuntimeJar UP-TO-DATE
+> Task :telemetry:processAndroidMainJavaRes UP-TO-DATE
+> Task :telemetry:createFullJarAndroidMain UP-TO-DATE
+> Task :remote-config:bundleAndroidMainClassesToRuntimeJar UP-TO-DATE
+> Task :remote-config:processAndroidMainJavaRes UP-TO-DATE
+> Task :remote-config:createFullJarAndroidMain UP-TO-DATE
+> Task :player:bundleAndroidMainClassesToRuntimeJar UP-TO-DATE
+> Task :player:processAndroidMainJavaRes UP-TO-DATE
+> Task :player:createFullJarAndroidMain UP-TO-DATE
+> Task :download:bundleAndroidMainClassesToRuntimeJar UP-TO-DATE
+> Task :download:processAndroidMainJavaRes UP-TO-DATE
+> Task :download:createFullJarAndroidMain UP-TO-DATE
+> Task :yt-media:bundleAndroidMainClassesToRuntimeJar UP-TO-DATE
+> Task :yt-media:processAndroidMainJavaRes UP-TO-DATE
+> Task :yt-media:createFullJarAndroidMain UP-TO-DATE
+> Task :dynamic-engine:bundleAndroidMainClassesToRuntimeJar UP-TO-DATE
+> Task :dynamic-engine:processAndroidMainJavaRes UP-TO-DATE
+> Task :dynamic-engine:createFullJarAndroidMain UP-TO-DATE
+> Task :image-loader:bundleAndroidMainClassesToRuntimeJar UP-TO-DATE
+> Task :image-loader:processAndroidMainJavaRes UP-TO-DATE
+> Task :image-loader:createFullJarAndroidMain UP-TO-DATE
+> Task :quickjs:bundleAndroidMainClassesToRuntimeJar UP-TO-DATE
+> Task :quickjs:processAndroidMainJavaRes UP-TO-DATE
+> Task :quickjs:createFullJarAndroidMain UP-TO-DATE
+> Task :log-store:bundleAndroidMainClassesToRuntimeJar UP-TO-DATE
+> Task :log-store:processAndroidMainJavaRes UP-TO-DATE
+> Task :log-store:createFullJarAndroidMain UP-TO-DATE
+> Task :media-store:bundleAndroidMainClassesToRuntimeJar UP-TO-DATE
+> Task :media-store:processAndroidMainJavaRes UP-TO-DATE
+> Task :media-store:createFullJarAndroidMain UP-TO-DATE
+> Task :settings:bundleAndroidMainClassesToRuntimeJar UP-TO-DATE
+> Task :settings:processAndroidMainJavaRes UP-TO-DATE
+> Task :settings:createFullJarAndroidMain UP-TO-DATE
+> Task :kmpFfmpeg:bundleAndroidMainClassesToRuntimeJar UP-TO-DATE
+> Task :kmpFfmpeg:processAndroidMainJavaRes UP-TO-DATE
+> Task :kmpFfmpeg:createFullJarAndroidMain UP-TO-DATE
+> Task :mse:bundleAndroidMainClassesToRuntimeJar UP-TO-DATE
+> Task :mse:processAndroidMainJavaRes UP-TO-DATE
+> Task :mse:createFullJarAndroidMain UP-TO-DATE
+> Task :androidApp:checkReleaseDuplicateClasses UP-TO-DATE
+> Task :androidApp:generateReleaseBuildConfig UP-TO-DATE
+> Task :androidApp:generateReleaseResources UP-TO-DATE
+> Task :androidApp:packageReleaseResources UP-TO-DATE
+> Task :commonUi:generateAndroidMainEmptyResourceFiles UP-TO-DATE
+> Task :download:generateAndroidMainEmptyResourceFiles UP-TO-DATE
+> Task :dynamic-engine:generateAndroidMainEmptyResourceFiles UP-TO-DATE
+> Task :image-loader:generateAndroidMainEmptyResourceFiles UP-TO-DATE
+> Task :kmpFfmpeg:generateAndroidMainEmptyResourceFiles UP-TO-DATE
+> Task :log-store:generateAndroidMainEmptyResourceFiles UP-TO-DATE
+> Task :media-scanner:generateAndroidMainEmptyResourceFiles UP-TO-DATE
+> Task :media-store:generateAndroidMainEmptyResourceFiles UP-TO-DATE
+> Task :mse:generateAndroidMainEmptyResourceFiles UP-TO-DATE
+> Task :player:generateAndroidMainEmptyResourceFiles UP-TO-DATE
+> Task :quickjs:generateAndroidMainEmptyResourceFiles UP-TO-DATE
+> Task :remote-config:generateAndroidMainEmptyResourceFiles UP-TO-DATE
+> Task :settings:generateAndroidMainEmptyResourceFiles UP-TO-DATE
+> Task :telemetry:generateAndroidMainEmptyResourceFiles UP-TO-DATE
+> Task :yt-media:generateAndroidMainEmptyResourceFiles UP-TO-DATE
+> Task :androidApp:processReleaseNavigationResources UP-TO-DATE
+> Task :androidApp:parseReleaseLocalResources UP-TO-DATE
+> Task :androidApp:generateReleaseRFile UP-TO-DATE
+> Task :commonUi:bundleAndroidMainClassesToCompileJar UP-TO-DATE
+> Task :telemetry:bundleAndroidMainClassesToCompileJar UP-TO-DATE
+> Task :androidApp:compileReleaseKotlin
+e: file:///workspace/ym/androidApp/src/main/kotlin/io/ymusic/android/SparkDiagnostics.kt:29:20 Unresolved reference 'Application'.
+
+> Task :androidApp:compileReleaseKotlin FAILED
+
+[Incubating] Problems report is available at: file:///workspace/ym/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':androidApp:compileReleaseKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 1m 35s
+231 actionable tasks: 20 executed, 211 up-to-date
+BUILD_EXIT=1
+Fri Dec  4 23:54:20 UTC 2026

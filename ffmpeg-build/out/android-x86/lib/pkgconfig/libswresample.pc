@@ -1,0 +1,14 @@
+prefix=../../out/android-x86
+exec_prefix=${prefix}
+libdir=../../out/android-x86/lib
+includedir=../../out/android-x86/include
+
+Name: libswresample
+Description: FFmpeg audio resampling library
+Version: 7.2.100
+Requires: 
+Requires.private: libavutil >= 61.2.100
+Conflicts:
+Libs: -L${libdir}  -lswresample 
+Libs.private: -lm -latomic
+Cflags: -I${includedir}

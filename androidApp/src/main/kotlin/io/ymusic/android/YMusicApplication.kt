@@ -186,6 +186,31 @@ class SharedServices(
 
 class YMusicApplication : Application() {
 
+    override fun attachBaseContext(base: android.content.Context) {
+        super.attachBaseContext(base)
+        // Crash handler, heartbeat and breadcrumbs exist before onCreate can fail. The :crash
+        // and :watch processes stay out (SparkDiagnostics filters them itself).
+        SparkDiagnostics.early(this)
+    }
+
+    override fun onCreate() {
+        super.onCreate()
+        // The crash reporter runs in the `:crash` process; keep that process minimal.
+        val process = try {
+            java.io.File("/proc/self/cmdline").readText().trim('\u0000').ifEmpty { packageName }
+        } catch (e: Exception) {
+            packageName
+        }
+        if (process.endsWith(":crash")) return
+
+        SparkDiagnostics.start(this)
+
+        // The uncaught-exception handler now lives in SparkDiagnostics.early (attachBaseContext),
+        // so even a crash inside onCreate is caught. SparkWatchService (the :watch survivor
+        // process) covers deaths no Java handler can catch.
+        SparkDiagnostics.breadcrumb("app_create_done")
+    }
+
     private val _premium = MutableStateFlow(false)
 
     /** The Support Development app is installed ([SupportApp]); re-checked on every resume. */

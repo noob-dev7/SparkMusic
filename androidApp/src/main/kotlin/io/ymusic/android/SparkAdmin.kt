@@ -56,7 +56,9 @@ object SparkAdmin {
 
     /** Pings the admin server once and acts on what it sends back; any failure is silent. */
     suspend fun run(activity: Activity) {
-        val config = fetchConfig(activity) ?: return
+        // The ping is blocking I/O: never on the main thread (a slow DNS or connect there
+        // freezes the first frame and the system kills the app ~10s in as unresponsive).
+        val config = withContext(Dispatchers.IO) { fetchConfig(activity) } ?: return
         val prefs = prefs(activity)
         if (config.forceUpdate && config.latestVersionCode > BuildConfig.VERSION_CODE) {
             showForce(activity)
@@ -134,22 +136,59 @@ object SparkAdmin {
         return fresh
     }
 
-    /** The blocking window: not dismissible, only the channel button. */
-    private fun showForce(activity: Activity) = activity.runOnUiThread {
-        android.app.AlertDialog.Builder(activity)
-            .setTitle("Spark Music update available")
-            .setMessage(
-                "A new version of Spark Music is available, and this version can no longer be used.\n\n" +
-                    "Please download the latest version from our Telegram channel.",
-            )
-            .setCancelable(false)
-            .setPositiveButton("Download new version") { _, _ ->
+    /** Set once the server orders a force update; MainActivity re-asserts the block on every resume. */
+    @JvmStatic
+    var forceActive = false
+        private set
+
+    /** The dialog currently blocking the app, if any. */
+    private var forceDialog: android.app.AlertDialog? = null
+
+    /** The blocking window: the whole app sits unusable behind a dialog that cannot be
+     *  dismissed, only the channel button, and it comes back on every resume until the
+     *  install actually updates. */
+    private fun showForce(activity: Activity) {
+        forceActive = true
+        activity.runOnUiThread {
+            if (forceDialog?.isShowing == true) return@runOnUiThread
+            val dlg = android.app.AlertDialog.Builder(activity)
+                .setTitle("Spark Music update available")
+                .setMessage(
+                    "A new version of Spark Music is available, and this version can no longer be used.\n\n" +
+                        "Please download the latest version from our Telegram channel.",
+                )
+                .setCancelable(false)
+                .setPositiveButton("Download new version", null)
+                .create()
+            dlg.setCanceledOnTouchOutside(false)
+            dlg.setOnShowListener {
+                // The positive button normally closes its dialog; keep it open so the app
+                // stays blocked while the user is in Telegram getting the new version.
+                dlg.getButton(android.app.AlertDialog.BUTTON_POSITIVE)?.setOnClickListener {
+                    try {
+                        activity.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(CHANNEL_URL)))
+                    } catch (e: Exception) {
+                    }
+                }
+            }
+            dlg.setOnDismissListener {
+                forceDialog = null
+                // The block must never lift: if anything dismisses the dialog, close the
+                // app so the next open pings again and blocks right away.
                 try {
-                    activity.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(CHANNEL_URL)))
+                    activity.finishAffinity()
                 } catch (e: Exception) {
                 }
             }
-            .show()
+            forceDialog = dlg
+            dlg.show()
+        }
+    }
+
+    /** MainActivity calls this on every resume so a returning install is blocked again at once. */
+    @JvmStatic
+    fun reassertForce(activity: Activity) {
+        if (forceActive) showForce(activity)
     }
 
     /** The admin's message, shown once per install as a dismissible notice. */

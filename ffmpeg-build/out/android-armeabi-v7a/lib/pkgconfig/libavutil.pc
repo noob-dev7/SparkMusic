@@ -1,0 +1,14 @@
+prefix=../../out/android-armeabi-v7a
+exec_prefix=${prefix}
+libdir=../../out/android-armeabi-v7a/lib
+includedir=../../out/android-armeabi-v7a/include
+
+Name: libavutil
+Description: FFmpeg utility library
+Version: 61.2.100
+Requires: 
+Requires.private: 
+Conflicts:
+Libs: -L${libdir}  -lavutil 
+Libs.private: -lm -latomic -landroid -lmediandk -pthread
+Cflags: -I${includedir}

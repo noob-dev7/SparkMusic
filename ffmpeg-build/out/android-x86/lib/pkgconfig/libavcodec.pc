@@ -1,0 +1,14 @@
+prefix=../../out/android-x86
+exec_prefix=${prefix}
+libdir=../../out/android-x86/lib
+includedir=../../out/android-x86/include
+
+Name: libavcodec
+Description: FFmpeg codec library
+Version: 63.2.100
+Requires: 
+Requires.private: libswresample >= 7.2.100, libavutil >= 61.2.100
+Conflicts:
+Libs: -L${libdir}  -lavcodec 
+Libs.private: -L/home/runner/work/PearlSpark/PearlSpark/ffmpeg-build/.deps-android-x86/lib -lvpx -lm -pthread -lm -latomic -lmp3lame -lm -L/home/runner/work/PearlSpark/PearlSpark/ffmpeg-build/.deps-android-x86/lib -lshine -lm
+Cflags: -I${includedir}
