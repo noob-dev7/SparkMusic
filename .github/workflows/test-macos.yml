@@ -1,9 +1,9 @@
-name: test-macos
+name: test-runner
 on:
   workflow_dispatch:
 jobs:
   probe:
-    runs-on: macos-latest
+    runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - run: echo macOS runner ok && xcodebuild -version
+      - run: echo ubuntu runner ok && xcodebuild -version
