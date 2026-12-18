@@ -1,0 +1,68 @@
+name: ios-build
+
+# Builds the iOS app on a macOS runner into an UNSIGNED IPA and attaches it to the
+# ios-v<version> GitHub release. No signing (no Apple account in CI): install by
+# sideloading (Sideloadly / AltStore / Xcode) with a free Apple ID, or sign for
+# TestFlight with a paid Apple Developer account.
+on:
+  workflow_dispatch:
+  push:
+    tags: ['ios-v*']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ios-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: macos-26   # Xcode 26: the iOS 26 SDK Compose 1.11.1 links against
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Xcode + project check
+        run: |
+          xcodebuild -version
+          xcodebuild -project iosApp/iosApp.xcodeproj -list
+
+      - name: Build app (unsigned, device)
+        run: |
+          set -o pipefail
+          xcodebuild -project iosApp/iosApp.xcodeproj -scheme iosApp -configuration Release \
+            -destination 'generic/platform=iOS' -derivedDataPath build/ios \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            JAVA_HOME="$JAVA_HOME" build 2>&1 | tee build.log | tail -50
+
+      - name: Package IPA
+        run: |
+          v=$(sed -n 's/^ymusic\.versionName=//p' gradle.properties)
+          mkdir Payload
+          cp -R build/ios/Build/Products/Release-iphoneos/iosApp.app Payload/
+          zip -qry "Spark-Music-iOS-${v}-unsigned.ipa" Payload
+          echo "IPA=Spark-Music-iOS-${v}-unsigned.ipa" >> "$GITHUB_ENV"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ios-ipa
+          path: ${{ env.IPA }}
+
+      - name: Attach to release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          v=$(sed -n 's/^ymusic\.versionName=//p' gradle.properties)
+          TAG="ios-v${v}"
+          gh release view "$TAG" >/dev/null 2>&1 || \
+            gh release create "$TAG" --title "Spark Music ${v} (iOS)" \
+              --notes "Unsigned iOS IPA. iPhone pe install karne ke liye computer par Sideloadly ya AltStore use karo apne free Apple ID ke saath, ya paid Apple Developer account se sign karo." || true
+          gh release upload "$TAG" "${{ env.IPA }}" --clobber

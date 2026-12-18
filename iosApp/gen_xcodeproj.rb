@@ -80,7 +80,7 @@ target.build_configurations.each do |config|
   s = config.build_settings
   s["SWIFT_VERSION"] = "5.0"
   s["IPHONEOS_DEPLOYMENT_TARGET"] = "15.0"
-  s["PRODUCT_BUNDLE_IDENTIFIER"] = "com.ymusic.iosapp"
+  s["PRODUCT_BUNDLE_IDENTIFIER"] = "com.sparkmusic.iosapp"
   s["PRODUCT_NAME"] = "$(TARGET_NAME)"
   s["INFOPLIST_FILE"] = "iosApp/Info.plist"
   s["TARGETED_DEVICE_FAMILY"] = "1,2"
