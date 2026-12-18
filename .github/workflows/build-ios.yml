@@ -16,10 +16,14 @@ concurrency:
   group: ios-${{ github.ref }}
   cancel-in-progress: true
 
+env:
+  # The ffmpeg-build commit the apps link against (same pin as release.yml).
+  FFMPEG_BUILD_REF: 4d2dc9ae0c73dc5f01733f18af070412013a6a93
+
 jobs:
   build:
     runs-on: macos-latest   # any macOS: the gradle phase auto-detects Xcode 26 vs older
-    timeout-minutes: 150
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
 
@@ -34,6 +38,36 @@ jobs:
         run: |
           xcodebuild -version
           xcodebuild -project iosApp/iosApp.xcodeproj -list
+
+      # The iOS ffmpeg static pack (out/ios-arm64) the MSE host links; built here like
+      # release.yml builds the other packs, cached by the ffmpeg-build ref.
+      - name: ffmpeg cache
+        id: ffmpegcache
+        uses: actions/cache/restore@v4
+        with:
+          path: ffmpeg-ios-arm64.tar
+          key: ffmpeg-ios-arm64-${{ env.FFMPEG_BUILD_REF }}
+
+      - if: steps.ffmpegcache.outputs.cache-hit != 'true'
+        name: Build ffmpeg (iOS)
+        run: |
+          git clone --filter=blob:none https://github.com/ymusic-io/ffmpeg-build ../ffmpeg-build
+          git -C ../ffmpeg-build checkout "$FFMPEG_BUILD_REF"
+          git -C ../ffmpeg-build submodule update --init --recursive
+          brew install cmake meson ninja nasm automake autoconf libtool pkg-config || true
+          ( cd ../ffmpeg-build && scripts/build-ios.sh iphoneos )
+          tar -cf ffmpeg-ios-arm64.tar -C ../ffmpeg-build/out ios-arm64
+
+      - if: steps.ffmpegcache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: ffmpeg-ios-arm64.tar
+          key: ${{ steps.ffmpegcache.outputs.cache-primary-key }}
+
+      - name: Unpack ffmpeg
+        run: |
+          mkdir -p ../ffmpeg-build/out
+          tar -xf ffmpeg-ios-arm64.tar -C ../ffmpeg-build/out
 
       - name: Build app (unsigned, device)
         run: |
