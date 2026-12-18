@@ -18,7 +18,7 @@ concurrency:
 
 jobs:
   build:
-    runs-on: macos-26   # Xcode 26: the iOS 26 SDK Compose 1.11.1 links against
+    runs-on: macos-latest   # any macOS: the gradle phase auto-detects Xcode 26 vs older
     timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
